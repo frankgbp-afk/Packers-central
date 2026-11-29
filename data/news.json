@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T07:38:25.044Z",
+  "updatedAt": "2026-11-29T17:56:45.684Z",
   "sources": {
     "packers": [
       {
@@ -113,90 +113,81 @@
     ],
     "espn": [
       {
-        "title": "NFL Week 12 uniforms: Rams debut alternates, Cowboys rock Thanksgiving throwbacks",
-        "url": "https://www.espn.com/nfl/story/_/id/50577887/nfl-week-12-uniforms",
-        "publishedAt": "2026-11-29T01:37:02Z",
-        "summary": "Here's a look at what each NFL team is wearing in Week 12, led by an alternate uniform for the Los Angeles Rams.",
-        "image": "https://a.espncdn.com/photo/2026/1117/16x9.jpg",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
-      },
-      {
-        "title": "Bengals activate WR Andrei Iosivas from IR after missing 8 games",
-        "url": "https://www.espn.com/nfl/story/_/id/50626626/bengals-activate-wr-andrei-iosivas-ir-missing-8-games",
-        "publishedAt": "2026-11-29T00:24:41Z",
-        "summary": "Andrei Iosivas was officially activated from injured reserve Saturday, the team announced.",
-        "image": "https://a.espncdn.com/photo/2026/0923/r1720921_600x400_3-2.jpg",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
-      },
-      {
-        "title": "Patriots star WR A.J. Brown placed on IR in latest setback",
-        "url": "https://www.espn.com/nfl/story/_/id/50625118/patriots-star-wr-aj-brown-placed-ir-latest-setback",
-        "publishedAt": "2026-11-28T22:00:46Z",
-        "summary": "The New England Patriots placed WR A.J. Brown on injured reserve Saturday, meaning he will miss at least the next four games.",
-        "image": "https://a.espncdn.com/photo/2026/1030/r1738613_600x400_3-2.jpg",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
-      },
-      {
-        "title": "Panthers OLB Patrick Jones II (ankle) out vs. Buccaneers",
-        "url": "https://www.espn.com/nfl/story/_/id/50623254/panthers-olb-patrick-jones-ii-ankle-vs-buccaneers",
-        "publishedAt": "2026-11-28T20:32:56Z",
-        "summary": "Panthers outside linebacker Patrick Jones II has been ruled out for Monday's game against the Buccaneers because of an ankle injury.",
-        "image": "https://a.espncdn.com/photo/2026/1128/r1752541_1296x729_16-9.jpg",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
-      },
-      {
-        "title": "Falcons release Tua Tagovailoa, ending veteran QB's brief Atlanta stint",
-        "url": "https://www.espn.com/nfl/story/_/id/50623183/sources-falcons-agree-part-ways-qb-tua-tagovailoa",
-        "publishedAt": "2026-11-28T19:02:41Z",
-        "summary": "The Falcons have released Tua Tagovailoa, ending the veteran quarterback's time in Atlanta after less than nine months.",
-        "image": "https://a.espncdn.com/photo/2026/0815/r1702088_1296x729_16-9.jpg",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
-      },
-      {
-        "title": "Rams TE Davis Allen to IR; Tyler Higbee has chest injury",
-        "url": "https://www.espn.com/nfl/story/_/id/50622799/rams-te-davis-allen-ir-tyler-higbee-chest-injury",
-        "publishedAt": "2026-11-28T19:36:49Z",
-        "summary": "The injuries to the Rams' tight end room continue, with Davis Allen heading to IR after hurting his ankle and Tyler Higbee dealing with a pulmonary contusion.",
-        "image": "https://a.espncdn.com/photo/2026/1128/r1752523_1296x729_16-9.jpg",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
-      },
-      {
-        "title": "Josh Johnson to start for the Cardinals",
-        "url": "https://www.espn.com/video/clip/_/id/50622628/josh-johnson-start-cardinals",
-        "publishedAt": "2026-11-28T17:47:32Z",
-        "summary": "Joshua Weinfuss details Arizona's preparation this week with Johnson stepping in at QB following Carson Beck's injury.",
-        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1128/dm_261128_11-28_Cardinals_IA/dm_261128_11-28_Cardinals_IA.jpg",
+        "title": "2027 NFL draft questions, latest intel, risers, CFB standouts",
+        "url": "https://www.espn.com/nfl/draft2027/story/_/id/49881131/2027-nfl-draft-risers-questions-college-football-prospects",
+        "publishedAt": "2026-11-29T17:50:29Z",
+        "summary": "Mel Kiper Jr. and Jordan Reid give draft spin off CFB Week 13, including which prospects moved up the board this season -- and which ones have lingering questions.",
+        "image": "https://a.espncdn.com/photo/2026/1129/r1753056_608x342_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
         "title": "Fantasy football rankings Week 12: PPR and superflex",
         "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26main-49797082/fantasy-football-rankings-2026-qb-rb-wr-te-dst",
-        "publishedAt": "2026-11-28T16:30:29Z",
+        "publishedAt": "2026-11-29T17:21:30Z",
         "summary": "Weekly composite ranks for each position in PPR and IDP formats, as well as Eric Karabell's superflex ranks.",
         "image": "https://a.espncdn.com/photo/2026/1004/r1725951_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Fantasy football rankings for Week 12: Wide receiver",
-        "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50573508/nfl-fantasy-football-rankings-2026-wr-wide-receiver",
-        "publishedAt": "2026-11-28T16:29:34Z",
-        "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-        "image": "https://a.espncdn.com/photo/2026/0903/r1711058_1296x729_16-9.jpg",
+        "title": "Fantasy football flex and superflex rankings for Week 12",
+        "url": "https://www.espn.com/fantasy/football/story/_/id/50573832/fantasy-football-superflex-rankings-2026-qb-rb-wr-te",
+        "publishedAt": "2026-11-29T17:21:06Z",
+        "summary": "Trying to decide between a couple of closely ranked players this week? Eric Karabell's ranks are here to help.",
+        "image": "https://a.espncdn.com/photo/2026/1109/r1743618_1296x729_16-9.jpg",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
+        "title": "Bengals WR Tee Higgins inactive against Saints due to hamstring injury",
+        "url": "https://www.espn.com/nfl/story/_/id/50633582/bengals-wr-tee-higgins-inactive-due-hamstring-injury",
+        "publishedAt": "2026-11-29T17:17:08Z",
+        "summary": "Bengals wide receiver Tee Higgins is inactive for Sunday's game against the Saints because of a hamstring injury.",
+        "image": "https://a.espncdn.com/photo/2026/1101/r1739790_1296x729_16-9.jpg",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
+        "title": "Fantasy football Week 12 inactives: Who's in and who's out?",
+        "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50595780/fantasy-football-injuries-nfl-week-12-inactive-active",
+        "publishedAt": "2026-11-29T17:07:05Z",
+        "summary": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
+        "image": "https://a.espncdn.com/photo/2026/1127/r1752261_1296x729_16-9.jpg",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
+        "title": "NFL Week 12 arrivals: Will Anderson Jr. leads arrivals ahead of Ravens-Texans",
+        "url": "https://www.espn.com/nfl/story/_/id/50588078/nfl-week-12-fashionable-arrivals",
+        "publishedAt": "2026-11-29T16:38:00Z",
+        "summary": "NFL stars continue to turn game-day arrivals into their own weekly fashion showcase.",
+        "image": "https://a.espncdn.com/photo/2026/1129/r1752996_608x342_16-9.png",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
+        "title": "Rex Ryan questions any team that would sign Aaron Rodgers",
+        "url": "https://www.espn.com/video/clip/_/id/50633318/rex-ryan-questions-team-sign-aaron-rodgers",
+        "publishedAt": "2026-11-29T16:24:34Z",
+        "summary": "Rex Ryan questions any team that would sign Aaron Rodgers ",
+        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1129/ss_20261129_111817781_3767752683/ss_20261129_111817781_3767752683.jpg",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
+        "title": "Week 12 NFL highlights: Best plays, moments, touchdowns, more",
+        "url": "https://www.espn.com/nfl/story/_/id/50633042/week-12-highlights-sunday-best-plays-touchdowns-2026",
+        "publishedAt": "2026-11-29T16:18:49Z",
+        "summary": "Check here for all of the top moments, TDs and analysis from Sunday's games.",
+        "image": "https://a.espncdn.com/photo/2026/1129/r1752975_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
         "title": "Fantasy football rankings for Week 12: Running back",
         "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50573676/nfl-fantasy-football-rankings-2026-rb-running-back",
-        "publishedAt": "2026-11-28T16:30:04Z",
+        "publishedAt": "2026-11-29T13:40:27Z",
         "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
         "image": "https://a.espncdn.com/photo/2026/0927/r1722612_1296x729_16-9.jpg",
         "source": "ESPN NFL",
@@ -205,18 +196,27 @@
       {
         "title": "Fantasy football rankings for Week 12: D/ST",
         "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50573297/nfl-fantasy-football-rankings-2026-dst-defense",
-        "publishedAt": "2026-11-28T16:28:58Z",
+        "publishedAt": "2026-11-29T13:39:29Z",
         "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
         "image": "https://a.espncdn.com/photo/2026/0903/r1711074_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Fantasy football rankings for Week 12: Quarterback",
-        "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50573725/nfl-fantasy-football-rankings-2026-qb-quarterback",
-        "publishedAt": "2026-11-28T16:28:30Z",
+        "title": "Fantasy football rankings for Week 12: Wide receiver",
+        "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50573508/nfl-fantasy-football-rankings-2026-wr-wide-receiver",
+        "publishedAt": "2026-11-29T13:40:00Z",
         "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-        "image": "https://a.espncdn.com/photo/2026/1108/r1743046_1296x729_16-9.jpg",
+        "image": "https://a.espncdn.com/photo/2026/0903/r1711058_1296x729_16-9.jpg",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
+        "title": "Fantasy football rankings for Week 12: Tight end",
+        "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50573414/nfl-fantasy-football-rankings-2026-te-tight-end",
+        "publishedAt": "2026-11-29T13:36:55Z",
+        "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+        "image": "https://a.espncdn.com/photo/2026/1123/r1750172_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       }
