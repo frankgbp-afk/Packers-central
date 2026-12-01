@@ -1,7 +1,34 @@
 {
-  "updatedAt": "2026-11-30T13:54:33.413Z",
+  "updatedAt": "2026-12-01T05:51:46.451Z",
   "sources": {
     "packers": [
+      {
+        "title": "'Clean football' remains elusive target for Packers",
+        "url": "https://www.packers.com/news/clean-football-remains-elusive-target-for-packers-nov-30-2026",
+        "publishedAt": "Mon, 30 Nov 2026 22:35:21 GMT",
+        "summary": "Matt LaFleur provides injury updates after long weekend",
+        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/v3b0bztvyjs5fxlfki2g.png",
+        "source": "Packers.com",
+        "icon": "GB"
+      },
+      {
+        "title": "Packers QB Jordan Love nominated for 2026 Art Rooney Sportsmanship Award",
+        "url": "https://www.packers.com/news/packers-qb-jordan-love-nominated-for-2026-art-rooney-sportsmanship-award",
+        "publishedAt": "Mon, 30 Nov 2026 19:00:00 GMT",
+        "summary": "This is Love’s third consecutive nomination; finalists announced next month",
+        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/dh1sl8cowkzjwcpbpoyl.png",
+        "source": "Packers.com",
+        "icon": "GB"
+      },
+      {
+        "title": "Inbox: The Packers couldn't have done better",
+        "url": "https://www.packers.com/news/inbox-the-packers-couldn-t-have-done-better-nov-30-2026",
+        "publishedAt": "Mon, 30 Nov 2026 14:30:00 GMT",
+        "summary": "The invitation must be earned",
+        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/rvertoovxzkbtcovx1b7.jpg",
+        "source": "Packers.com",
+        "icon": "GB"
+      },
       {
         "title": "Inbox: It's just another example",
         "url": "https://www.packers.com/news/inbox-it-s-just-another-example-nov-28-2026",
@@ -82,146 +109,155 @@
         "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/xd7gxs44yxvzizipyiiz.png",
         "source": "Packers.com",
         "icon": "GB"
-      },
-      {
-        "title": "Justin Friske of Pewaukee High School named WFCA/Packers High School Coach of the Year",
-        "url": "https://www.packers.com/news/justin-friske-of-pewaukee-high-school-named-wfca-packers-high-school-coach-of-the-year-2026",
-        "publishedAt": "Wed, 25 Nov 2026 21:54:08 GMT",
-        "summary": "Friske led his Pirates to a perfect 14-0 record, culminating in a 24-7 victory over Port Washington in the WIAA Division 3 state championship game",
-        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/o3zlp4akdtimr7voud0i.png",
-        "source": "Packers.com",
-        "icon": "GB"
-      },
-      {
-        "title": "Live Chat: Packers vs. Rams | Week 12",
-        "url": "https://www.packers.com/news/live-chat-packers-vs-rams-week-12-2026",
-        "publishedAt": "Wed, 25 Nov 2026 21:00:00 GMT",
-        "summary": "Follow the Green Bay Packers vs. Los Angeles Rams game with live updates from SoFi Stadium.",
-        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/qpa4g4liwy22v57cqtv8.png",
-        "source": "Packers.com",
-        "icon": "GB"
-      },
-      {
-        "title": "Packers vs. Rams | How to watch, stream & listen | Week 12",
-        "url": "https://www.packers.com/news/packers-vs-rams-how-to-watch-stream-listen-week-12-2026",
-        "publishedAt": "Wed, 25 Nov 2026 15:30:00 GMT",
-        "summary": "Green Bay Packers vs. Los Angeles Rams channel listing, radio & streaming options",
-        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/mgsrvwoqhi7nyx1grsqh.png",
-        "source": "Packers.com",
-        "icon": "GB"
       }
     ],
     "espn": [
       {
-        "title": "11 NFL teams that might need a new QB in 2027: Seahawks? Steelers? Falcons?",
-        "url": "https://www.espn.com/nfl/story/_/id/50634773/week-12-quarterback-changes-2027-seahawks-steelers-broncos",
-        "publishedAt": "2026-11-30T13:41:50Z",
-        "summary": "Should Seattle move on from Sam Darnold? Is it time for Atlanta to give up on Michael Penix Jr.? Where do the Steelers, Broncos and Saints go from here?",
-        "image": "https://a.espncdn.com/photo/2026/1130/r1753357_1296x729_16-9.jpg",
+        "title": "Panthers poke fun at Buccaneers multiple times after MNF to lead NFL trolls",
+        "url": "https://www.espn.com/nfl/story/_/id/50638586/nfl-week-12-trolls",
+        "publishedAt": "2026-12-01T04:57:09Z",
+        "summary": "NFL teams around the league stayed petty during the holiday week, led by the Carolina Panthers.",
+        "image": "https://a.espncdn.com/photo/2026/1201/r1753858_608x342_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Could the Seahawks really bench Sam Darnold?",
-        "url": "https://www.espn.com/video/clip/_/id/50644391/could-seahawks-really-bench-sam-darnold",
-        "publishedAt": "2026-11-30T13:32:19Z",
-        "summary": "Could the Seahawks really bench Sam Darnold? ",
-        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1130/ss_20261130_082851710_3769418/ss_20261130_082851710_3769418.jpg",
+        "title": "Panthers, Chuba Hubbard run over Bucs in NFC South showdown",
+        "url": "https://www.espn.com/nfl/story/_/id/50649382/carolina-panthers-tampa-bay-buccaneers-mnf-week-12",
+        "publishedAt": "2026-12-01T05:43:38Z",
+        "summary": "The 27-year-old running back helped guide Carolina's first win in Tampa since Oct. 29, 2017, and he did it in style.",
+        "image": "https://a.espncdn.com/photo/2026/1201/r1753848_608x342_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Sources: Jaguars fear starting LT Walker Little will miss rest of season",
-        "url": "https://www.espn.com/nfl/story/_/id/50644007/sources-walker-little-feared-season-ending-injury",
-        "publishedAt": "2026-11-30T13:16:51Z",
-        "summary": "Jaguars left tackle Walker Little is feared to have suffered a season-ending knee injury, sources told NFL Network.",
-        "image": "https://a.espncdn.com/photo/2026/1129/r1753286_1296x729_16-9.jpg",
+        "title": "Bryce Young brags on Chuba Hubbard after wild performance on MNF",
+        "url": "https://www.espn.com/video/clip/_/id/50650455/bryce-young-brags-chuba-hubbard-wild-performance-mnf",
+        "publishedAt": "2026-12-01T04:32:06Z",
+        "summary": "Bryce Young brags on Chuba Hubbard after wild performance on MNF",
+        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1130/ss_20261130_232747827_3770324/ss_20261130_232747827_3770324.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Dak Prescott's red-hot November goes to waste for Cowboys",
-        "url": "https://www.espn.com/nfl/story/_/id/50634829/dallas-cowboys-dak-prescott-thanksgiving-eagles",
-        "publishedAt": "2026-11-30T11:00:01Z",
-        "summary": "Dallas exits November at 2-3 despite Prescott leading the offense to some lofty scoring.",
-        "image": "https://a.espncdn.com/photo/2026/1129/r1753133_608x342_16-9.jpg",
+        "title": "Chuba Hubbard runs for 198 yards and 3 touchdowns, leading the Panthers to a 38-20 rout of the Bucs",
+        "url": "http://www.espn.com/nfl/recap?gameId=401873094",
+        "publishedAt": "2026-12-01T05:37:32Z",
+        "summary": "— Chuba Hubbard, Bryce Young and Jalen Coker had their way against a top defense to give the Carolina Panthers a stranglehold in the NFC South.",
+        "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873094.png?templateId=espn.applewatch.awayhome.1",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "2027 NFL draft order projections for Round 1, chances for top pick, more",
-        "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks",
-        "publishedAt": "2026-11-30T11:00:08Z",
-        "summary": "ESPN's Football Power Index projects the 2027 NFL draft order for Round 1, complete with each team's chances to pick in the top five, in the top 10 and at No. 1.",
-        "image": "https://a.espncdn.com/photo/2026/0601/r1666608_608x342_16-9.jpg",
+        "title": "Chuba Hubbard rushes for 3 scores as Panthers take down Bucs",
+        "url": "https://www.espn.com/video/clip/_/id/50650380/chuba-hubbard-rushes-3-scores-panthers-take-bucs",
+        "publishedAt": "2026-12-01T04:16:06Z",
+        "summary": "Chuba Hubbard rushes for 3 scores as Panthers take down Bucs ",
+        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1201/28aea26f-3ac8-4b02-b243-d5cd30966b0e/28aea26f-3ac8-4b02-b243-d5cd30966b0e.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Anxiety, anger and the human side of a coach on the hot seat",
-        "url": "https://www.espn.com/nfl/story/_/id/50621728/coaches-hot-seat-firing-stress",
-        "publishedAt": "2026-11-30T11:00:10Z",
-        "summary": "Jay Gruden was glad when it was over. Rex Ryan was defiant. Here's how coaches cope with an awkward reality.",
-        "image": "https://a.espncdn.com/photo/2026/1129/nfl_coach_hot_seat_cr_16x9.jpg",
+        "title": "Former Ravens Pro Bowl DT Haloti Ngata dies at 42",
+        "url": "https://www.espn.com/nfl/story/_/id/50649571/former-baltimore-ravens-pro-bowl-haloti-ngata-dies-42",
+        "publishedAt": "2026-12-01T04:37:17Z",
+        "summary": "Haloti Ngata, one of the most dominant defensive tackles of his era, has died, according to his agent.",
+        "image": "https://a.espncdn.com/photo/2014/0823/nfl_a_ngata_mb_600x400.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Steelers' confidence in QB Mason Rudolph born from experience, history",
-        "url": "https://www.espn.com/nfl/story/_/id/50639460/pittsburgh-steelers-confidence-qb-mason-rudolph-history",
-        "publishedAt": "2026-11-30T11:00:03Z",
-        "summary": "The Pittsburgh backup-turned-starter has had to step up in the past, and after the Aaron Rodgers chaos, he's doing it again.",
-        "image": "https://a.espncdn.com/photo/2026/1130/r1753325_608x342_16-9.jpg",
+        "title": "Jaxon Smith-Njigba's pace to break NFL receiving record: First WR to 2,000 yards?",
+        "url": "https://www.espn.com/nfl/story/_/id/50646627/receiving-record-jaxon-smith-njigba-calvin-johnson",
+        "publishedAt": "2026-12-01T01:01:48Z",
+        "summary": "JSN has 1,345 receiving yards through 11 games. We are tracking how close he comes to breaking Calvin Johnson's record of 1,964 yards.",
+        "image": "https://a.espncdn.com/photo/2026/1130/r1753675_608x342_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "2026 NFL playoff picture: AFC, NFC seed projections, chances to make postseason",
-        "url": "https://www.espn.com/nfl/story/_/id/49745176/2026-nfl-playoff-predictions-afc-nfc-odds-super-bowl",
-        "publishedAt": "2026-11-30T11:00:01Z",
-        "summary": "We're looking ahead to how the 14-team playoff picture could line up -- and who will win divisions -- en route to the Super Bowl.",
-        "image": "https://a.espncdn.com/photo/2026/0806/nfl_probs_v1_1296x729.jpg",
+        "title": "NFL Week 12 arrivals: Bryce Young leads arrivals ahead of 'MNF'",
+        "url": "https://www.espn.com/nfl/story/_/id/50588078/nfl-week-12-fashionable-arrivals",
+        "publishedAt": "2026-12-01T00:56:04Z",
+        "summary": "NFL stars continue to turn game-day arrivals into their own weekly fashion showcase.",
+        "image": "https://a.espncdn.com/photo/2026/1201/r1753816_608x342_16-9.png",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Raiders QB Fernando Mendoza leads comeback vs. Browns for first win as starter",
-        "url": "https://www.espn.com/nfl/story/_/id/50642409/raiders-qb-fernando-mendoza-leads-second-half-comeback-vs-browns-first-win-starter",
-        "publishedAt": "2026-11-30T07:42:03Z",
-        "summary": "Raiders rookie QB Fernando Mendoza led a second-half comeback in primetime Sunday at Cleveland to earn his first career win as a starter.",
-        "image": "https://a.espncdn.com/photo/2026/1130/r1753460_600x400_3-2.jpg",
+        "title": "Mike McCarthy has no concern that he has 'lost the locker room'",
+        "url": "https://www.espn.com/video/clip/_/id/50648936/mike-mccarthy-no-concern-lost-locker-room",
+        "publishedAt": "2026-12-01T04:20:11Z",
+        "summary": "Mike McCarthy has no concern that he has 'lost the locker room'",
+        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1130/ss_20261130_194233628_37699231396/ss_20261130_194233628_37699231396.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Deshaun Watson suffers 'significant' knee injury in closing minutes of Browns' loss",
-        "url": "https://www.espn.com/nfl/story/_/id/50641755/browns-qb-deshaun-watson-suffers-significant-leg-injury",
-        "publishedAt": "2026-11-30T13:44:15Z",
-        "summary": "Browns quarterback Deshaun Watson suffered a left knee injury that is expected to end his season, sources told NFL Network and ESPN.",
-        "image": "https://a.espncdn.com/photo/2026/1130/r1753438_600x600_1-1.jpg",
+        "title": "Sources: MRI on Jets star rookie OLB David Bailey's knee comes back fine",
+        "url": "https://www.espn.com/nfl/story/_/id/50648607/mri-jets-olb-david-bailey-knee-comes-back-fine",
+        "publishedAt": "2026-12-01T00:44:01Z",
+        "summary": "Jets standout rookie edge rusher David Bailey checked out fine after his MRI on his knee, sources told ESPN's Adam Schefter and NFL Network's Ian Rapoport.",
+        "image": "https://a.espncdn.com/photo/2026/1129/r1753287_2_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "New York Jets vs. Miami Dolphins: Game Highlights",
-        "url": "https://www.espn.com/video/clip/_/id/50641740/game-highlights",
-        "publishedAt": "2026-11-30T04:54:50Z",
-        "summary": "New York Jets vs. Miami Dolphins: Game Highlights",
-        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1130/88ae97b8-4da8-4d14-ba2b-a15e69fbbb5a/88ae97b8-4da8-4d14-ba2b-a15e69fbbb5a.jpg",
+        "title": "Mike McCarthy says he's not worried about losing Steelers' locker room",
+        "url": "https://www.espn.com/nfl/story/_/id/50648472/mike-mccarthy-not-worried-losing-steelers-locker-room",
+        "publishedAt": "2026-12-01T00:47:13Z",
+        "summary": "Mike McCarthy said he didn't have any concerns about losing the Steelers' locker room in the wake of Aaron Rodgers' explosive allegations.",
+        "image": "https://a.espncdn.com/photo/2026/1130/r1753782_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "NFL Week 12: Big takeaways, questions and fantasy spin from Sunday's games",
-        "url": "https://www.espn.com/nfl/story/_/id/50634590/week-12-sunday-games-takeaways-questions-2026",
-        "publishedAt": "2026-11-30T05:02:24Z",
-        "summary": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each Sunday game. Here's what we learned from Week 12.",
-        "image": "https://a.espncdn.com/photo/2026/1130/r1753426_608x342_16-9.jpg",
+        "title": "Seahawks decide to stick with QB Darnold next week vs. Cowboys",
+        "url": "https://www.espn.com/nfl/story/_/id/50648210/seahawks-decide-stick-qb-darnold-mnf-vs-cowboys",
+        "publishedAt": "2026-12-01T00:52:37Z",
+        "summary": "The Seattle Seahawks will start quarterback Sam Darnold in next week's \"Monday Night Football\" game against the Dallas Cowboys.",
+        "image": "https://a.espncdn.com/photo/2026/1130/r1753329_600x400_3-2.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       }
     ],
     "acme": [
+      {
+        "title": "Micah Parsons earns high marks in his first game back for the Packers",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-analysis/90370/micah-parsons-earns-high-marks-in-his-first-game-back-for-the-packers",
+        "publishedAt": "2026-11-30T13:39:38-05:00",
+        "summary": "After months of wondering what he would look like in his return from a torn ACL, Micah Parsons seems to be picking up right where he left off. Not only did his first game back on the field look great in the box score (a sack and two quarterback hits in just 28 snaps), he [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/11/gettyimages-2307327683.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,45.807721959452",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
+      {
+        "title": "Packers Officiating Luck Continues to Be a Drag",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-analysis/90352/packers-officiating-luck-continues-to-be-a-drag",
+        "publishedAt": "2026-11-30T12:30:11-05:00",
+        "summary": "The Green Bay Packers didn’t lose because of the officials on Wednesday — putting their season not quite on life support, but in serious danger. The Packers lost because they couldn’t sustain a second-half drive, and then Los Angeles ground down the Packers defense to the tune of a soul-crushing 71 plays. However, the NFL [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/11/gettyimages-2304341227.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
+      {
+        "title": "Which offensive players should be a part of the Packers’ future?",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-analysis/90348/which-offensive-players-should-be-a-part-of-the-packers-future",
+        "publishedAt": "2026-11-30T10:00:00-05:00",
+        "summary": "It’s still technically too early to be looking ahead to 2027, but it’s starting to get dark out in Green Bay. The Packers need to win at least four of their final six games (and more certainly wouldn’t hurt), and even the most optimistic Packers fans probably would concede that’s a tall order. So let’s [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/11/gettyimages-2304187087.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
+      {
+        "title": "Packers vs. Saints odds: Opening lines for Week 13 matchup",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-odds/90308/packers-vs-saints-odds-week-13-opening-lines-point-spread-total",
+        "publishedAt": "2026-11-30T09:30:00-05:00",
+        "summary": "It may be hard to imagine the Green Bay Packers being favored on the road at the moment, but that’s all up to their opponents — and in Week 13, the Packers get one of the most advantageous matchups that they’ll see the rest of the regular season. This week, the Packers head south to [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/11/gettyimages-2191252243.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
       {
         "title": "Green Bay Packers News: Packers need another ‘Run the Table’ 10 years later",
         "url": "https://www.acmepackingcompany.com/green-bay-packers-news/90340/green-bay-packers-news-packers-need-another-run-the-table-10-years-later",
@@ -273,42 +309,6 @@
         "publishedAt": "2026-11-28T14:13:46-05:00",
         "summary": "We looked at Green Bay Packers quarterback Jordan Love’s touchdown to Christian Watson earlier, but now we’re digging into his two interceptions against the Rams. Play 1: 2nd &#38; 5, 3:59 remaining in the 3rd quarter The Rams are up 20-13 late in the 3rd quarter. Tyron Hopper has just picked off Matt Stafford, setting [&#8230;]",
         "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/11/gettyimages-2306905541.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "Packers Film Room: Long Snapping on Kicks in Week 12",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-analysis/90242/packers-film-room-long-snapping-on-kicks-in-week-12",
-        "publishedAt": "2026-11-27T23:53:39-05:00",
-        "summary": "In this space, we look at the Green Bay Packers’ snap-to-hold operation on field goals and extra points, after years of discussion about the team’s long snapping situation. Much like last week, we only have three this week: two field goals and an extra point. We look at this in two main ways: accuracy and [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/09/gettyimages-2188101585.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "NFL Draft: Tracking declarations for 2027 prospects",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-draft/90274/nfl-draft-tracking-declarations-for-2027-prospects",
-        "publishedAt": "2026-11-27T19:54:09-05:00",
-        "summary": "With the college football season winding down, underclassmen are going to start making their declarations for the 2027 NFL Draft in the coming days. This year, underclassmen declarations are going to be more important than ever, as only fifth-year seniors are going to run out of college eligibility this season. Moving forward, college athletes have [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/11/gettyimages-2307182830.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "No, the Rams didn’t run at Micah Parsons",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-analysis/90263/no-the-rams-didnt-run-at-micah-parsons",
-        "publishedAt": "2026-11-27T14:25:10-05:00",
-        "summary": "For the most part, the Green Bay Packers’ defense has been solid this season, which is one reason why it was surprising that the Los Angeles Rams were able to run the ball at will against Green Bay on Thanksgiving Eve. This also happened to be the first game that edge defender Micah Parsons returned [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/11/gettyimages-2306928012.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "Packers Film Room: Love tosses a TD to Watson",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-analysis/90244/packers-film-room-love-tosses-a-td-to-watson",
-        "publishedAt": "2026-11-27T13:25:12-05:00",
-        "summary": "It was not a pretty game and there’s plenty of time for all of that before the next game. But we also got a Love-to-Watson TD this week, so I wanted to spend a little time with that. The Green Bay Packers are in 11 personnel (1 RB, 1 TE, 3 WR) in a 3&#215;1 [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/11/gettyimages-2306366803.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
         "source": "Acme Packing Company",
         "icon": "ACME"
       }
