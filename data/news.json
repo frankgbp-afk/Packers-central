@@ -1,7 +1,43 @@
 {
-  "updatedAt": "2026-12-03T02:33:39.575Z",
+  "updatedAt": "2026-12-04T04:29:20.937Z",
   "sources": {
     "packers": [
+      {
+        "title": "Packers-Saints Injury Report | Dec. 3, 2026",
+        "url": "https://www.packers.com/news/packers-saints-injury-report-dec-3-2026",
+        "publishedAt": "Thu, 03 Dec 2026 21:37:17 GMT",
+        "summary": "",
+        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/hnoe9ujjoodlpaotp12s.png",
+        "source": "Packers.com",
+        "icon": "GB"
+      },
+      {
+        "title": "Packers players to take part in 'My Cause My Cleats'",
+        "url": "https://www.packers.com/news/packers-players-to-take-part-in-my-cause-my-cleats-2026",
+        "publishedAt": "Thu, 03 Dec 2026 20:23:56 GMT",
+        "summary": "NFL initiative encourages players to wear customized cleats to raise awareness for their hand-picked causes",
+        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/gkcoslliaz5pfiprlvda.png",
+        "source": "Packers.com",
+        "icon": "GB"
+      },
+      {
+        "title": "Vibes high, Packers ready to fight their way out once more",
+        "url": "https://www.packers.com/news/vibes-high-packers-ready-to-fight-their-way-out-once-more-dec-3-2026",
+        "publishedAt": "Thu, 03 Dec 2026 15:00:00 GMT",
+        "summary": "Green Bay embracing opportunity to respond after back-to-back losses",
+        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/dxxqobkbcztfwjqzb9uk.png",
+        "source": "Packers.com",
+        "icon": "GB"
+      },
+      {
+        "title": "Inbox: You play to win the game that's in front of you",
+        "url": "https://www.packers.com/news/inbox-you-play-to-win-the-game-that-s-in-front-of-you-dec-3-2026",
+        "publishedAt": "Thu, 03 Dec 2026 14:30:00 GMT",
+        "summary": "Execution and fundamentals are football’s salt and pepper",
+        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/bhlye07yepjlbpknnoyw.jpg",
+        "source": "Packers.com",
+        "icon": "GB"
+      },
       {
         "title": "Despite latest setbacks, QB Jordan Love feels Packers' best is 'right there'",
         "url": "https://www.packers.com/news/despite-latest-setbacks-qb-jordan-love-feels-packers-best-is-right-there-dec-2-2026",
@@ -73,155 +109,164 @@
         "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/bresetajaasxztpazbfh.jpg",
         "source": "Packers.com",
         "icon": "GB"
-      },
-      {
-        "title": "Packers vs. Saints | How to watch, stream & listen | Week 13",
-        "url": "https://www.packers.com/news/packers-vs-saints-how-to-watch-stream-listen-week-13-2026",
-        "publishedAt": "Tue, 01 Dec 2026 22:06:30 GMT",
-        "summary": "Green Bay Packers vs. New Orleans Saints channel listing, radio & streaming options",
-        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/kmwlk5qqvqgbiojvnjsn.png",
-        "source": "Packers.com",
-        "icon": "GB"
-      },
-      {
-        "title": "Packers rookie DT Chris McClellan has 'continued to elevate his game'",
-        "url": "https://www.packers.com/news/packers-rookie-dt-chris-mcclellan-has-continued-to-elevate-his-game-dec-1-2026",
-        "publishedAt": "Tue, 01 Dec 2026 21:27:06 GMT",
-        "summary": "Key comments from Green Bay’s coordinators",
-        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/qbxg4uzg26a06povyka0.png",
-        "source": "Packers.com",
-        "icon": "GB"
-      },
-      {
-        "title": "Packers announce roster move | Dec. 1, 2026",
-        "url": "https://www.packers.com/news/packers-announce-roster-move-dec-1-2026",
-        "publishedAt": "Tue, 01 Dec 2026 21:00:00 GMT",
-        "summary": "Green Bay releases LB Jack Dingle",
-        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/uhoms62xe83npvvfofv9.png",
-        "source": "Packers.com",
-        "icon": "GB"
-      },
-      {
-        "title": "Daniel Whelan set to be part of more NFL history Sunday",
-        "url": "https://www.packers.com/news/daniel-whelan-set-to-be-part-of-more-nfl-history-sunday-2026",
-        "publishedAt": "Tue, 01 Dec 2026 20:23:30 GMT",
-        "summary": "New Orleans Saints vs. Green Bay Packers will feature two Irish players for the first time in NFL history.",
-        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/t6igcfvjlmmavw5rnmsv.png",
-        "source": "Packers.com",
-        "icon": "GB"
       }
     ],
     "espn": [
       {
-        "title": "Chargers QB Justin Herbert returns to practice on limited basis",
-        "url": "https://www.espn.com/nfl/story/_/id/50670317/chargers-qb-justin-herbert-returns-practice-limited-basis",
-        "publishedAt": "2026-12-03T02:27:46Z",
-        "summary": "Chargers quarterback Justin Herbert returned to practice on a limited basis on Wednesday but still hasn't cleared concussion protocol.",
-        "image": "https://a.espncdn.com/photo/2026/1203/r1754853_600x400_3-2.jpg",
+        "title": "Patrick Mahomes, Kenneth Walker lead Chiefs to 17-10 win over Rams",
+        "url": "https://www.espn.com/nfl/story/_/id/50679770/2026-nfl-week-13-rams-chiefs-mahomes-stafford",
+        "publishedAt": "2026-12-04T04:27:11Z",
+        "summary": "Despite throwing two interceptions, Patrick Mahomes and the defense pulled off a fourth-quarter win over the Rams.",
+        "image": "https://a.espncdn.com/photo/2026/1204/r1755387_608x342_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Back at work, Broncos lean on one another as they mourn, honor Jamar Cain",
-        "url": "https://www.espn.com/nfl/story/_/id/50669454/broncos-lean-one-another-mourn-honor-jamar-cain",
-        "publishedAt": "2026-12-03T01:48:01Z",
-        "summary": "Tributes to defensive line coach Jamar Cain could be seen throughout the Broncos' team complex Wednesday, when players spoke openly about how much he meant to them.",
-        "image": "https://a.espncdn.com/photo/2026/1130/r1753679_600x400_3-2.jpg",
+        "title": "Kenneth Walker's 4th-quarter TD run and a strong defense send Chiefs to 17-10 win over Rams",
+        "url": "http://www.espn.com/nfl/recap?gameId=401873096",
+        "publishedAt": "2026-12-04T04:14:33Z",
+        "summary": "— Kenneth Walker rushed for the go-ahead touchdown with 10:55 to play, Patrick Mahomes passed for 315 yards and the Kansas City Chiefs snapped the Los Angeles Rams' five-game winning streak with a 17-10 victory Thursday night.",
+        "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873096.png?templateId=espn.applewatch.awayhome.1",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Taylor Swift talks Travis Kelce, wedding photos, first date in new interview",
-        "url": "https://www.espn.com/nfl/story/_/id/50667513/taylor-swift-travis-kelce-wedding-photos-first-date",
-        "publishedAt": "2026-12-03T02:01:16Z",
-        "summary": "Swift dished on a number of topics, including an amusing question she asked of Kelce on the newlywed couple's first date.",
-        "image": "https://a.espncdn.com/photo/2026/0813/r1701114_608x342_16-9.jpg",
+        "title": "Week 13 Thursday Night Football highlights: Chiefs visit the Rams",
+        "url": "https://www.espn.com/nfl/story/_/id/50677152/week-13-thursday-night-football-chiefs-rams-highlights",
+        "publishedAt": "2026-12-04T03:35:27Z",
+        "summary": "Catch all of the touchdowns and more as Patrick Mahomes and the Chiefs play the Los Angeles Rams on TNF.",
+        "image": "https://a.espncdn.com/photo/2026/1204/r1755349_608x342_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "2027 NFL draft rankings: Jordan Reid's top 50 prospects, scouting reports",
-        "url": "https://www.espn.com/nfl/draft2027/story/_/id/50068479/2027-nfl-draft-rankings-jordan-reid-top-prospects-players-positions",
-        "publishedAt": "2026-12-03T01:24:52Z",
-        "summary": "With the regular season over, Jordan Reid added 25 more prospect reports to his top-50 list. How does the class look less than six months out?",
-        "image": "https://a.espncdn.com/photo/2026/1202/r1754775_608x342_16-9.jpg",
+        "title": "Did Mike McCarthy have an ice cream sandwich assistant?",
+        "url": "https://www.espn.com/video/clip/_/id/50680959/did-mike-mccarthy-ice-cream-sandwich-assistant",
+        "publishedAt": "2026-12-04T03:09:29Z",
+        "summary": "Brooke Pryor ends the discussion on if Mike McCarthy had a ice cream sandwich assistant",
+        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1203/dm_261203_steelers/dm_261203_steelers.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Saints don't plan to put Tyler Shough on IR due to shoulder injury",
-        "url": "https://www.espn.com/nfl/story/_/id/50668765/saints-plan-put-tyler-shough-shoulder-ir",
-        "publishedAt": "2026-12-03T00:04:49Z",
-        "summary": "Kellen Moore said the Saints won't put QB Tyler Shough on injured reserve as he recovers from a shoulder injury.",
-        "image": "https://a.espncdn.com/photo/2026/1129/r1753167_600x600_1-1.jpg",
+        "title": "NFL Week 13 arrivals: Travis Kelce's pinstripe look ahead of TNF tops fashion",
+        "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion",
+        "publishedAt": "2026-12-04T02:09:00Z",
+        "summary": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
+        "image": "https://a.espncdn.com/photo/2026/1204/r1755333_404x227_16-9.png",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Steelers extending stadium lease through 2045",
-        "url": "https://www.espn.com/nfl/story/_/id/50668757/steelers-extending-stadium-lease-2045-455m-renovation",
-        "publishedAt": "2026-12-02T23:56:09Z",
-        "summary": "The Steelers' current lease at Acrisure Stadium expires in 2031. The team would spend $305 million on the renovation while the state would cover $150 million.",
-        "image": "https://a.espncdn.com/photo/2025/0514/r1492655_600x400_3-2.jpg",
+        "title": "Bills DB Davison Igbinosun breaks down use of matching glove color",
+        "url": "https://www.espn.com/nfl/story/_/id/50679101/buffalo-bills-davison-igbinosun-matching-gloves",
+        "publishedAt": "2026-12-04T00:48:29Z",
+        "summary": "The Bills' defensive backs adopted a position-wide glove-matching approach midseason, and the change matches an uptick in success. But it's not just the gloves.",
+        "image": "https://a.espncdn.com/photo/2026/1203/r1755290_608x342_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Lions RB Jahmyr Gibbs making case to become NFL's first non-QB MVP since 2012",
-        "url": "https://www.espn.com/nfl/story/_/id/50667988/lions-rb-jahmyr-gibbs-nfl-mvp-case",
-        "publishedAt": "2026-12-02T23:53:15Z",
-        "summary": "Gibbs leads the NFL in rushing, scrimmage yards and touchdowns. He is making his case to be the first RB since 2012 to win MVP.",
-        "image": "https://a.espncdn.com/photo/2026/1126/r1751642_608x342_16-9.jpg",
+        "title": "Packers look to stem a 2-game slide and start a playoff push against the struggling Saints",
+        "url": "http://www.espn.com/nfl/preview?gameId=401873099",
+        "publishedAt": "2026-12-04T00:43:33Z",
+        "summary": "— Experience tells Green Bay tight end Tucker Kraft that the Packers have no reason to let a recent two-game skid sow doubt about their playoff prospects.",
+        "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873099.png?templateId=espn.applewatch.awayhome.1",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Bengals' Joe Burrow tapes up ankle, limited in practice",
-        "url": "https://www.espn.com/nfl/story/_/id/50668089/bengals-joe-burrow-tapes-ankle-limited-practice",
-        "publishedAt": "2026-12-02T22:58:02Z",
-        "summary": "Joe Burrow's left ankle was noticeably covered in black tape as he was a limited participant at Wednesday's practice, but the Bengals QB said he \"felt great.\"",
-        "image": "https://a.espncdn.com/photo/2026/1129/r1753244_1296x729_16-9.jpg",
+        "title": "Bears' Jeffery Simmons: Business as usual with communication along D-line",
+        "url": "https://www.espn.com/nfl/story/_/id/50679432/bears-jeffery-simmons-change-way-communicates",
+        "publishedAt": "2026-12-04T01:10:55Z",
+        "summary": "Jeffery Simmons said he won't change his approach to altering Chicago's defensive calls at the line of scrimmage after he was accused of mimicking the Lions' snap count.",
+        "image": "https://a.espncdn.com/photo/2026/1128/r1752336_600x600_1-1.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Pass rusher Von Miller staying in NFC East after Giants claim him off waivers",
-        "url": "https://www.espn.com/nfl/story/_/id/50667780/giants-claim-pass-rusher-von-miller-waivers",
-        "publishedAt": "2026-12-03T00:35:10Z",
-        "summary": "Pass rusher Von Miller was claimed off waivers by the Giants on Wednesday, a day after he was waived by the Cowboys.",
-        "image": "https://a.espncdn.com/photo/2026/0823/r1705841_1296x729_16-9.jpg",
+        "title": "Playoff push time as Commanders visit Titans on a 3-game win streak",
+        "url": "http://www.espn.com/nfl/preview?gameId=401873102",
+        "publishedAt": "2026-12-04T00:07:34Z",
+        "summary": "— The Washington Commanders have played their way into contention as the NFL calendar turns to December, and their ability to focus...",
+        "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873102.png?templateId=espn.applewatch.awayhome.1",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Falcons' Kevin Stefanski maps out QB plan for Michael Penix Jr., Daniel Jones",
-        "url": "https://www.espn.com/nfl/story/_/id/50667708/falcons-map-michael-penix-jr-daniel-jones-qb-plan",
-        "publishedAt": "2026-12-02T22:32:23Z",
-        "summary": "Kevin Stefanski said Michael Penix Jr. will remain Atlanta's QB1, and for now, newly signed Daniel Jones will not see many practice reps.",
-        "image": "https://a.espncdn.com/photo/2026/1103/r1740746_600x600_1-1.jpg",
+        "title": "Seahawks' Drew Lock might need surgery, likely done for season",
+        "url": "https://www.espn.com/nfl/story/_/id/50679113/seahawks-drew-lock-need-surgery-likely-done-season",
+        "publishedAt": "2026-12-03T23:45:14Z",
+        "summary": "Seahawks coach Mike Macdonald said there's only a \"small chance\" that backup quarterback Drew Lock (elbow) will be able to return this season.",
+        "image": "https://a.espncdn.com/photo/2026/0915/r1717192_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Texans star DE Will Anderson Jr. to play vs. Steelers after serious eye injury",
-        "url": "https://www.espn.com/nfl/story/_/id/50667512/texans-anderson-jr-back-vs-steelers-eye-injury",
-        "publishedAt": "2026-12-02T21:57:57Z",
-        "summary": "Houston's Will Anderson will play on Sunday night against Pittsburgh after recovering from an eye injury that caused double vision.",
-        "image": "https://a.espncdn.com/photo/2026/1129/r1753158_600x400_3-2.jpg",
+        "title": "Illinois lawmakers pass stadium bill in effort to keep Chicago Bears in state",
+        "url": "https://www.espn.com/nfl/story/_/id/50679111/illinois-lawmakers-pass-stadium-bill-effort-keep-bears-state",
+        "publishedAt": "2026-12-04T00:03:35Z",
+        "summary": "The Illinois Senate and House passed legislation Thursday that establishes a clearer pathway for the Bears to build a stadium in the state.",
+        "image": "https://a.espncdn.com/photo/2025/0909/r1542954_600x400_3-2.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Brandon Aiyuk won't say if he paid $1.1M for No. 11 jersey with Commanders",
-        "url": "https://www.espn.com/nfl/story/_/id/50667468/commanders-brandon-aiyuk-say-paid-11m-no-11",
-        "publishedAt": "2026-12-02T23:43:13Z",
-        "summary": "Brandon Aiyuk said he and Luke McCaffrey \"worked out a great deal\" so he could wear No. 11 with the Commanders, but didn't confirm or deny paying $1.1 million for it.",
-        "image": "https://a.espncdn.com/photo/2026/1202/r1754681_1296x729_16-9.jpg",
+        "title": "Jaxon Smith-Njigba and CeeDee Lamb headline pivotal Cowboys-Seahawks matchup on Monday night",
+        "url": "http://www.espn.com/nfl/preview?gameId=401873108",
+        "publishedAt": "2026-12-03T23:05:33Z",
+        "summary": "— Two of the NFL’s premier wide receivers will take center stage Monday night when Jaxson Smith-Njigba and the Seattle Seahawks host CeeDee Lamb and the ",
+        "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873108.png?templateId=espn.applewatch.awayhome.1",
         "source": "ESPN NFL",
         "icon": "ESPN"
       }
     ],
     "acme": [
+      {
+        "title": "Josh Jacobs will be wearing a special glove vs. the Saints if he plays",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-news/90461/josh-jacobs-will-be-wearing-a-special-glove-vs-the-saints-if-he-plays",
+        "publishedAt": "2026-12-03T17:11:57-05:00",
+        "summary": "The Green Bay Packers’ equipment staff has been hard at work trying to figure out how to keep Josh Jacobs’ surgically repaired finger from being damaged if he does end up playing against the New Orleans Saints. Jacobs fractured his ring finger on his right hand a few weeks ago and had surgery on the [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2307328390.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
+      {
+        "title": "Packers Injury Report: Javon Bullard and Keisean Nixon added on Thursday",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-news/90457/packers-injury-report-javon-bullard-and-keisean-nixon-added-on-thursday",
+        "publishedAt": "2026-12-03T16:53:57-05:00",
+        "summary": "Going into Thursday, the Green Bay Packers had every member of their 53-man roster practice last week against the Los Angeles Rams, with only guard Kevin Zeitler missing Wednesday&#8217;s practice. The team seemed to be turning the corner on the injury bug that bit them early in the season. On Thursday, though, a few new [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2305006561.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
+      {
+        "title": "Packers Discussion: Will Josh Jacobs play on Sunday?",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-discussion/90447/packers-discussion-will-josh-jacobs-play-on-sunday",
+        "publishedAt": "2026-12-03T14:40:36-05:00",
+        "summary": "On Sunday, ESPN/NFL Network’s Ian Rapoport reported that Green Bay Packers running back Josh Jacobs is “expected” to play for the Packers against the New Orleans Saints. Since then, Jacobs — recovering from finger surgery — has been able to participate in back-to-back practices. Video from Thursday’s practice shows him taking handoffs, blocking and catching [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/11/gettyimages-2307328381.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
+      {
+        "title": "Kevin Zeitler is competing at right guard (again)",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-news/90444/kevin-zeitler-is-competing-at-right-guard-again",
+        "publishedAt": "2026-12-03T14:16:54-05:00",
+        "summary": "Green Bay Packers offensive lineman Kevin Zeitler has been battling through injury this season. When he showed up to Green Bay, the guard was recovering from a leg injury. Against the Los Angeles Rams last week, Zeitler made a start at right guard, but he dropped out of the game with an ankle injury. So [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/11/gettyimages-2302754371.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
+      {
+        "title": "Green Bay Packers News: Tucker Kraft responds to criticism",
+        "url": "https://www.acmepackingcompany.com/general/90442/green-bay-packers-news-tucker-kraft-responds-to-criticism",
+        "publishedAt": "2026-12-03T11:51:35-05:00",
+        "summary": "Tucker Kraft has not been great in 2026. Coming off a torn ACL a season ago, Kraft’s stats have plummeted, though somewhat paradoxically, he’s still on pace to comfortably record a career high in catches.&#160; Kraft’s average catch has been much less productive, though. He’s averaging a career-low 9.9 yards per catch, and he’s transformed [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/11/gettyimages-2305246700.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,78.493413959593",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
       {
         "title": "Packers Injury Report: Kevin Zeitler misses Wednesday’s practice",
         "url": "https://www.acmepackingcompany.com/green-bay-packers-news/90438/packers-injury-report-kevin-zeitler-misses-wednesdays-practice",
@@ -264,51 +309,6 @@
         "publishedAt": "2026-12-02T10:00:00-05:00",
         "summary": "There is some good news for Green Bay Packers fans looking to watch the team’s Week 13 game against the New Orleans Saints this upcoming Sunday: Jonathan Vilma will not be on the call for the game. Vilma and play-by-play partner Kenny Albert will call the Dolphins-Broncos game set for the late afternoon time slot [&#8230;]",
         "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-1235696083.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "Green Bay Packers News: Matt LaFleur drawing the wrong kind of attention",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-analysis/90413/green-bay-packers-news-matt-lafleur-drawing-the-wrong-kind-of-attention",
-        "publishedAt": "2026-12-02T08:47:49-05:00",
-        "summary": "I don’t know how things will end for Packers head coach Matt LaFleur, but this certainly seems like the kind of season that could get a coach fired. I’m not saying that he will get fired or even that he should, but you can see the pieces in place. You can even see the circumstances [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2307583242.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,76.176580884076",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "Nick Barnett, T.J. Lang to be inducted into the Packers Hall of Fame",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-news/90406/nick-barnett-t-j-lang-to-be-inducted-into-the-packers-hall-of-fame",
-        "publishedAt": "2026-12-01T20:27:09-05:00",
-        "summary": "The Green Bay Packers announced Tuesday that linebacker Nick Barnett and guard T.J. Lang will join the team’s Hall of Fame in 2027. Their banquets are scheduled for September 2nd, 2027. Barnett, the team&#8217;s first-round pick in 2003, was a nine-year starter in Green Bay before a wrist injury sidelined him for Super Bowl XLV. [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-1245566082.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "Packers release LB Jack Dingle",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-news/90400/packers-release-lb-jack-dingle",
-        "publishedAt": "2026-12-01T18:20:14-05:00",
-        "summary": "The Green Bay Packers will be making an addition to their practice squad in the near future, as the team announced on Tuesday that they have released linebacker Jack Dingle from the unit. Dingle was signed by the Packers two months ago, once Kristian Welch was promoted from the practice squad to the team’s 53-man [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/10/gettyimages-2291777170.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "Week 13 Power Rankings Round Up: Packers Fall After Another Loss",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-power-rankings/90390/week-13-power-rankings-round-up-packers-fall-after-another-loss",
-        "publishedAt": "2026-12-01T14:48:56-05:00",
-        "summary": "It feels like it&#8217;s been weeks since the Green Bay Packers played on the NFL’s first-ever Thanksgiving Eve game out in LA, but it&#8217;s only been six days. While the Packers did have a premature end to their bye week, thanks to the Wednesday game, Green Bay basically got a second “mini-bye”, as the team [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/11/gettyimages-2306927961.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "Packers will face Spencer Rattler at QB for Saints in Week 13",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-news/90393/packers-face-spencer-rattler-qb-saints-week-13-tyler-shough-injury",
-        "publishedAt": "2026-12-01T14:12:25-05:00",
-        "summary": "A surprise bit of injury news arrived on Tuesday that will dramatically affect the Green Bay Packers’ next game. Fortunately for the Packers, the injury is not to one of their own players, but the starting quarterback for their next opponents, the New Orleans Saints. This afternoon, news broke that Tyler Shough is injured and [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2288948240.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
         "source": "Acme Packing Company",
         "icon": "ACME"
       }
