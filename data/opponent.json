@@ -81,6 +81,14 @@
   ],
   "articles": [
     {
+      "title": "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
+      "url": "https://www.espn.com/nfl/story/_/id/50656912/nfl-week-13-uniforms",
+      "publishedAt": "2026-12-04T04:41:29Z",
+      "summary": "Here's a look at what each NFL team is wearing in Week 13, led by a throwback look from the Chicago Bears.",
+      "image": "https://a.espncdn.com/photo/2026/1202/1x1.jpg",
+      "source": "ESPN"
+    },
+    {
       "title": "NFL Week 13 arrivals: Travis Kelce's pinstripe look ahead of TNF tops fashion",
       "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion",
       "publishedAt": "2026-12-04T02:09:00Z",
@@ -94,14 +102,6 @@
       "publishedAt": "2026-12-04T00:43:33Z",
       "summary": "— Experience tells Green Bay tight end Tucker Kraft that the Packers have no reason to let a recent two-game skid sow doubt about their playoff prospects.",
       "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873099.png?templateId=espn.applewatch.awayhome.1",
-      "source": "ESPN"
-    },
-    {
-      "title": "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
-      "url": "https://www.espn.com/nfl/story/_/id/50656912/nfl-week-13-uniforms",
-      "publishedAt": "2026-12-03T23:03:14Z",
-      "summary": "Here's a look at what each NFL team is wearing in Week 13, led by a throwback look from the Chicago Bears.",
-      "image": "https://a.espncdn.com/photo/2026/1202/1x1.jpg",
       "source": "ESPN"
     },
     {
@@ -129,5 +129,5 @@
       "source": "ESPN"
     }
   ],
-  "updatedAt": "2026-12-04T04:29:20.849Z"
+  "updatedAt": "2026-12-04T05:12:10.266Z"
 }
