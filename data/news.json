@@ -1,7 +1,16 @@
 {
-  "updatedAt": "2026-12-04T04:29:20.937Z",
+  "updatedAt": "2026-12-04T14:58:43.306Z",
   "sources": {
     "packers": [
+      {
+        "title": "Inbox: It's about them",
+        "url": "https://www.packers.com/news/inbox-it-s-about-them-dec-4-2026",
+        "publishedAt": "Fri, 04 Dec 2026 14:30:00 GMT",
+        "summary": "They speak to never knowing where a season will go",
+        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/cz4zdcrjjypnjbqk7sti.jpg",
+        "source": "Packers.com",
+        "icon": "GB"
+      },
       {
         "title": "Packers-Saints Injury Report | Dec. 3, 2026",
         "url": "https://www.packers.com/news/packers-saints-injury-report-dec-3-2026",
@@ -100,128 +109,146 @@
         "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/ckshgszwcqikrcmcnkvr.png",
         "source": "Packers.com",
         "icon": "GB"
-      },
-      {
-        "title": "Inbox: They have it in them",
-        "url": "https://www.packers.com/news/inbox-they-have-it-in-them-dec-2-2026",
-        "publishedAt": "Wed, 02 Dec 2026 14:30:00 GMT",
-        "summary": "The current season needs a new narrative",
-        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/bresetajaasxztpazbfh.jpg",
-        "source": "Packers.com",
-        "icon": "GB"
       }
     ],
     "espn": [
       {
-        "title": "Patrick Mahomes, Kenneth Walker lead Chiefs to 17-10 win over Rams",
-        "url": "https://www.espn.com/nfl/story/_/id/50679770/2026-nfl-week-13-rams-chiefs-mahomes-stafford",
-        "publishedAt": "2026-12-04T04:27:11Z",
-        "summary": "Despite throwing two interceptions, Patrick Mahomes and the defense pulled off a fourth-quarter win over the Rams.",
-        "image": "https://a.espncdn.com/photo/2026/1204/r1755387_608x342_16-9.jpg",
+        "title": "Fantasy football flex and superflex rankings for Week 13",
+        "url": "https://www.espn.com/fantasy/football/story/_/id/50644681/fantasy-football-superflex-rankings-2026-qb-rb-wr-te",
+        "publishedAt": "2026-12-04T14:57:04Z",
+        "summary": "Trying to decide between a couple of closely ranked players this week? Eric Karabell's ranks are here to help.",
+        "image": "https://a.espncdn.com/photo/2026/0902/r1710593_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Kenneth Walker's 4th-quarter TD run and a strong defense send Chiefs to 17-10 win over Rams",
-        "url": "http://www.espn.com/nfl/recap?gameId=401873096",
-        "publishedAt": "2026-12-04T04:14:33Z",
-        "summary": "— Kenneth Walker rushed for the go-ahead touchdown with 10:55 to play, Patrick Mahomes passed for 315 yards and the Kansas City Chiefs snapped the Los Angeles Rams' five-game winning streak with a 17-10 victory Thursday night.",
-        "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873096.png?templateId=espn.applewatch.awayhome.1",
+        "title": "Fantasy football rankings Week 13: PPR and superflex",
+        "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26main-49797082/fantasy-football-rankings-2026-qb-rb-wr-te-dst",
+        "publishedAt": "2026-12-04T14:52:43Z",
+        "summary": "Weekly composite ranks for each position in PPR and IDP formats, as well as Eric Karabell's superflex ranks.",
+        "image": "https://a.espncdn.com/photo/2026/0903/r1711051_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Week 13 Thursday Night Football highlights: Chiefs visit the Rams",
-        "url": "https://www.espn.com/nfl/story/_/id/50677152/week-13-thursday-night-football-chiefs-rams-highlights",
-        "publishedAt": "2026-12-04T03:35:27Z",
-        "summary": "Catch all of the touchdowns and more as Patrick Mahomes and the Chiefs play the Los Angeles Rams on TNF.",
-        "image": "https://a.espncdn.com/photo/2026/1204/r1755349_608x342_16-9.jpg",
+        "title": "Fantasy football rankings for Week 13: Wide receiver",
+        "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50648261/nfl-fantasy-football-rankings-2026-wr-wide-receiver",
+        "publishedAt": "2026-12-04T14:51:43Z",
+        "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+        "image": "https://a.espncdn.com/photo/2026/0903/r1711058_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Did Mike McCarthy have an ice cream sandwich assistant?",
-        "url": "https://www.espn.com/video/clip/_/id/50680959/did-mike-mccarthy-ice-cream-sandwich-assistant",
-        "publishedAt": "2026-12-04T03:09:29Z",
-        "summary": "Brooke Pryor ends the discussion on if Mike McCarthy had a ice cream sandwich assistant",
-        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1203/dm_261203_steelers/dm_261203_steelers.jpg",
+        "title": "Fantasy football rankings for Week 13: Running back",
+        "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50648044/nfl-fantasy-football-rankings-2026-rb-running-back",
+        "publishedAt": "2026-12-04T14:51:25Z",
+        "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+        "image": "https://a.espncdn.com/photo/2026/1130/r1753758_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "NFL Week 13 arrivals: Travis Kelce's pinstripe look ahead of TNF tops fashion",
-        "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion",
-        "publishedAt": "2026-12-04T02:09:00Z",
-        "summary": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
-        "image": "https://a.espncdn.com/photo/2026/1204/r1755333_404x227_16-9.png",
+        "title": "Fantasy football rankings for Week 13: Quarterback",
+        "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50647884/nfl-fantasy-football-rankings-2026-qb-quarterback",
+        "publishedAt": "2026-12-04T14:51:04Z",
+        "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+        "image": "https://a.espncdn.com/photo/2026/1108/r1743046_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Bills DB Davison Igbinosun breaks down use of matching glove color",
-        "url": "https://www.espn.com/nfl/story/_/id/50679101/buffalo-bills-davison-igbinosun-matching-gloves",
-        "publishedAt": "2026-12-04T00:48:29Z",
-        "summary": "The Bills' defensive backs adopted a position-wide glove-matching approach midseason, and the change matches an uptick in success. But it's not just the gloves.",
-        "image": "https://a.espncdn.com/photo/2026/1203/r1755290_608x342_16-9.jpg",
+        "title": "Fantasy football rankings for Week 13: Tight end",
+        "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50648358/nfl-fantasy-football-rankings-2026-te-tight-end",
+        "publishedAt": "2026-12-04T14:50:38Z",
+        "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+        "image": "https://a.espncdn.com/photo/2026/1123/r1750172_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Packers look to stem a 2-game slide and start a playoff push against the struggling Saints",
-        "url": "http://www.espn.com/nfl/preview?gameId=401873099",
-        "publishedAt": "2026-12-04T00:43:33Z",
-        "summary": "— Experience tells Green Bay tight end Tucker Kraft that the Packers have no reason to let a recent two-game skid sow doubt about their playoff prospects.",
-        "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873099.png?templateId=espn.applewatch.awayhome.1",
+        "title": "Fantasy football rankings for Week 13: D/ST",
+        "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50648539/nfl-fantasy-football-rankings-2026-dst-defense",
+        "publishedAt": "2026-12-04T14:50:14Z",
+        "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+        "image": "https://a.espncdn.com/photo/2026/1027/r1736992_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Bears' Jeffery Simmons: Business as usual with communication along D-line",
-        "url": "https://www.espn.com/nfl/story/_/id/50679432/bears-jeffery-simmons-change-way-communicates",
-        "publishedAt": "2026-12-04T01:10:55Z",
-        "summary": "Jeffery Simmons said he won't change his approach to altering Chicago's defensive calls at the line of scrimmage after he was accused of mimicking the Lions' snap count.",
-        "image": "https://a.espncdn.com/photo/2026/1128/r1752336_600x600_1-1.jpg",
+        "title": "Fantasy football rankings for Week 13: Kicker",
+        "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50648493/nfl-fantasy-football-rankings-2026-k-kicker",
+        "publishedAt": "2026-12-04T14:49:50Z",
+        "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+        "image": "https://a.espncdn.com/photo/2026/0903/r1711066_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Playoff push time as Commanders visit Titans on a 3-game win streak",
-        "url": "http://www.espn.com/nfl/preview?gameId=401873102",
-        "publishedAt": "2026-12-04T00:07:34Z",
-        "summary": "— The Washington Commanders have played their way into contention as the NFL calendar turns to December, and their ability to focus...",
-        "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873102.png?templateId=espn.applewatch.awayhome.1",
+        "title": "Fantasy football rankings for Week 13: IDP",
+        "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50648638/nfl-fantasy-football-rankings-2026-idp",
+        "publishedAt": "2026-12-04T14:49:07Z",
+        "summary": "Weekly fantasy football draft rankings for IDP leagues from Mike Clay, Tristan H. Cockcroft and Eric Moody.",
+        "image": "https://a.espncdn.com/photo/2026/0922/r1720597_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Seahawks' Drew Lock might need surgery, likely done for season",
-        "url": "https://www.espn.com/nfl/story/_/id/50679113/seahawks-drew-lock-need-surgery-likely-done-season",
-        "publishedAt": "2026-12-03T23:45:14Z",
-        "summary": "Seahawks coach Mike Macdonald said there's only a \"small chance\" that backup quarterback Drew Lock (elbow) will be able to return this season.",
-        "image": "https://a.espncdn.com/photo/2026/0915/r1717192_1296x729_16-9.jpg",
+        "title": "Adrian \"All Day\" Peterson inducted into ESPN Fantasy Football Hall of Fame",
+        "url": "https://www.espn.com/fantasy/football/story/_/id/50684414/fantasy-football-hall-fame-adrian-peterson",
+        "publishedAt": "2026-12-04T14:55:45Z",
+        "summary": "Adrian Peterson his 15-year career with the fifth-most fantasy points among running backs during the ESPN era",
+        "image": "https://a.espncdn.com/photo/2026/1204/r1755484_1152x648_16-9.png",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Illinois lawmakers pass stadium bill in effort to keep Chicago Bears in state",
-        "url": "https://www.espn.com/nfl/story/_/id/50679111/illinois-lawmakers-pass-stadium-bill-effort-keep-bears-state",
-        "publishedAt": "2026-12-04T00:03:35Z",
-        "summary": "The Illinois Senate and House passed legislation Thursday that establishes a clearer pathway for the Bears to build a stadium in the state.",
-        "image": "https://a.espncdn.com/photo/2025/0909/r1542954_600x400_3-2.jpg",
+        "title": "Does the Steelers' locker room believe in Mason Rudolph?",
+        "url": "https://www.espn.com/video/clip/_/id/50684305/does-steelers-locker-room-believe-mason-rudolph",
+        "publishedAt": "2026-12-04T14:23:57Z",
+        "summary": "Does the Steelers' locker room believe in Mason Rudolph?",
+        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1204/ss_20261204_091936571_3775503/ss_20261204_091936571_3775503.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Jaxon Smith-Njigba and CeeDee Lamb headline pivotal Cowboys-Seahawks matchup on Monday night",
-        "url": "http://www.espn.com/nfl/preview?gameId=401873108",
-        "publishedAt": "2026-12-03T23:05:33Z",
-        "summary": "— Two of the NFL’s premier wide receivers will take center stage Monday night when Jaxson Smith-Njigba and the Seattle Seahawks host CeeDee Lamb and the ",
-        "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873108.png?templateId=espn.applewatch.awayhome.1",
+        "title": "'Hasta la vista, baby': Donte Whitner dismisses playoffs for Rams",
+        "url": "https://www.espn.com/video/clip/_/id/50684041/donte-whitner-dismisses-playoffs-rams",
+        "publishedAt": "2026-12-04T13:27:43Z",
+        "summary": "'Hasta la vista, baby': Donte Whitner dismisses playoffs for Rams",
+        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1204/ss_20261204_082214947_3775493/ss_20261204_082214947_3775493.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       }
     ],
     "acme": [
+      {
+        "title": "Packers’ 2026 free agent class not earning much praise",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-analysis/90488/packers-2026-free-agent-class-not-earning-much-praise",
+        "publishedAt": "2026-12-04T09:38:04-05:00",
+        "summary": "ESPN’s Bill Barnwell took on the monumental task this week of ranking 165 signings from this spring’s free agent class. And as you might guess, the Packers didn’t fare particularly well. It’s not like the Packers were profligate spenders in this year’s financial avalanche, but even their relatively affordable moves haven’t yielded big dividends. Only [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2297813192.jpg?quality=90&#038;strip=all&#038;crop=0,6.4517263202306,100,78.857558071397",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
+      {
+        "title": "Green Bay Packers News: Late-season run has to start somewhere",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-news/90480/green-bay-packers-news-late-season-run-has-to-start-somewhere",
+        "publishedAt": "2026-12-04T09:15:00-05:00",
+        "summary": "The Green Bay Packers don’t really have much of an opportunity for a statement win on Sunday afternoon. They’re favored by nearly a touchdown over the New Orleans Saints, and anything short of a 30-point blowout win will be difficult to spin as a turning point in the season with a much harder schedule awaiting [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2192272209.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
+      {
+        "title": "Packers playoff picture: Green Bay can move into Wild Card position",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-nfl-playoffs/90454/packers-playoff-picture-green-bay-wild-card-standings-rams-seahawks",
+        "publishedAt": "2026-12-03T23:15:12-05:00",
+        "summary": "The Green Bay Packers are just a couple more results away from defending their turf: the seventh seed in the NFC playoffs. While the Packers started the week in the 8th spot behind the Los Angeles Rams, the Rams’ loss to the Kansas City Chiefs on Thursday Night Football has opened the door for Green [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2306927863.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
       {
         "title": "Josh Jacobs will be wearing a special glove vs. the Saints if he plays",
         "url": "https://www.acmepackingcompany.com/green-bay-packers-news/90461/josh-jacobs-will-be-wearing-a-special-glove-vs-the-saints-if-he-plays",
@@ -282,33 +309,6 @@
         "publishedAt": "2026-12-02T16:32:46-05:00",
         "summary": "On Monday, I looked ahead to the offensive players that should (or should not) be a part of the Packers’ 2027 plans. Now it’s time for the defense. Overall, I find defense to be a much more clean and clear picture than the offense. While work needs to be done, the core is set and [&#8230;]",
         "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2305006399.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,79.35551910007",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "Packers sign LB Mohamoud Diabate",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-news/90430/packers-sign-lb-mohamoud-diabate",
-        "publishedAt": "2026-12-02T16:28:01-05:00",
-        "summary": "The Green Bay Packers released practice squad linebacker Jack Dingle earlier this week, opening up a position on their practice squad. On Monday, the Packers worked out three off-ball linebackers, but the team chose not to sign any of them and instead went with a player they did have in on a tryout: Mohamoud Diabate. [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2256169343.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "Packers open practice window for Jonathan Ford",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-news/90427/packers-open-practice-window-for-jonathan-ford",
-        "publishedAt": "2026-12-02T16:17:17-05:00",
-        "summary": "One week after the Green Bay Packers’ defense was run off the field against the Los Angeles Rams, the team has activated the practice window for their preferred starting nose tackle — Jonathan Ford. Ford has been on the Packers’ injured reserve since Week 6 with a calf injury. Ford’s designation to return from the [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2297786079.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "Packers-Saints Week 13 Local TV Broadcast Map",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-game-information/90417/packers-saints-week-13-local-tv-broadcast-map",
-        "publishedAt": "2026-12-02T10:00:00-05:00",
-        "summary": "There is some good news for Green Bay Packers fans looking to watch the team’s Week 13 game against the New Orleans Saints this upcoming Sunday: Jonathan Vilma will not be on the call for the game. Vilma and play-by-play partner Kenny Albert will call the Dolphins-Broncos game set for the late afternoon time slot [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-1235696083.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
         "source": "Acme Packing Company",
         "icon": "ACME"
       }
