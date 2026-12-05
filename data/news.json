@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T22:33:32.640Z",
+  "updatedAt": "2026-12-05T07:58:45.324Z",
   "sources": {
     "packers": [
       {
@@ -113,10 +113,37 @@
     ],
     "espn": [
       {
+        "title": "Do the 49ers have the best red zone offense ever? Here's what the numbers say",
+        "url": "https://www.espn.com/nfl/story/_/id/50677030/san-francisco-49ers-red-zone-offense-shanahan-purdy-kittle",
+        "publishedAt": "2026-12-05T00:22:21Z",
+        "summary": "The Niners have elite red zone efficiency, with the NFL's best scoring rates since at least 1978. What makes them so unstoppable inside the 20?",
+        "image": "https://a.espncdn.com/photo/2026/1203/r1755247_608x342_16-9.jpg",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
+        "title": "Fantasy football Week 13 inactives: Who's in and who's out?",
+        "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50675196/fantasy-football-injuries-nfl-week-13-inactive-active",
+        "publishedAt": "2026-12-05T02:23:43Z",
+        "summary": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
+        "image": "https://a.espncdn.com/photo/2026/1117/r1747129_800x450_16-9.jpg",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
+        "title": "Fantasy playbook: Week 13's lineup locks and projected scores for each game",
+        "url": "https://www.espn.com/fantasy/football/story/_/id/50646292/fantasy-playbook-projections-lineup-locks-week-13-shadow",
+        "publishedAt": "2026-12-04T22:52:38Z",
+        "summary": "An all-encompassing look at the matchups to exploit or avoid and lineup locks in fantasy, as well as projected scores for all NFL games.",
+        "image": "https://a.espncdn.com/photo/2026/1203/r1755012_576x324_16-9.jpg",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
         "title": "Los Angeles Rams star Myles Garrett week-to-week with hamstring strain",
         "url": "https://www.espn.com/nfl/story/_/id/50687151/rams-star-myles-garrett-week-week-hamstring-strain",
-        "publishedAt": "2026-12-04T22:29:50Z",
-        "summary": "Outside linebacker Myles Garrett, 30, is week-to-week with a hamstring strain, a Los Angeles Rams spokesperson said on Friday, a day after the veteran said he \"tweaked\" both of his hamstrings on separate plays in a loss to the Kansas City Chiefs.",
+        "publishedAt": "2026-12-04T23:44:06Z",
+        "summary": "Outside linebacker Myles Garrett, 30, is week-to-week with a hamstring strain, a Los Angeles Rams spokesperson said Friday, a day after the veteran said he \"tweaked\" both of his hamstrings on separate plays in a loss to the Kansas City Chiefs.",
         "image": "https://a.espncdn.com/photo/2026/1204/r1755670_600x600_1-1.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
@@ -142,18 +169,9 @@
       {
         "title": "49ers QB Brock Purdy (ankle) 'good to go' vs. Giants, says Kyle Shanahan",
         "url": "https://www.espn.com/nfl/story/_/id/50686648/49ers-qb-purdy-ankle-good-go-vs-giants-says-shanahan",
-        "publishedAt": "2026-12-04T22:00:24Z",
+        "publishedAt": "2026-12-05T01:00:54Z",
         "summary": "49ers head coach Kyle Shanahan says QB Brock Purdy is \"good to go\" against the Giants after missing last week's game with an ankle injury.",
         "image": "https://a.espncdn.com/photo/2026/1124/r1750666_2_600x400_3-2.jpg",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
-      },
-      {
-        "title": "Do the 49ers have the best red zone offense ever? Here's what the numbers say",
-        "url": "https://www.espn.com/nfl/story/_/id/50677030/san-francisco-49ers-red-zone-offense-shanahan-purdy-kittle",
-        "publishedAt": "2026-12-04T21:31:28Z",
-        "summary": "The Niners have elite red zone efficiency, with the NFL's best scoring rates since at least 1978. What makes them so unstoppable inside the 20?",
-        "image": "https://a.espncdn.com/photo/2026/1203/r1755247_608x342_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
@@ -199,24 +217,6 @@
         "publishedAt": "2026-12-04T19:45:28Z",
         "summary": "Rapoport: NFL, NFLPA launching review into Jalen Hurts' medical diagnosis",
         "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1204/ss_20261204_144039569_3775733/ss_20261204_144039569_3775733.jpg",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
-      },
-      {
-        "title": "Sources: Seahawks QB Drew Lock to have elbow surgery, out for rest of 2026",
-        "url": "https://www.espn.com/nfl/story/_/id/50686168/sources-qb-drew-lock-elbow-surgery-season",
-        "publishedAt": "2026-12-04T20:14:58Z",
-        "summary": "Drew Lock is scheduled to undergo a season-ending elbow tendon repair next week, sources told ESPN and NFL Network, giving the quarterback a recovery time frame to throw before next season's OTAs.",
-        "image": "https://a.espncdn.com/photo/2026/1113/r1745471_1296x729_16-9.jpg",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
-      },
-      {
-        "title": "Cowboys vs. Seahawks: Where to watch 'Monday Night Football'",
-        "url": "https://www.espn.com/nfl/story/_/id/50686026/cowboys-vs-seahawks-watch-monday-night-football-week-13",
-        "publishedAt": "2026-12-04T19:35:46Z",
-        "summary": "Here's what to know about the Week 13 matchup.",
-        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1202/dm_261202_mnf_week13promo728/dm_261202_mnf_week13promo728.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       }
