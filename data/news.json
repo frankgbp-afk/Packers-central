@@ -1,7 +1,34 @@
 {
-  "updatedAt": "2026-12-06T07:44:30.994Z",
+  "updatedAt": "2026-12-06T17:57:39.584Z",
   "sources": {
     "packers": [
+      {
+        "title": "Live Chat: Packers vs. Saints | Week 13",
+        "url": "https://www.packers.com/news/live-chat-packers-vs-saints-week-13-2026",
+        "publishedAt": "Sun, 06 Dec 2026 22:00:00 GMT",
+        "summary": "Follow the Green Bay Packers vs. New Orleans Saints game with live updates from Caesars Superdome.",
+        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/gyfoh3uew4sxkbzjzaus.png",
+        "source": "Packers.com",
+        "icon": "GB"
+      },
+      {
+        "title": "WRs Christian Watson, Matthew Golden both active for Green Bay | Packers-Saints inactives",
+        "url": "https://www.packers.com/news/packers-saints-inactives-dec-6-2026",
+        "publishedAt": "Sun, 06 Dec 2026 16:30:00 GMT",
+        "summary": "RB Josh Jacobs also will play at New Orleans, but G Kevin Zeitler will not",
+        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/i1g4ssozqueev8axdp93.png",
+        "source": "Packers.com",
+        "icon": "GB"
+      },
+      {
+        "title": "Packers vs. Saints | How to watch, stream & listen | Week 13",
+        "url": "https://www.packers.com/news/packers-vs-saints-how-to-watch-stream-listen-week-13-2026",
+        "publishedAt": "Sun, 06 Dec 2026 13:26:00 GMT",
+        "summary": "Green Bay Packers vs. New Orleans Saints channel listing, radio & streaming options",
+        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/kmwlk5qqvqgbiojvnjsn.png",
+        "source": "Packers.com",
+        "icon": "GB"
+      },
       {
         "title": "Packers vs. Saints: This & that with stats",
         "url": "https://www.packers.com/news/packers-vs-saints-this-that-with-stats-week-13-2026",
@@ -82,112 +109,67 @@
         "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/hnoe9ujjoodlpaotp12s.png",
         "source": "Packers.com",
         "icon": "GB"
-      },
-      {
-        "title": "Packers players to take part in 'My Cause My Cleats'",
-        "url": "https://www.packers.com/news/packers-players-to-take-part-in-my-cause-my-cleats-2026",
-        "publishedAt": "Thu, 03 Dec 2026 20:23:56 GMT",
-        "summary": "NFL initiative encourages players to wear customized cleats to raise awareness for their hand-picked causes",
-        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/gkcoslliaz5pfiprlvda.png",
-        "source": "Packers.com",
-        "icon": "GB"
-      },
-      {
-        "title": "Vibes high, Packers ready to fight their way out once more",
-        "url": "https://www.packers.com/news/vibes-high-packers-ready-to-fight-their-way-out-once-more-dec-3-2026",
-        "publishedAt": "Thu, 03 Dec 2026 15:00:00 GMT",
-        "summary": "Green Bay embracing opportunity to respond after back-to-back losses",
-        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/dxxqobkbcztfwjqzb9uk.png",
-        "source": "Packers.com",
-        "icon": "GB"
-      },
-      {
-        "title": "Inbox: You play to win the game that's in front of you",
-        "url": "https://www.packers.com/news/inbox-you-play-to-win-the-game-that-s-in-front-of-you-dec-3-2026",
-        "publishedAt": "Thu, 03 Dec 2026 14:30:00 GMT",
-        "summary": "Execution and fundamentals are football’s salt and pepper",
-        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/bhlye07yepjlbpknnoyw.jpg",
-        "source": "Packers.com",
-        "icon": "GB"
       }
     ],
     "espn": [
       {
-        "title": "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
-        "url": "https://www.espn.com/nfl/story/_/id/50656912/nfl-week-13-uniforms",
-        "publishedAt": "2026-12-06T02:28:13Z",
-        "summary": "Here's a look at what each NFL team is wearing in Week 13, led by a throwback look from the Chicago Bears.",
-        "image": "https://a.espncdn.com/photo/2026/1202/1x1.jpg",
+        "title": "Bengals WR Tee Higgins a last-minute scratch vs. Browns; 2nd straight game out",
+        "url": "https://www.espn.com/nfl/story/_/id/50703237/bengals-wr-tee-higgins-last-minute-scratch-browns",
+        "publishedAt": "2026-12-06T17:11:30Z",
+        "summary": "Bengals wide receiver Tee Higgins was a last-minute scratch for Sunday's game against the Browns at Huntington Bank Field.",
+        "image": "https://a.espncdn.com/photo/2026/1206/r1756357_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "49ers' Brock Purdy arrives in New Jersey, to play Sunday vs. Giants",
-        "url": "https://www.espn.com/nfl/story/_/id/50697464/49ers-purdy-arrives-new-jersey-play-sun-vs-giants",
-        "publishedAt": "2026-12-06T01:29:16Z",
-        "summary": "Brock Purdy, listed as questionable for Sunday's game against the Giants as he awaited the birth of his second child, has arrived in N.J. and is set to play.",
-        "image": "https://a.espncdn.com/photo/2026/1124/r1750666_2_600x400_3-2.jpg",
+        "title": "NFL Week 13 arrivals: Rome Odunze leads pregame fashion",
+        "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion",
+        "publishedAt": "2026-12-06T16:51:55Z",
+        "summary": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
+        "image": "https://a.espncdn.com/photo/2026/1206/r1756353_608x342_16-9.png",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Fantasy football buzz: How much does Price injury impact Charbonnet?",
-        "url": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
-        "publishedAt": "2026-12-05T21:39:51Z",
-        "summary": "A season-ending injury to Seahawks rookie RB Jadarian Price could put more on the shoulders of Zach Charbonnet.",
-        "image": "https://a.espncdn.com/photo/2026/1205/r1756018_1296x729_16-9.jpg",
+        "title": "Fantasy football Week 13 inactives: Who's in and who's out?",
+        "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50675196/fantasy-football-injuries-nfl-week-13-inactive-active",
+        "publishedAt": "2026-12-06T16:57:51Z",
+        "summary": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
+        "image": "https://a.espncdn.com/photo/2026/1117/r1747129_800x450_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Seahawks rookie RB Price to miss rest of season after tearing ACL in practice",
-        "url": "https://www.espn.com/nfl/story/_/id/50694733/source-seahawks-rookie-rb-jadarian-price-torn-acl",
-        "publishedAt": "2026-12-06T01:08:04Z",
-        "summary": "Seahawks rookie running back Jadarian Price will miss the rest of the season after suffering what head coach Mike Macdonald called a fluke injury to an ACL in practice.",
-        "image": "https://a.espncdn.com/photo/2026/0929/r1723223_1296x729_16-9.jpg",
+        "title": "Week 13 NFL highlights: Best plays, moments, touchdowns, more",
+        "url": "https://www.espn.com/nfl/story/_/id/50702100/week-13-highlights-sunday-best-plays-touchdowns-2026",
+        "publishedAt": "2026-12-06T16:39:50Z",
+        "summary": "Check here for all of the top moments, TDs and analysis from Sunday's games.",
+        "image": "https://a.espncdn.com/photo/2026/1206/r1756299_608x342_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Sources: QB Shough fined $50K for taking knee, not leaving field after injury",
-        "url": "https://www.espn.com/nfl/story/_/id/50693489/sources-saints-shough-fined-50k-attempt-delay-game",
-        "publishedAt": "2026-12-06T02:48:14Z",
-        "summary": "Saints quarterback Tyler Shough was fined $50,000 by the NFL this week for taking a knee instead of leaving the playing field after injuring his shoulder in what the league determined was an attempt to delay the game, according to sources.",
-        "image": "https://a.espncdn.com/photo/2026/1129/r1753167_600x400_3-2.jpg",
+        "title": "Schefter: Surgery could mean end of Deshaun Watson's playing career",
+        "url": "https://www.espn.com/video/clip/_/id/50702168/surgery-mean-end-deshaun-watson-playing-career",
+        "publishedAt": "2026-12-06T15:04:55Z",
+        "summary": "Schefter: Surgery could mean end of Deshaun Watson's playing career",
+        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/dm_261206_watson/dm_261206_watson.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Patriots activate WR Romeo Doubs (scapula) from IR",
-        "url": "https://www.espn.com/nfl/story/_/id/50693720/patriots-activate-wr-romeo-doubs-scapula-source-says",
-        "publishedAt": "2026-12-05T21:26:27Z",
-        "summary": "The Patriots have activated wide receiver Romeo Doubs from injured reserve ahead of Sunday's showdown against the Bills.",
-        "image": "https://a.espncdn.com/photo/2026/1205/r1755963_1296x729_16-9.jpg",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
-      },
-      {
-        "title": "Sources: Chargers QB Justin Herbert ready for return, to start vs. Buccaneers",
-        "url": "https://www.espn.com/nfl/story/_/id/50693557/sources-chargers-qb-herbert-return-buccaneers",
-        "publishedAt": "2026-12-05T18:49:56Z",
-        "summary": "Chargers quarterback Justin Herbert will start Sunday's game against the Buccaneers, sources told ESPN and NFL Network.",
-        "image": "https://a.espncdn.com/photo/2026/1109/r1743392_1296x729_16-9.jpg",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
-      },
-      {
-        "title": "Fantasy football last-minute pickups: Lemon, Perine among top candidates",
-        "url": "https://www.espn.com/fantasy/football/story/_/id/50674973/fantasy-football-streamers-last-minute-pickups-week-13",
-        "publishedAt": "2026-12-05T18:09:57Z",
-        "summary": "Matt Bowen provides potential streamers or late fill-ins if injuries or bye weeks are affecting your roster.",
-        "image": "https://a.espncdn.com/photo/2026/1204/r1755276_1296x729_16-9.jpg",
+        "title": "Fantasy football rankings Week 13: PPR and superflex",
+        "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26main-49797082/fantasy-football-rankings-2026-qb-rb-wr-te-dst",
+        "publishedAt": "2026-12-06T13:31:17Z",
+        "summary": "Weekly composite ranks for each position in PPR and IDP formats, as well as Eric Karabell's superflex ranks.",
+        "image": "https://a.espncdn.com/photo/2026/0903/r1711051_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
         "title": "Fantasy football flex and superflex rankings for Week 13",
         "url": "https://www.espn.com/fantasy/football/story/_/id/50644681/fantasy-football-superflex-rankings-2026-qb-rb-wr-te",
-        "publishedAt": "2026-12-05T18:06:14Z",
+        "publishedAt": "2026-12-06T13:31:39Z",
         "summary": "Trying to decide between a couple of closely ranked players this week? Eric Karabell's ranks are here to help.",
         "image": "https://a.espncdn.com/photo/2026/0902/r1710593_1296x729_16-9.jpg",
         "source": "ESPN NFL",
@@ -196,32 +178,68 @@
       {
         "title": "Fantasy football rankings for Week 13: Wide receiver",
         "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50648261/nfl-fantasy-football-rankings-2026-wr-wide-receiver",
-        "publishedAt": "2026-12-05T18:05:21Z",
+        "publishedAt": "2026-12-06T13:30:55Z",
         "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
         "image": "https://a.espncdn.com/photo/2026/0903/r1711058_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Fantasy football rankings Week 13: PPR and superflex",
-        "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26main-49797082/fantasy-football-rankings-2026-qb-rb-wr-te-dst",
-        "publishedAt": "2026-12-05T18:05:41Z",
-        "summary": "Weekly composite ranks for each position in PPR and IDP formats, as well as Eric Karabell's superflex ranks.",
-        "image": "https://a.espncdn.com/photo/2026/0903/r1711051_1296x729_16-9.jpg",
+        "title": "Fantasy football rankings for Week 13: Running back",
+        "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50648044/nfl-fantasy-football-rankings-2026-rb-running-back",
+        "publishedAt": "2026-12-06T13:30:20Z",
+        "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+        "image": "https://a.espncdn.com/photo/2026/1130/r1753758_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Fantasy football rankings for Week 13: Running back",
-        "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50648044/nfl-fantasy-football-rankings-2026-rb-running-back",
-        "publishedAt": "2026-12-05T18:04:51Z",
+        "title": "Fantasy football rankings for Week 13: D/ST",
+        "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50648539/nfl-fantasy-football-rankings-2026-dst-defense",
+        "publishedAt": "2026-12-06T13:30:38Z",
         "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-        "image": "https://a.espncdn.com/photo/2026/1130/r1753758_1296x729_16-9.jpg",
+        "image": "https://a.espncdn.com/photo/2026/1027/r1736992_1296x729_16-9.jpg",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
+        "title": "Fantasy football rankings for Week 13: Quarterback",
+        "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50647884/nfl-fantasy-football-rankings-2026-qb-quarterback",
+        "publishedAt": "2026-12-06T13:29:44Z",
+        "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+        "image": "https://a.espncdn.com/photo/2026/1108/r1743046_1296x729_16-9.jpg",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
+        "title": "Fantasy football rankings for Week 13: Kicker",
+        "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50648493/nfl-fantasy-football-rankings-2026-k-kicker",
+        "publishedAt": "2026-12-06T13:29:21Z",
+        "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+        "image": "https://a.espncdn.com/photo/2026/0903/r1711066_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       }
     ],
     "acme": [
+      {
+        "title": "Fans overwhelmingly believe that the Packers will miss the playoffs",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-discussion/90507/fans-overwhelmingly-believe-that-the-packers-will-miss-the-playoffs",
+        "publishedAt": "2026-12-06T12:41:45-05:00",
+        "summary": "It’s not looking good for the Green Bay Packers, at least not according to fans of the team. This week, Acme Packing Company asked our readers to weigh in on the state of the Packers and, specifically, whether you think that the team will manage to rally down the stretch and find their way into [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2308391812.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
+      {
+        "title": "Packers vs. Saints, Week 13: Game time, how to watch, odds, &#038; more",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-game-information/90509/packers-vs-saints-week-13-game-time-how-to-watch-odds-more",
+        "publishedAt": "2026-12-06T06:00:00-05:00",
+        "summary": "It was quite a stretch between games that the Green Bay Packers won at the Louisiana Superdome. After winning Super Bowl XXXI there, the team went nearly 25 years before their next victory at the New Orleans Saints’ home stadium, losing three straight games and waiting all the way until 2020 to get another win [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-1277033119.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
       {
         "title": "Packers at Saints, Week 13: Opponent Preview",
         "url": "https://www.acmepackingcompany.com/green-bay-packers-analysis/90550/packers-at-saints-week-13-opponent-preview",
@@ -291,24 +309,6 @@
         "publishedAt": "2026-12-04T11:30:00-05:00",
         "summary": "Major League Baseball is currently experiencing a lockout because ownership is seeking to impose a salary cap (and salary floor) under the guise of competitive balance. The real reason is that enforcing certainty around labor costs will cause franchise values to skyrocket, and team owners will all make billions of dollars. However, this actually goes [&#8230;]",
         "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/reuters-tagreuters.com2026newsml_MT1USATODAY29461175473670944.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "Packers’ 2026 free agent class not earning much praise",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-analysis/90488/packers-2026-free-agent-class-not-earning-much-praise",
-        "publishedAt": "2026-12-04T09:38:04-05:00",
-        "summary": "ESPN’s Bill Barnwell took on the monumental task this week of ranking 165 signings from this spring’s free agent class. And as you might guess, the Packers didn’t fare particularly well. It’s not like the Packers were profligate spenders in this year’s financial avalanche, but even their relatively affordable moves haven’t yielded big dividends. Only [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2297813192.jpg?quality=90&#038;strip=all&#038;crop=0,6.4517263202306,100,78.857558071397",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "Green Bay Packers News: Late-season run has to start somewhere",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-news/90480/green-bay-packers-news-late-season-run-has-to-start-somewhere",
-        "publishedAt": "2026-12-04T09:15:00-05:00",
-        "summary": "The Green Bay Packers don’t really have much of an opportunity for a statement win on Sunday afternoon. They’re favored by nearly a touchdown over the New Orleans Saints, and anything short of a 30-point blowout win will be difficult to spin as a turning point in the season with a much harder schedule awaiting [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2192272209.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
         "source": "Acme Packing Company",
         "icon": "ACME"
       }
