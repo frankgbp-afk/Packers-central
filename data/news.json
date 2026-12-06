@@ -1,13 +1,22 @@
 {
-  "updatedAt": "2026-12-05T18:07:23.775Z",
+  "updatedAt": "2026-12-06T00:12:19.248Z",
   "sources": {
     "packers": [
       {
         "title": "Packers vs. Saints: This & that with stats",
         "url": "https://www.packers.com/news/packers-vs-saints-this-that-with-stats-week-13-2026",
-        "publishedAt": "Sat, 05 Dec 2026 15:30:00 GMT",
+        "publishedAt": "Sat, 05 Dec 2026 19:18:00 GMT",
         "summary": "Numbers on New Orleans visits, Green Bay sacks and 1,000-yard receivers",
         "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/itl50lzifqfp8reph1fi.png",
+        "source": "Packers.com",
+        "icon": "GB"
+      },
+      {
+        "title": "Packers announce roster move | Dec. 5, 2026",
+        "url": "https://www.packers.com/news/packers-announce-roster-move-dec-5-2026",
+        "publishedAt": "Sat, 05 Dec 2026 19:10:00 GMT",
+        "summary": "Green Bay elevates DT Mazi Smith for gameday vs. Saints",
+        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/otuj6ssilxu2bnsonzsb.png",
         "source": "Packers.com",
         "icon": "GB"
       },
@@ -100,18 +109,81 @@
         "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/bhlye07yepjlbpknnoyw.jpg",
         "source": "Packers.com",
         "icon": "GB"
-      },
-      {
-        "title": "Despite latest setbacks, QB Jordan Love feels Packers' best is 'right there'",
-        "url": "https://www.packers.com/news/despite-latest-setbacks-qb-jordan-love-feels-packers-best-is-right-there-dec-2-2026",
-        "publishedAt": "Wed, 02 Dec 2026 22:27:08 GMT",
-        "summary": "Saints’ pair of edge rushers key to Sunday’s matchup",
-        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/bplbmpmjgnrfzmucjvkz.png",
-        "source": "Packers.com",
-        "icon": "GB"
       }
     ],
     "espn": [
+      {
+        "title": "Fantasy football buzz: How much does Price injury impact Charbonnet?",
+        "url": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
+        "publishedAt": "2026-12-05T21:39:51Z",
+        "summary": "A season-ending injury to Seahawks rookie RB Jadarian Price could put more on the shoulders of Zach Charbonnet.",
+        "image": "https://a.espncdn.com/photo/2026/1205/r1756018_1296x729_16-9.jpg",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
+        "title": "Seahawks rookie RB Price to miss rest of season after tearing ACL in practice",
+        "url": "https://www.espn.com/nfl/story/_/id/50694733/source-seahawks-rookie-rb-jadarian-price-torn-acl",
+        "publishedAt": "2026-12-06T00:04:43Z",
+        "summary": "Seahawks rookie running back Jadarian Price will miss the rest of the season after suffering what head coach Mike Macdonald called a fluke injury to his ACL in practice.",
+        "image": "https://a.espncdn.com/photo/2026/0929/r1723223_1296x729_16-9.jpg",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
+        "title": "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
+        "url": "https://www.espn.com/nfl/story/_/id/50656912/nfl-week-13-uniforms",
+        "publishedAt": "2026-12-05T20:17:43Z",
+        "summary": "Here's a look at what each NFL team is wearing in Week 13, led by a throwback look from the Chicago Bears.",
+        "image": "https://a.espncdn.com/photo/2026/1202/1x1.jpg",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
+        "title": "Sources: QB Shough fined $50K for taking knee, not leaving field after injury",
+        "url": "https://www.espn.com/nfl/story/_/id/50693489/sources-saints-shough-fined-50k-attempt-delay-game",
+        "publishedAt": "2026-12-05T20:15:37Z",
+        "summary": "Saints quarterback Tyler Shough was fined $50,000 by the NFL this week for taking a knee instead of leaving the playing field after injuring his shoulder in what the league determined was an attempt to delay the game, according to sources.",
+        "image": "https://a.espncdn.com/photo/2026/1129/r1753167_600x400_3-2.jpg",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
+        "title": "Patriots activate WR Romeo Doubs (scapula) from IR",
+        "url": "https://www.espn.com/nfl/story/_/id/50693720/patriots-activate-wr-romeo-doubs-scapula-source-says",
+        "publishedAt": "2026-12-05T21:26:27Z",
+        "summary": "The Patriots have activated wide receiver Romeo Doubs from injured reserve ahead of Sunday's showdown against the Bills.",
+        "image": "https://a.espncdn.com/photo/2026/1205/r1755963_1296x729_16-9.jpg",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
+        "title": "Sources: Chargers QB Justin Herbert ready for return, to start vs. Buccaneers",
+        "url": "https://www.espn.com/nfl/story/_/id/50693557/sources-chargers-qb-herbert-return-buccaneers",
+        "publishedAt": "2026-12-05T18:49:56Z",
+        "summary": "Chargers quarterback Justin Herbert will start Sunday's game against the Buccaneers, sources told ESPN and NFL Network.",
+        "image": "https://a.espncdn.com/photo/2026/1109/r1743392_1296x729_16-9.jpg",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
+        "title": "Fantasy football last-minute pickups: Lemon, Perine among top candidates",
+        "url": "https://www.espn.com/fantasy/football/story/_/id/50674973/fantasy-football-streamers-last-minute-pickups-week-13",
+        "publishedAt": "2026-12-05T18:09:57Z",
+        "summary": "Matt Bowen provides potential streamers or late fill-ins if injuries or bye weeks are affecting your roster.",
+        "image": "https://a.espncdn.com/photo/2026/1204/r1755276_1296x729_16-9.jpg",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
+        "title": "Fantasy football flex and superflex rankings for Week 13",
+        "url": "https://www.espn.com/fantasy/football/story/_/id/50644681/fantasy-football-superflex-rankings-2026-qb-rb-wr-te",
+        "publishedAt": "2026-12-05T18:06:14Z",
+        "summary": "Trying to decide between a couple of closely ranked players this week? Eric Karabell's ranks are here to help.",
+        "image": "https://a.espncdn.com/photo/2026/0902/r1710593_1296x729_16-9.jpg",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
       {
         "title": "Fantasy football rankings for Week 13: Wide receiver",
         "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50648261/nfl-fantasy-football-rankings-2026-wr-wide-receiver",
@@ -147,81 +219,45 @@
         "image": "https://a.espncdn.com/photo/2026/1123/r1750172_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
-      },
-      {
-        "title": "Fantasy football rankings for Week 13: D/ST",
-        "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50648539/nfl-fantasy-football-rankings-2026-dst-defense",
-        "publishedAt": "2026-12-05T18:04:04Z",
-        "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-        "image": "https://a.espncdn.com/photo/2026/1027/r1736992_1296x729_16-9.jpg",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
-      },
-      {
-        "title": "Fantasy football rankings for Week 13: Quarterback",
-        "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50647884/nfl-fantasy-football-rankings-2026-qb-quarterback",
-        "publishedAt": "2026-12-05T18:02:39Z",
-        "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-        "image": "https://a.espncdn.com/photo/2026/1108/r1743046_1296x729_16-9.jpg",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
-      },
-      {
-        "title": "Fantasy football rankings for Week 13: Kicker",
-        "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50648493/nfl-fantasy-football-rankings-2026-k-kicker",
-        "publishedAt": "2026-12-05T18:02:16Z",
-        "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-        "image": "https://a.espncdn.com/photo/2026/0903/r1711066_1296x729_16-9.jpg",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
-      },
-      {
-        "title": "Fantasy football rankings for Week 13: IDP",
-        "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50648638/nfl-fantasy-football-rankings-2026-idp",
-        "publishedAt": "2026-12-05T18:01:49Z",
-        "summary": "Weekly fantasy football draft rankings for IDP leagues from Mike Clay, Tristan H. Cockcroft and Eric Moody.",
-        "image": "https://a.espncdn.com/photo/2026/0922/r1720597_1296x729_16-9.jpg",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
-      },
-      {
-        "title": "Sources: Commanders not adding Brandon Aiyuk off practice squad",
-        "url": "https://www.espn.com/nfl/story/_/id/50693361/sources-commanders-not-adding-brandon-aiyuk-practice-squad",
-        "publishedAt": "2026-12-05T18:04:48Z",
-        "summary": "Commanders receiver Brandon Aiyuk won't be signed off the practice squad in time for Sunday's game at Tennessee, sources told ESPN's Adam Schefter.",
-        "image": "https://a.espncdn.com/photo/2026/1205/r1755943_1296x729_16-9.jpg",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
-      },
-      {
-        "title": "DraftKings DFS cheat sheet: Best values for Sunday's main slate",
-        "url": "https://www.espn.com/fantasy/football/story/_/id/50685176/draftkings-nfl-dfs-values-week-13",
-        "publishedAt": "2026-12-05T16:49:54Z",
-        "summary": "Build a winning DFS lineup with our DraftKings NFL Week 13 cheat sheet identifying the best stacks and values",
-        "image": "https://a.espncdn.com/photo/2026/1204/r1755507_1296x729_16-9.jpg",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
-      },
-      {
-        "title": "Jaguars sign safety Jessie Bates to 3-year, $66M extension",
-        "url": "https://www.espn.com/nfl/story/_/id/50692102/jaguars-sign-safety-jessie-bates-3-year-66m-extension",
-        "publishedAt": "2026-12-05T16:32:39Z",
-        "summary": "The Jaguars have signed safety Jessie Bates III to a three-year contract extension worth $66 million, Bates' agent told ESPN's Adam Schefter.",
-        "image": "https://a.espncdn.com/photo/2026/1205/r1755869_600x400_3-2.jpg",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
-      },
-      {
-        "title": "NFL Week 13 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
-        "url": "https://www.espn.com/nfl/story/_/id/50678575/week-13-predictions-upsets-fantasy-sleepers-stats-2026",
-        "publishedAt": "2026-12-05T11:34:34Z",
-        "summary": "Multiple sacks for Micah Parsons? Rushing TD for Josh Allen? Browns upset win over the Bengals? Let's predict 15 things for the Sunday and Monday matchups.",
-        "image": "https://a.espncdn.com/photo/2026/1203/r1755298_608x342_16-9.jpg",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
       }
     ],
     "acme": [
+      {
+        "title": "Packers at Saints, Week 13: Opponent Preview",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-analysis/90550/packers-at-saints-week-13-opponent-preview",
+        "publishedAt": "2026-12-05T15:04:29-05:00",
+        "summary": "Sunday, Dec. 6, 1 p.m. ET, Caesars Superdome, FOX. Green Bay (6-5) has lost two straight, most recently 26-13 to the Rams, and comes into a must-win game against a New Orleans team (3-8) that has lost three straight. Tyler Shough is out with a shoulder injury, so Spencer Rattler starts. The Saints are 1-13 [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2191249780.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
+      {
+        "title": "Packers elevate DT Mazi Smith",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-news/90561/packers-elevate-dt-mazi-smith",
+        "publishedAt": "2026-12-05T14:59:20-05:00",
+        "summary": "The Green Bay Packers announced on Saturday that they will elevate practice squad defensive tackle Mazi Smith, who was signed in Week 7. So, along with the 53-man active roster, Smith is another option that the Packers will have to consider to make up their 48-man game-day roster. Yesterday, Green Bay listed 10 players as [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/10/gettyimages-2242458093.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
+      {
+        "title": "Anatomy of a pressure: Packers “Sand Deuce” pressure",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-analysis/90540/anatomy-of-a-pressure-packers-sand-deuce-pressure",
+        "publishedAt": "2026-12-05T14:50:53-05:00",
+        "summary": "Sand Deuce, like Nail Tracy, is a five-man pressure that looks like one coverage before the snap and plays another after it. The weak-side safety walks down into the box and blitzes through the weak B-gap. Behind him, the defense spins from a one-high look into a two-high shell, with underneath defenders reading the quarterback&#8217;s [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2306615736.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
+      {
+        "title": "Anatomy of a pressure package: Packers “Nail Tracy”",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-analysis/90531/anatomy-of-a-pressure-package-packers-nail-tracy",
+        "publishedAt": "2026-12-05T14:48:23-05:00",
+        "summary": "This season in the NFL, the 4-weak pressure schemes are the current in-style trend that defenses are leaning. One of the versions the Packers under Jonathan Gannon run is “Nail Tracy”, an unblocked nickel pressure in the B-gap. Nail Tracy isn’t what the Packers call it, which is currently unknown. The nomenclature originated with Mike [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2304809524.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
       {
         "title": "10 Packers are questionable for Week 13 game against Saints",
         "url": "https://www.acmepackingcompany.com/green-bay-packers-injuries/90526/10-packers-are-questionable-for-week-13-game-against-saints",
@@ -273,42 +309,6 @@
         "publishedAt": "2026-12-04T09:15:00-05:00",
         "summary": "The Green Bay Packers don’t really have much of an opportunity for a statement win on Sunday afternoon. They’re favored by nearly a touchdown over the New Orleans Saints, and anything short of a 30-point blowout win will be difficult to spin as a turning point in the season with a much harder schedule awaiting [&#8230;]",
         "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2192272209.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "Packers playoff picture: Green Bay can move into Wild Card position",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-nfl-playoffs/90454/packers-playoff-picture-green-bay-wild-card-standings-rams-seahawks",
-        "publishedAt": "2026-12-03T23:15:12-05:00",
-        "summary": "The Green Bay Packers are just a couple more results away from defending their turf: the seventh seed in the NFC playoffs. While the Packers started the week in the 8th spot behind the Los Angeles Rams, the Rams’ loss to the Kansas City Chiefs on Thursday Night Football has opened the door for Green [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2306927863.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "Josh Jacobs will be wearing a special glove vs. the Saints if he plays",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-news/90461/josh-jacobs-will-be-wearing-a-special-glove-vs-the-saints-if-he-plays",
-        "publishedAt": "2026-12-03T17:11:57-05:00",
-        "summary": "The Green Bay Packers’ equipment staff has been hard at work trying to figure out how to keep Josh Jacobs’ surgically repaired finger from being damaged if he does end up playing against the New Orleans Saints. Jacobs fractured his ring finger on his right hand a few weeks ago and had surgery on the [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2307328390.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "Packers Injury Report: Javon Bullard and Keisean Nixon added on Thursday",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-news/90457/packers-injury-report-javon-bullard-and-keisean-nixon-added-on-thursday",
-        "publishedAt": "2026-12-03T16:53:57-05:00",
-        "summary": "Going into Thursday, the Green Bay Packers had every member of their 53-man roster practice last week against the Los Angeles Rams, with only guard Kevin Zeitler missing Wednesday&#8217;s practice. The team seemed to be turning the corner on the injury bug that bit them early in the season. On Thursday, though, a few new [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2305006561.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "Packers Discussion: Will Josh Jacobs play on Sunday?",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-discussion/90447/packers-discussion-will-josh-jacobs-play-on-sunday",
-        "publishedAt": "2026-12-03T14:40:36-05:00",
-        "summary": "On Sunday, ESPN/NFL Network’s Ian Rapoport reported that Green Bay Packers running back Josh Jacobs is “expected” to play for the Packers against the New Orleans Saints. Since then, Jacobs — recovering from finger surgery — has been able to participate in back-to-back practices. Video from Thursday’s practice shows him taking handoffs, blocking and catching [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/11/gettyimages-2307328381.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
         "source": "Acme Packing Company",
         "icon": "ACME"
       }
