@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T00:12:19.248Z",
+  "updatedAt": "2026-12-06T07:44:30.994Z",
   "sources": {
     "packers": [
       {
@@ -113,6 +113,24 @@
     ],
     "espn": [
       {
+        "title": "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
+        "url": "https://www.espn.com/nfl/story/_/id/50656912/nfl-week-13-uniforms",
+        "publishedAt": "2026-12-06T02:28:13Z",
+        "summary": "Here's a look at what each NFL team is wearing in Week 13, led by a throwback look from the Chicago Bears.",
+        "image": "https://a.espncdn.com/photo/2026/1202/1x1.jpg",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
+        "title": "49ers' Brock Purdy arrives in New Jersey, to play Sunday vs. Giants",
+        "url": "https://www.espn.com/nfl/story/_/id/50697464/49ers-purdy-arrives-new-jersey-play-sun-vs-giants",
+        "publishedAt": "2026-12-06T01:29:16Z",
+        "summary": "Brock Purdy, listed as questionable for Sunday's game against the Giants as he awaited the birth of his second child, has arrived in N.J. and is set to play.",
+        "image": "https://a.espncdn.com/photo/2026/1124/r1750666_2_600x400_3-2.jpg",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
         "title": "Fantasy football buzz: How much does Price injury impact Charbonnet?",
         "url": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
         "publishedAt": "2026-12-05T21:39:51Z",
@@ -124,25 +142,16 @@
       {
         "title": "Seahawks rookie RB Price to miss rest of season after tearing ACL in practice",
         "url": "https://www.espn.com/nfl/story/_/id/50694733/source-seahawks-rookie-rb-jadarian-price-torn-acl",
-        "publishedAt": "2026-12-06T00:04:43Z",
-        "summary": "Seahawks rookie running back Jadarian Price will miss the rest of the season after suffering what head coach Mike Macdonald called a fluke injury to his ACL in practice.",
+        "publishedAt": "2026-12-06T01:08:04Z",
+        "summary": "Seahawks rookie running back Jadarian Price will miss the rest of the season after suffering what head coach Mike Macdonald called a fluke injury to an ACL in practice.",
         "image": "https://a.espncdn.com/photo/2026/0929/r1723223_1296x729_16-9.jpg",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
-      },
-      {
-        "title": "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
-        "url": "https://www.espn.com/nfl/story/_/id/50656912/nfl-week-13-uniforms",
-        "publishedAt": "2026-12-05T20:17:43Z",
-        "summary": "Here's a look at what each NFL team is wearing in Week 13, led by a throwback look from the Chicago Bears.",
-        "image": "https://a.espncdn.com/photo/2026/1202/1x1.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
         "title": "Sources: QB Shough fined $50K for taking knee, not leaving field after injury",
         "url": "https://www.espn.com/nfl/story/_/id/50693489/sources-saints-shough-fined-50k-attempt-delay-game",
-        "publishedAt": "2026-12-05T20:15:37Z",
+        "publishedAt": "2026-12-06T02:48:14Z",
         "summary": "Saints quarterback Tyler Shough was fined $50,000 by the NFL this week for taking a knee instead of leaving the playing field after injuring his shoulder in what the league determined was an attempt to delay the game, according to sources.",
         "image": "https://a.espncdn.com/photo/2026/1129/r1753167_600x400_3-2.jpg",
         "source": "ESPN NFL",
@@ -208,15 +217,6 @@
         "publishedAt": "2026-12-05T18:04:51Z",
         "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
         "image": "https://a.espncdn.com/photo/2026/1130/r1753758_1296x729_16-9.jpg",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
-      },
-      {
-        "title": "Fantasy football rankings for Week 13: Tight end",
-        "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50648358/nfl-fantasy-football-rankings-2026-te-tight-end",
-        "publishedAt": "2026-12-05T18:03:32Z",
-        "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-        "image": "https://a.espncdn.com/photo/2026/1123/r1750172_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       }
