@@ -1,13 +1,40 @@
 {
-  "updatedAt": "2026-12-06T17:57:39.584Z",
+  "updatedAt": "2026-12-07T00:20:24.109Z",
   "sources": {
     "packers": [
       {
+        "title": "Game recap: 5 takeaways from Packers' victory over Saints",
+        "url": "https://www.packers.com/news/game-recap-5-takeaways-from-packers-victory-over-saints-dec-6-2026",
+        "publishedAt": "Sun, 06 Dec 2026 22:35:45 GMT",
+        "summary": "Explosive passing game carried the day",
+        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/judh0gregpv9hm2vzgkp.png",
+        "source": "Packers.com",
+        "icon": "GB"
+      },
+      {
+        "title": "Rapid reaction: Packers got the win, but still need to be better",
+        "url": "https://www.packers.com/news/rapid-reaction-packers-got-the-win-but-still-need-to-be-better-dec-6-2026",
+        "publishedAt": "Sun, 06 Dec 2026 22:33:00 GMT",
+        "summary": "All three phases remain very up and down as stretch run arrives",
+        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/fv4qvizb9fihs3gmka4g.png",
+        "source": "Packers.com",
+        "icon": "GB"
+      },
+      {
+        "title": "Packers defeat Saints, 33-20",
+        "url": "https://www.packers.com/news/packers-saints-in-game-updates-week-13-2026",
+        "publishedAt": "Sun, 06 Dec 2026 21:16:00 GMT",
+        "summary": "Green Bay back in the win column at 7-5",
+        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/jhsntjzra66tpfthjlhf.png",
+        "source": "Packers.com",
+        "icon": "GB"
+      },
+      {
         "title": "Live Chat: Packers vs. Saints | Week 13",
         "url": "https://www.packers.com/news/live-chat-packers-vs-saints-week-13-2026",
-        "publishedAt": "Sun, 06 Dec 2026 22:00:00 GMT",
+        "publishedAt": "Sun, 06 Dec 2026 21:00:00 GMT",
         "summary": "Follow the Green Bay Packers vs. New Orleans Saints game with live updates from Caesars Superdome.",
-        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/gyfoh3uew4sxkbzjzaus.png",
+        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/nivu5ykjkdn1blaxmral.png",
         "source": "Packers.com",
         "icon": "GB"
       },
@@ -82,146 +109,164 @@
         "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/splcpbl1ihe98vzudgqi.png",
         "source": "Packers.com",
         "icon": "GB"
-      },
-      {
-        "title": "Josh Jacobs pushing to play, bring juice to Packers' run game",
-        "url": "https://www.packers.com/news/josh-jacobs-pushing-to-play-bring-juice-to-packers-run-game-dec-4-2026",
-        "publishedAt": "Fri, 04 Dec 2026 15:00:00 GMT",
-        "summary": "Green Bay running back adjusting to surgically repaired finger",
-        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/bf7qt0q4fvsdgmgtcxbr.png",
-        "source": "Packers.com",
-        "icon": "GB"
-      },
-      {
-        "title": "Inbox: It's about them",
-        "url": "https://www.packers.com/news/inbox-it-s-about-them-dec-4-2026",
-        "publishedAt": "Fri, 04 Dec 2026 14:30:00 GMT",
-        "summary": "They speak to never knowing where a season will go",
-        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/cz4zdcrjjypnjbqk7sti.jpg",
-        "source": "Packers.com",
-        "icon": "GB"
-      },
-      {
-        "title": "Packers-Saints Injury Report | Dec. 3, 2026",
-        "url": "https://www.packers.com/news/packers-saints-injury-report-dec-3-2026",
-        "publishedAt": "Thu, 03 Dec 2026 21:37:17 GMT",
-        "summary": "",
-        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/hnoe9ujjoodlpaotp12s.png",
-        "source": "Packers.com",
-        "icon": "GB"
       }
     ],
     "espn": [
       {
-        "title": "Bengals WR Tee Higgins a last-minute scratch vs. Browns; 2nd straight game out",
-        "url": "https://www.espn.com/nfl/story/_/id/50703237/bengals-wr-tee-higgins-last-minute-scratch-browns",
-        "publishedAt": "2026-12-06T17:11:30Z",
-        "summary": "Bengals wide receiver Tee Higgins was a last-minute scratch for Sunday's game against the Browns at Huntington Bank Field.",
-        "image": "https://a.espncdn.com/photo/2026/1206/r1756357_1296x729_16-9.jpg",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
-      },
-      {
-        "title": "NFL Week 13 arrivals: Rome Odunze leads pregame fashion",
-        "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion",
-        "publishedAt": "2026-12-06T16:51:55Z",
-        "summary": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
-        "image": "https://a.espncdn.com/photo/2026/1206/r1756353_608x342_16-9.png",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
-      },
-      {
-        "title": "Fantasy football Week 13 inactives: Who's in and who's out?",
-        "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50675196/fantasy-football-injuries-nfl-week-13-inactive-active",
-        "publishedAt": "2026-12-06T16:57:51Z",
-        "summary": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
-        "image": "https://a.espncdn.com/photo/2026/1117/r1747129_800x450_16-9.jpg",
+        "title": "Broncos push through grief, roll past Dolphins 41-10 as they pay tribute to Jamar Cain",
+        "url": "http://www.espn.com/nfl/recap?gameId=401873103",
+        "publishedAt": "2026-12-07T00:10:33Z",
+        "summary": "— The Denver Broncos produced their best all-around game of the season Sunday, powering through heavy hearts and the Miami Dolphins alike for a resounding 41-10 victory while ",
+        "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873103.png?templateId=espn.applewatch.awayhome.1",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
         "title": "Week 13 NFL highlights: Best plays, moments, touchdowns, more",
         "url": "https://www.espn.com/nfl/story/_/id/50702100/week-13-highlights-sunday-best-plays-touchdowns-2026",
-        "publishedAt": "2026-12-06T16:39:50Z",
+        "publishedAt": "2026-12-07T00:09:33Z",
         "summary": "Check here for all of the top moments, TDs and analysis from Sunday's games.",
-        "image": "https://a.espncdn.com/photo/2026/1206/r1756299_608x342_16-9.jpg",
+        "image": "https://a.espncdn.com/photo/2026/1206/r1756462_608x342_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Schefter: Surgery could mean end of Deshaun Watson's playing career",
-        "url": "https://www.espn.com/video/clip/_/id/50702168/surgery-mean-end-deshaun-watson-playing-career",
-        "publishedAt": "2026-12-06T15:04:55Z",
-        "summary": "Schefter: Surgery could mean end of Deshaun Watson's playing career",
-        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/dm_261206_watson/dm_261206_watson.jpg",
+        "title": "Brock Purdy caps whirlwind weekend by leading 49ers to win",
+        "url": "https://www.espn.com/nfl/story/_/id/50708996/brock-purdy-whirlwind-weekend-49ers-win-giants",
+        "publishedAt": "2026-12-07T00:07:00Z",
+        "summary": "Brock Purdy made it from the Bay Area to the East Coast after the birth of his daughter Friday night to lead the Niners to a win over the Giants.",
+        "image": "https://a.espncdn.com/photo/2026/1206/r1756574_600x400_3-2.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Fantasy football rankings Week 13: PPR and superflex",
-        "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26main-49797082/fantasy-football-rankings-2026-qb-rb-wr-te-dst",
-        "publishedAt": "2026-12-06T13:31:17Z",
-        "summary": "Weekly composite ranks for each position in PPR and IDP formats, as well as Eric Karabell's superflex ranks.",
-        "image": "https://a.espncdn.com/photo/2026/0903/r1711051_1296x729_16-9.jpg",
+        "title": "Caleb Williams, Joe Burrow headline weatherproof Week 13 fashion",
+        "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion",
+        "publishedAt": "2026-12-07T00:04:08Z",
+        "summary": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
+        "image": "https://a.espncdn.com/photo/2026/1206/r1756518_608x342_16-9.png",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Fantasy football flex and superflex rankings for Week 13",
-        "url": "https://www.espn.com/fantasy/football/story/_/id/50644681/fantasy-football-superflex-rankings-2026-qb-rb-wr-te",
-        "publishedAt": "2026-12-06T13:31:39Z",
-        "summary": "Trying to decide between a couple of closely ranked players this week? Eric Karabell's ranks are here to help.",
-        "image": "https://a.espncdn.com/photo/2026/0902/r1710593_1296x729_16-9.jpg",
+        "title": "Week 13 winners and losers: Carnell Tate and Rome Odunze deliver; Joe Burrow flops",
+        "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayHighLows-50707586/nfl-week-13-fantasy-football-winners-losers-injuries-rankings-more",
+        "publishedAt": "2026-12-07T00:03:46Z",
+        "summary": "Carnell Tate and Rome Odunze propelled fantasy teams in Week 13, while Joe Burrow led the biggest disappointments.",
+        "image": "https://a.espncdn.com/photo/2026/1206/r1756595_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Fantasy football rankings for Week 13: Wide receiver",
-        "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50648261/nfl-fantasy-football-rankings-2026-wr-wide-receiver",
-        "publishedAt": "2026-12-06T13:30:55Z",
-        "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-        "image": "https://a.espncdn.com/photo/2026/0903/r1711058_1296x729_16-9.jpg",
+        "title": "Shedeur Sanders pays homage to dad Deion with high step in Browns' win",
+        "url": "https://www.espn.com/nfl/story/_/id/50708715/shedeur-sanders-pays-homage-dad-deion-high-step-win",
+        "publishedAt": "2026-12-06T23:50:44Z",
+        "summary": "Shedeur Sanders paid homage to his father Deion Sanders with an impromptu high step as part of his 75-yard rushing effort in the Browns' victory.",
+        "image": "https://a.espncdn.com/photo/2026/1206/r1756571_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Fantasy football rankings for Week 13: Running back",
-        "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50648044/nfl-fantasy-football-rankings-2026-rb-running-back",
-        "publishedAt": "2026-12-06T13:30:20Z",
-        "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-        "image": "https://a.espncdn.com/photo/2026/1130/r1753758_1296x729_16-9.jpg",
+        "title": "Giants downplay Malik Nabers' sideline outburst in loss to 49ers",
+        "url": "https://www.espn.com/nfl/story/_/id/50708668/giants-downplay-malik-nabers-sideline-outburst-loss-49ers",
+        "publishedAt": "2026-12-07T00:09:14Z",
+        "summary": "Giants receiver Malik Nabers was seen yelling in the direction of quarterback J.J. McCarthy and quarterbacks coach Brian Callahan during Sunday's loss to the 49ers. Those involved downplayed the situation after the game.",
+        "image": "https://a.espncdn.com/photo/2026/1206/r1756610_600x400_3-2.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Fantasy football rankings for Week 13: D/ST",
-        "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50648539/nfl-fantasy-football-rankings-2026-dst-defense",
-        "publishedAt": "2026-12-06T13:30:38Z",
-        "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-        "image": "https://a.espncdn.com/photo/2026/1027/r1736992_1296x729_16-9.jpg",
+        "title": "Chase Brown, Bengals acknowledge frustration with ground game stuck in neutral",
+        "url": "https://www.espn.com/nfl/story/_/id/50708534/chase-brown-bengals-say-rushing-attack-needs-better",
+        "publishedAt": "2026-12-06T23:32:58Z",
+        "summary": "After another lackluster rushing game, Bengals RB Chase Brown acknowledged a bit of frustration with his lack of touches.",
+        "image": "https://a.espncdn.com/photo/2026/1206/r1756578_600x600_1-1.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Fantasy football rankings for Week 13: Quarterback",
-        "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50647884/nfl-fantasy-football-rankings-2026-qb-quarterback",
-        "publishedAt": "2026-12-06T13:29:44Z",
-        "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-        "image": "https://a.espncdn.com/photo/2026/1108/r1743046_1296x729_16-9.jpg",
+        "title": "Titans' Saleh enthused by QB Ward's play, connection with WR Tate",
+        "url": "https://www.espn.com/nfl/story/_/id/50708457/saleh-enthused-qb-ward-play-connection-wr-tate",
+        "publishedAt": "2026-12-06T23:50:32Z",
+        "summary": "Cam Ward gave something for Titans fans to be excited about after throwing for 285 yards and two TDs while connecting on big plays with rookie Carnell Tate.",
+        "image": "https://a.espncdn.com/photo/2026/1206/r1756564_600x400_3-2.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Fantasy football rankings for Week 13: Kicker",
-        "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50648493/nfl-fantasy-football-rankings-2026-k-kicker",
-        "publishedAt": "2026-12-06T13:29:21Z",
-        "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-        "image": "https://a.espncdn.com/photo/2026/0903/r1711066_1296x729_16-9.jpg",
+        "title": "NFL Week 13: Big takeaways, questions and fantasy spin from Sunday's games",
+        "url": "https://www.espn.com/nfl/story/_/id/50703785/week-13-sunday-games-takeaways-questions-2026",
+        "publishedAt": "2026-12-06T23:21:37Z",
+        "summary": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each Sunday game. Here's what we learned from Week 13.",
+        "image": "https://a.espncdn.com/photo/2026/1206/r1756474_608x342_16-9.jpg",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
+        "title": "Malik Mustapha, C.J. West exit Niners' win with injuries",
+        "url": "https://www.espn.com/nfl/story/_/id/50708134/malik-mustapha-cj-west-exit-niners-win-injuries",
+        "publishedAt": "2026-12-07T00:12:08Z",
+        "summary": "Malik Mustapha (forearm) and defensive tackle C.J. West (knee) left Sunday's win against the New York Giants because of injuries and did not return.",
+        "image": "https://a.espncdn.com/photo/2026/1206/r1756575_600x600_1-1.jpg",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
+        "title": "Why Michael Florio has mixed emotions about Omarion Hampton's Week 13",
+        "url": "https://www.espn.com/video/clip/_/id/50708060/why-michael-florio-mixed-emotions-omarion-hampton-week-13",
+        "publishedAt": "2026-12-06T22:56:46Z",
+        "summary": "Why Michael Florio has mixed emotions about Omarion Hampton's Week 13",
+        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/dm_261206_florio_on_hampton/dm_261206_florio_on_hampton.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       }
     ],
     "acme": [
+      {
+        "title": "Packers Winners and Losers: Week 13 vs. the Saints",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-scores-results/90570/packers-winners-and-losers-week-13-vs-the-saints",
+        "publishedAt": "2026-12-06T18:31:11-05:00",
+        "summary": "After a two-game skid, and for the first time in nearly a month, the Green Bay Packers have won a game. It looked like it might be a doozy, and then they decided to make it a fun one, beating the New Orleans Saints 33-20 on Sunday. Saints starting QB Tyler Shough was out with [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2308058351.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
+      {
+        "title": "Packers Snap Counts: Micah Parsons still under half of the defense’s snaps",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-depth-chart/90588/packers-snap-counts-micah-parsons-still-under-half-of-the-defenses-snaps",
+        "publishedAt": "2026-12-06T17:36:23-05:00",
+        "summary": "There were a couple of changes to the Green Bay Packers’ depth chart this week, and injuries added more adjustments on top of that. The big headliner for our weekly breakdown of the Packers’ snap counts, though, is that edge defender Micah Parsons is still seeing a limited number of plays on defense. Today against [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2307994716.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
+      {
+        "title": "Matt LaFleur: ‘The blueprint’ of running on the Packers’ defense ‘is kind of out’",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-news/90590/matt-lafleur-the-blueprint-of-running-on-the-packers-defense-is-kind-of-out",
+        "publishedAt": "2026-12-06T17:06:54-05:00",
+        "summary": "Outside of the Atlanta game, when the Green Bay Packers’ defenders were slipping around and missing tackles on all-world talent Bijan Robinson, the team had not really played poor run defense prior to their bye week. In the two games following their bye week, though, Green Bay’s run defense has given up 140 yards on [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2308573026.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
+      {
+        "title": "Packers vs. Saints Final Score: Deep ball returns as Green Bay cruises to 33-20 win",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-news/90576/packers-vs-saints-final-score-deep-ball-returns-as-green-bay-cruises-to-33-20-win",
+        "publishedAt": "2026-12-06T16:17:48-05:00",
+        "summary": "The Green Bay Packers allowed more than 200 yards on the ground and did not convert a third down until halfway through the fourth quarter of Sunday’s game against the New Orleans Saints. And yet, the Packers ended up pulling away on Sunday of Week 13, posting one of their biggest scoring performances of the [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2308576566.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
+      {
+        "title": "Packers vs. Saints, Week 13 Live Game Discussion",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-discussion/90514/packers-vs-saints-week-13-live-game-discussion",
+        "publishedAt": "2026-12-06T12:45:00-05:00",
+        "summary": "It’s nearly time for the Green Bay Packers to kick off once again. Today, the Packers are down on the bayou to face the New Orleans Saints in a matchup of NFC teams that have failed to live up to their potential through the first 12 weeks of the season. Both teams sit in last [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-1277033107.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
       {
         "title": "Fans overwhelmingly believe that the Packers will miss the playoffs",
         "url": "https://www.acmepackingcompany.com/green-bay-packers-discussion/90507/fans-overwhelmingly-believe-that-the-packers-will-miss-the-playoffs",
@@ -264,51 +309,6 @@
         "publishedAt": "2026-12-05T14:50:53-05:00",
         "summary": "Sand Deuce, like Nail Tracy, is a five-man pressure that looks like one coverage before the snap and plays another after it. The weak-side safety walks down into the box and blitzes through the weak B-gap. Behind him, the defense spins from a one-high look into a two-high shell, with underneath defenders reading the quarterback&#8217;s [&#8230;]",
         "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2306615736.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "Anatomy of a pressure package: Packers “Nail Tracy”",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-analysis/90531/anatomy-of-a-pressure-package-packers-nail-tracy",
-        "publishedAt": "2026-12-05T14:48:23-05:00",
-        "summary": "This season in the NFL, the 4-weak pressure schemes are the current in-style trend that defenses are leaning. One of the versions the Packers under Jonathan Gannon run is “Nail Tracy”, an unblocked nickel pressure in the B-gap. Nail Tracy isn’t what the Packers call it, which is currently unknown. The nomenclature originated with Mike [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2304809524.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "10 Packers are questionable for Week 13 game against Saints",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-injuries/90526/10-packers-are-questionable-for-week-13-game-against-saints",
-        "publishedAt": "2026-12-04T16:39:27-05:00",
-        "summary": "On the bright side, none of the players on the Green Bay Packers’ 53-man roster have been ruled out, or even carry a doubtful status, on the team’s Friday injury report ahead of their week 13 game with the New Orleans Saints. Then again, a whopping ten players are listed as questionable, which is a [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2306098570.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "NFL predictions: Looking for a comfortable Packers win over Saints",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-odds/90394/packers-vs-saints-predictions-week-13-picks",
-        "publishedAt": "2026-12-04T14:30:00-05:00",
-        "summary": "Can the Green Bay Packers please just give their fans something nice now that we’re well and truly into the holiday season? Please? Pretty please? That’s what Acme Packing Company’s writers are hoping for on Sunday when the Packers face the New Orleans Saints. This game is sure to have the second-biggest point spread in [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2191410954.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "Rookie explosions highlight Packers’ best performances against Saints",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-history/90498/rookie-explosions-highlight-packers-best-performances-against-saints",
-        "publishedAt": "2026-12-04T12:30:00-05:00",
-        "summary": "The New Orleans Saints are what former Packers coach Mike McCarthy would have called an “uncommon opponent.” They’ve met just 29 times in their combined history, and just 12 of those meetings have come in the 21st century.&#160; But however limited their history might be, there are plenty of wonderful little nuggets and goodies to [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-124179681.jpg?quality=90&#038;strip=all&#038;crop=0,1.5913239349101,100,76.920462930599",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "The Packers’ ownership structure remains the best in sports",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-history/90492/the-packers-ownership-structure-remains-the-best-in-sports",
-        "publishedAt": "2026-12-04T11:30:00-05:00",
-        "summary": "Major League Baseball is currently experiencing a lockout because ownership is seeking to impose a salary cap (and salary floor) under the guise of competitive balance. The real reason is that enforcing certainty around labor costs will cause franchise values to skyrocket, and team owners will all make billions of dollars. However, this actually goes [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/reuters-tagreuters.com2026newsml_MT1USATODAY29461175473670944.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
         "source": "Acme Packing Company",
         "icon": "ACME"
       }

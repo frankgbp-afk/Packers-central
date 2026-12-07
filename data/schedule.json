@@ -320,11 +320,11 @@
       "network": "FOX",
       "venue": "Caesars Superdome",
       "kickoff": "2026-12-06T18:00:00.000Z",
-      "status": "live",
-      "statusDetail": "11:57 - 2nd",
-      "packersScore": null,
-      "opponentScore": null,
-      "result": null,
+      "status": "final",
+      "statusDetail": "Final",
+      "packersScore": 33,
+      "opponentScore": 20,
+      "result": "W",
       "eventUrl": "https://www.espn.com/nfl/game/_/gameId/401873099"
     },
     {
@@ -433,5 +433,5 @@
       "eventUrl": "https://www.espn.com/nfl/game/_/gameId/401873176"
     }
   ],
-  "updatedAt": "2026-12-06T18:53:11.529Z"
+  "updatedAt": "2026-12-07T00:20:23.812Z"
 }
