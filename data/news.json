@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T00:20:24.109Z",
+  "updatedAt": "2026-12-07T13:43:40.741Z",
   "sources": {
     "packers": [
       {
@@ -8,6 +8,15 @@
         "publishedAt": "Sun, 06 Dec 2026 22:35:45 GMT",
         "summary": "Explosive passing game carried the day",
         "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/judh0gregpv9hm2vzgkp.png",
+        "source": "Packers.com",
+        "icon": "GB"
+      },
+      {
+        "title": "Game notes: Christian Watson, Matthew Golden lift Packers on their 1K day",
+        "url": "https://www.packers.com/news/game-notes-christian-watson-matthew-golden-lift-packers-on-their-1k-day-dec-6-2026",
+        "publishedAt": "Sun, 06 Dec 2026 22:34:00 GMT",
+        "summary": "Green Bay’s defense survives with sacks, takeaways",
+        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/iffqflc4issjtciz9ht1.png",
         "source": "Packers.com",
         "icon": "GB"
       },
@@ -100,128 +109,164 @@
         "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/juub9hq3frkzqecttpev.png",
         "source": "Packers.com",
         "icon": "GB"
-      },
-      {
-        "title": "Packers announce roster moves | Dec. 4, 2026",
-        "url": "https://www.packers.com/news/packers-announce-roster-moves-dec-4-2026",
-        "publishedAt": "Fri, 04 Dec 2026 21:00:00 GMT",
-        "summary": "Green Bay signs S Jason Pinnock to the practice squad, releases EDGE Arron Mosby",
-        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/splcpbl1ihe98vzudgqi.png",
-        "source": "Packers.com",
-        "icon": "GB"
       }
     ],
     "espn": [
       {
-        "title": "Broncos push through grief, roll past Dolphins 41-10 as they pay tribute to Jamar Cain",
-        "url": "http://www.espn.com/nfl/recap?gameId=401873103",
-        "publishedAt": "2026-12-07T00:10:33Z",
-        "summary": "— The Denver Broncos produced their best all-around game of the season Sunday, powering through heavy hearts and the Miami Dolphins alike for a resounding 41-10 victory while ",
-        "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873103.png?templateId=espn.applewatch.awayhome.1",
+        "title": "Week 13 losses for AFC 1-seed contenders: What now for Bills, Bengals, Jaguars?",
+        "url": "https://www.espn.com/nfl/story/_/id/50704266/week-13-afc-top-seed-race-bills-bengals-jaguars-losses",
+        "publishedAt": "2026-12-07T13:26:06Z",
+        "summary": "Were flaws exposed for Jacksonville, Buffalo and Cincinnati in their Week 13 losses? What now for all three teams in a tight race for the AFC's top seed?",
+        "image": "https://a.espncdn.com/photo/2026/1206/barnwell-wk13-16x9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Week 13 NFL highlights: Best plays, moments, touchdowns, more",
-        "url": "https://www.espn.com/nfl/story/_/id/50702100/week-13-highlights-sunday-best-plays-touchdowns-2026",
-        "publishedAt": "2026-12-07T00:09:33Z",
-        "summary": "Check here for all of the top moments, TDs and analysis from Sunday's games.",
-        "image": "https://a.espncdn.com/photo/2026/1206/r1756462_608x342_16-9.jpg",
+        "title": "2027 NFL draft questions: What to know on top prospects, QBs, risers, early picks",
+        "url": "https://www.espn.com/nfl/draft2027/story/_/id/50670168/2027-nfl-draft-questions-top-prospects-qb-risers-picks",
+        "publishedAt": "2026-12-07T11:04:30Z",
+        "summary": "Could Jeremiah Smith go No. 1? How many QBs will go on Day 1? Which NFL teams need defense? And who could rise at the combine? Let's answer big draft questions.",
+        "image": "https://a.espncdn.com/photo/2026/0424/260430_nfl_jordan-reid-mock-draft_16x9_608x342.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Brock Purdy caps whirlwind weekend by leading 49ers to win",
-        "url": "https://www.espn.com/nfl/story/_/id/50708996/brock-purdy-whirlwind-weekend-49ers-win-giants",
-        "publishedAt": "2026-12-07T00:07:00Z",
-        "summary": "Brock Purdy made it from the Bay Area to the East Coast after the birth of his daughter Friday night to lead the Niners to a win over the Giants.",
-        "image": "https://a.espncdn.com/photo/2026/1206/r1756574_600x400_3-2.jpg",
+        "title": "What makes Seahawks star Jaxon Smith-Njigba the best receiver in the NFL?",
+        "url": "https://www.espn.com/nfl/story/_/id/50695748/seattle-seahawks-makes-jaxon-smith-njigba-good",
+        "publishedAt": "2026-12-07T11:00:11Z",
+        "summary": "JSN is on pace to break the NFL receiving yards record. His teammates, opponents and coaches told us what makes him so dominant.",
+        "image": "https://a.espncdn.com/photo/2026/1206/nfl_what_makes_jaxon_so_good_new_16x9_608x342.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Caleb Williams, Joe Burrow headline weatherproof Week 13 fashion",
-        "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion",
-        "publishedAt": "2026-12-07T00:04:08Z",
-        "summary": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
-        "image": "https://a.espncdn.com/photo/2026/1206/r1756518_608x342_16-9.png",
+        "title": "2027 NFL draft order projections for Round 1, chances for top pick after Week 13",
+        "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks",
+        "publishedAt": "2026-12-07T11:00:13Z",
+        "summary": "ESPN's Football Power Index projects the NFL draft order for Round 1, complete with each team's chances to pick in the top 10 through most of Week 13.",
+        "image": "https://a.espncdn.com/photo/2026/0601/r1666608_608x342_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Week 13 winners and losers: Carnell Tate and Rome Odunze deliver; Joe Burrow flops",
-        "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayHighLows-50707586/nfl-week-13-fantasy-football-winners-losers-injuries-rankings-more",
-        "publishedAt": "2026-12-07T00:03:46Z",
-        "summary": "Carnell Tate and Rome Odunze propelled fantasy teams in Week 13, while Joe Burrow led the biggest disappointments.",
-        "image": "https://a.espncdn.com/photo/2026/1206/r1756595_1296x729_16-9.jpg",
+        "title": "How Cowboys' CeeDee Lamb 'upped the ante' to stay healthy",
+        "url": "https://www.espn.com/nfl/story/_/id/50702167/dallas-cowboys-ceedee-lamb-acupuncture-staying-healthy",
+        "publishedAt": "2026-12-07T11:00:03Z",
+        "summary": "Lamb doesn't like needles but has leaned into acupuncture as part of a weeklong process to be at his peak.",
+        "image": "https://a.espncdn.com/photo/2026/1206/r1756296_608x342_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Shedeur Sanders pays homage to dad Deion with high step in Browns' win",
-        "url": "https://www.espn.com/nfl/story/_/id/50708715/shedeur-sanders-pays-homage-dad-deion-high-step-win",
-        "publishedAt": "2026-12-06T23:50:44Z",
-        "summary": "Shedeur Sanders paid homage to his father Deion Sanders with an impromptu high step as part of his 75-yard rushing effort in the Browns' victory.",
-        "image": "https://a.espncdn.com/photo/2026/1206/r1756571_1296x729_16-9.jpg",
+        "title": "QB Tommy DeVito stepped up when the Patriots needed him most: Can it continue?",
+        "url": "https://www.espn.com/nfl/story/_/id/50711260/patriots-bills-tommy-devito-qb-week-13-win-stats",
+        "publishedAt": "2026-12-07T12:09:21Z",
+        "summary": "New England's playoff chances jumped after a win over Buffalo on Sunday. Can DeVito and the Patriots keep it rolling versus the Vikings on Thursday?",
+        "image": "https://a.espncdn.com/photo/2026/1207/r1756735_608x342_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Giants downplay Malik Nabers' sideline outburst in loss to 49ers",
-        "url": "https://www.espn.com/nfl/story/_/id/50708668/giants-downplay-malik-nabers-sideline-outburst-loss-49ers",
-        "publishedAt": "2026-12-07T00:09:14Z",
-        "summary": "Giants receiver Malik Nabers was seen yelling in the direction of quarterback J.J. McCarthy and quarterbacks coach Brian Callahan during Sunday's loss to the 49ers. Those involved downplayed the situation after the game.",
-        "image": "https://a.espncdn.com/photo/2026/1206/r1756610_600x400_3-2.jpg",
+        "title": "2026 NFL playoff picture: Chances to make it, risers and fallers after Week 13",
+        "url": "https://www.espn.com/nfl/story/_/id/49745176/2026-nfl-playoff-predictions-afc-nfc-odds-super-bowl",
+        "publishedAt": "2026-12-07T13:33:02Z",
+        "summary": "With one game left in Week 13, we're looking at how the 14-team playoff picture could line up en route to the Super Bowl. Which teams can still make the field?",
+        "image": "https://a.espncdn.com/photo/2026/0806/nfl_probs_v1_1296x729.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Chase Brown, Bengals acknowledge frustration with ground game stuck in neutral",
-        "url": "https://www.espn.com/nfl/story/_/id/50708534/chase-brown-bengals-say-rushing-attack-needs-better",
-        "publishedAt": "2026-12-06T23:32:58Z",
-        "summary": "After another lackluster rushing game, Bengals RB Chase Brown acknowledged a bit of frustration with his lack of touches.",
-        "image": "https://a.espncdn.com/photo/2026/1206/r1756578_600x600_1-1.jpg",
+        "title": "Texans preach accountability after loss to Steelers further sinks playoff hopes",
+        "url": "https://www.espn.com/nfl/story/_/id/50712092/texans-preach-accountability-late-game-defeat-steelers-sinks-playoff-hopes",
+        "publishedAt": "2026-12-07T13:16:26Z",
+        "summary": "Texans coach DeMeco Ryans said he doesn't regret having All-Pro defensive end Will Anderson drop into coverage on a pivotal third down in Houston's 13-10 loss to Pittsburgh on Sunday night -- a defeat that all but evaporated the Texans' playoff chances.",
+        "image": "https://a.espncdn.com/photo/2026/1207/r1756765_600x400_3-2.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Titans' Saleh enthused by QB Ward's play, connection with WR Tate",
-        "url": "https://www.espn.com/nfl/story/_/id/50708457/saleh-enthused-qb-ward-play-connection-wr-tate",
-        "publishedAt": "2026-12-06T23:50:32Z",
-        "summary": "Cam Ward gave something for Titans fans to be excited about after throwing for 285 yards and two TDs while connecting on big plays with rookie Carnell Tate.",
-        "image": "https://a.espncdn.com/photo/2026/1206/r1756564_600x400_3-2.jpg",
+        "title": "Dominant defense fuels Steelers to second straight win, AFC North lead",
+        "url": "https://www.espn.com/nfl/story/_/id/50711979/defense-fuels-steelers-win-vs-texans-afc-north-lead",
+        "publishedAt": "2026-12-07T13:17:20Z",
+        "summary": "Behind a dominant effort from their defense, the Steelers gutted out a rainy, muddy 13-10 win against the Texans on Sunday night to reclaim the top spot in the AFC North.",
+        "image": "https://a.espncdn.com/photo/2026/1207/r1756761_600x400_3-2.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
         "title": "NFL Week 13: Big takeaways, questions and fantasy spin from Sunday's games",
         "url": "https://www.espn.com/nfl/story/_/id/50703785/week-13-sunday-games-takeaways-questions-2026",
-        "publishedAt": "2026-12-06T23:21:37Z",
+        "publishedAt": "2026-12-07T05:42:45Z",
         "summary": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each Sunday game. Here's what we learned from Week 13.",
-        "image": "https://a.espncdn.com/photo/2026/1206/r1756474_608x342_16-9.jpg",
+        "image": "https://a.espncdn.com/photo/2026/1207/r1756635_608x342_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Malik Mustapha, C.J. West exit Niners' win with injuries",
-        "url": "https://www.espn.com/nfl/story/_/id/50708134/malik-mustapha-cj-west-exit-niners-win-injuries",
-        "publishedAt": "2026-12-07T00:12:08Z",
-        "summary": "Malik Mustapha (forearm) and defensive tackle C.J. West (knee) left Sunday's win against the New York Giants because of injuries and did not return.",
-        "image": "https://a.espncdn.com/photo/2026/1206/r1756575_600x600_1-1.jpg",
+        "title": "Steelers poke fun at Texans after SNF win to headline NFL Week 13 trolls",
+        "url": "https://www.espn.com/nfl/story/_/id/50707547/nfl-week-13-trolls",
+        "publishedAt": "2026-12-07T05:10:43Z",
+        "summary": "NFL teams remained petty in Week 13, led by posts from the Pittsburgh Steelers aimed at the Houston Texans.",
+        "image": "https://a.espncdn.com/photo/2026/1207/r1756738_608x342_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Why Michael Florio has mixed emotions about Omarion Hampton's Week 13",
-        "url": "https://www.espn.com/video/clip/_/id/50708060/why-michael-florio-mixed-emotions-omarion-hampton-week-13",
-        "publishedAt": "2026-12-06T22:56:46Z",
-        "summary": "Why Michael Florio has mixed emotions about Omarion Hampton's Week 13",
-        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/dm_261206_florio_on_hampton/dm_261206_florio_on_hampton.jpg",
+        "title": "Week 13 NFL highlights: Best plays, moments, touchdowns, more",
+        "url": "https://www.espn.com/nfl/story/_/id/50702100/week-13-highlights-sunday-best-plays-touchdowns-2026",
+        "publishedAt": "2026-12-07T04:34:01Z",
+        "summary": "Check here for all of the top moments, TDs and analysis from Sunday's games.",
+        "image": "https://a.espncdn.com/photo/2026/1206/r1756462_608x342_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       }
     ],
     "acme": [
+      {
+        "title": "NFL Draft: Tracking declarations for 2027 prospects",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-draft/90274/nfl-draft-tracking-declarations-for-2027-prospects",
+        "publishedAt": "2026-12-07T02:16:34-05:00",
+        "summary": "With the college football season winding down, underclassmen are going to start making their declarations for the 2027 NFL Draft in the coming days. This year, underclassmen declarations are going to be more important than ever, as only fifth-year seniors are going to run out of college eligibility this season. Moving forward, college athletes have [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/11/gettyimages-2307182830.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
+      {
+        "title": "The Packers didn’t understand the NFL’s punt rules",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-analysis/90645/the-packers-didnt-understand-the-nfls-punt-rules",
+        "publishedAt": "2026-12-07T00:08:02-05:00",
+        "summary": "The punt is a weird play, and it’s only weirder in the NFL — which uses different rules than college football and high school football. In the other levels of the sport, every player on the kicking team can leave downfield to cover a kick at the snap of the ball. In the NFL, only [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/Screenshot-2026-12-06-at-8.19.07-PM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
+      {
+        "title": "Packers By The Numbers: Stats from the Week 13 win over the Saints",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-analysis/90626/packers-by-the-numbers-stats-from-the-week-13-win-over-the-saints",
+        "publishedAt": "2026-12-06T23:30:35-05:00",
+        "summary": "As we do every week in this space, we’re looking at some stats from the Green Bay Packers’ most recent game, courtesy of SumerSports. Today we’re looking at the 33-20 win over the New Orleans Saints in Week 13. Offense A bit more balance to the Packers offense this week in terms of Personnel usage [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2308058288.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
+      {
+        "title": "Packers vs. Bills odds: Opening lines for Week 14 matchup",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-odds/90567/packers-vs-bills-odds-week-14-opening-lines-point-spread-total",
+        "publishedAt": "2026-12-06T21:00:00-05:00",
+        "summary": "The Buffalo Bills may have lost on Sunday afternoon in Week 13, but that doesn’t mean that the Green Bay Packers will be favored when the two teams meet next weekend on Sunday Night Football. The Packers’ 33-20 victory over the New Orleans Saints was just their third win by more than 10 points this [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2308581956.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
+      {
+        "title": "Packers Playoff Picture: Green Bay is in striking distance",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-nfl-playoffs/90611/packers-playoff-picture-green-bay-is-in-striking-distance",
+        "publishedAt": "2026-12-06T20:02:01-05:00",
+        "summary": "On Sunday, the Miami Dolphins and Los Angeles Chargers became the first teams that were mathematically eliminated from the NFL’s playoff race — both in the AFC. In the NFC, everyone is still technically alive, if you can believe it. Right now, the Green Bay Packers are in a tough battle for the final wild [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2308578860.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
       {
         "title": "Packers Winners and Losers: Week 13 vs. the Saints",
         "url": "https://www.acmepackingcompany.com/green-bay-packers-scores-results/90570/packers-winners-and-losers-week-13-vs-the-saints",
@@ -264,51 +309,6 @@
         "publishedAt": "2026-12-06T12:45:00-05:00",
         "summary": "It’s nearly time for the Green Bay Packers to kick off once again. Today, the Packers are down on the bayou to face the New Orleans Saints in a matchup of NFC teams that have failed to live up to their potential through the first 12 weeks of the season. Both teams sit in last [&#8230;]",
         "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-1277033107.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "Fans overwhelmingly believe that the Packers will miss the playoffs",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-discussion/90507/fans-overwhelmingly-believe-that-the-packers-will-miss-the-playoffs",
-        "publishedAt": "2026-12-06T12:41:45-05:00",
-        "summary": "It’s not looking good for the Green Bay Packers, at least not according to fans of the team. This week, Acme Packing Company asked our readers to weigh in on the state of the Packers and, specifically, whether you think that the team will manage to rally down the stretch and find their way into [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2308391812.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "Packers vs. Saints, Week 13: Game time, how to watch, odds, &#038; more",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-game-information/90509/packers-vs-saints-week-13-game-time-how-to-watch-odds-more",
-        "publishedAt": "2026-12-06T06:00:00-05:00",
-        "summary": "It was quite a stretch between games that the Green Bay Packers won at the Louisiana Superdome. After winning Super Bowl XXXI there, the team went nearly 25 years before their next victory at the New Orleans Saints’ home stadium, losing three straight games and waiting all the way until 2020 to get another win [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-1277033119.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "Packers at Saints, Week 13: Opponent Preview",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-analysis/90550/packers-at-saints-week-13-opponent-preview",
-        "publishedAt": "2026-12-05T15:04:29-05:00",
-        "summary": "Sunday, Dec. 6, 1 p.m. ET, Caesars Superdome, FOX. Green Bay (6-5) has lost two straight, most recently 26-13 to the Rams, and comes into a must-win game against a New Orleans team (3-8) that has lost three straight. Tyler Shough is out with a shoulder injury, so Spencer Rattler starts. The Saints are 1-13 [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2191249780.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "Packers elevate DT Mazi Smith",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-news/90561/packers-elevate-dt-mazi-smith",
-        "publishedAt": "2026-12-05T14:59:20-05:00",
-        "summary": "The Green Bay Packers announced on Saturday that they will elevate practice squad defensive tackle Mazi Smith, who was signed in Week 7. So, along with the 53-man active roster, Smith is another option that the Packers will have to consider to make up their 48-man game-day roster. Yesterday, Green Bay listed 10 players as [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/10/gettyimages-2242458093.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "Anatomy of a pressure: Packers “Sand Deuce” pressure",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-analysis/90540/anatomy-of-a-pressure-packers-sand-deuce-pressure",
-        "publishedAt": "2026-12-05T14:50:53-05:00",
-        "summary": "Sand Deuce, like Nail Tracy, is a five-man pressure that looks like one coverage before the snap and plays another after it. The weak-side safety walks down into the box and blitzes through the weak B-gap. Behind him, the defense spins from a one-high look into a two-high shell, with underneath defenders reading the quarterback&#8217;s [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2306615736.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
         "source": "Acme Packing Company",
         "icon": "ACME"
       }
