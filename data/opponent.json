@@ -37,7 +37,7 @@
       "pointsAgainst": 267,
       "scoringOffense": 22.7,
       "scoringDefense": 22.3,
-      "offenseRank": 16,
+      "offenseRank": 17,
       "defenseRank": 15
     }
   },
@@ -81,6 +81,22 @@
   ],
   "articles": [
     {
+      "title": "NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
+      "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion",
+      "publishedAt": "2026-12-08T00:05:15Z",
+      "summary": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
+      "image": "https://a.espncdn.com/photo/2026/1207/r1757047_608x342_16-9.png",
+      "source": "ESPN"
+    },
+    {
+      "title": "The small moments that led to the Bills' loss",
+      "url": "https://www.espn.com/video/clip/_/id/50715819/the-small-moments-led-bills-loss",
+      "publishedAt": "2026-12-07T19:05:47Z",
+      "summary": "Nick Suss breaks down the crucial goal-line stops and missed opportunities in Buffalo's second loss to New England.",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/dm_261207_12-7_Bills_IA/dm_261207_12-7_Bills_IA.jpg",
+      "source": "ESPN"
+    },
+    {
       "title": "How active NFL players continue to redefine all-time sack list",
       "url": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald",
       "publishedAt": "2026-12-07T16:53:39Z",
@@ -89,27 +105,11 @@
       "source": "ESPN"
     },
     {
-      "title": "Week 13 losses for AFC 1-seed contenders: What now for Bills, Bengals, Jaguars?",
-      "url": "https://www.espn.com/nfl/story/_/id/50704266/week-13-afc-top-seed-race-bills-bengals-jaguars-losses",
-      "publishedAt": "2026-12-07T16:27:39Z",
-      "summary": "Were flaws exposed for Jacksonville, Buffalo and Cincinnati in their Week 13 losses? What now for all three teams in a tight race for the AFC's top seed?",
-      "image": "https://a.espncdn.com/photo/2026/1206/barnwell-wk13-16x9.jpg",
-      "source": "ESPN"
-    },
-    {
       "title": "Dan Orlovsky stunned by Stephen A.'s Bills take",
       "url": "https://www.espn.com/video/clip/_/id/50714542/dan-orlovsky-stunned-stephen-bills-take",
       "publishedAt": "2026-12-07T15:58:05Z",
       "summary": "Dan Orlovsky stunned by Stephen A.'s Bills take",
       "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/ss_20261207_105016014_3780977/ss_20261207_105016014_3780977.jpg",
-      "source": "ESPN"
-    },
-    {
-      "title": "Is the Bills defense a liability?",
-      "url": "https://www.espn.com/video/clip/_/id/50713963/is-bills-defense-liability",
-      "publishedAt": "2026-12-07T15:44:19Z",
-      "summary": "Is the Bills defense a liability? ",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/ss_20261207_092557217_3780946/ss_20261207_092557217_3780946.jpg",
       "source": "ESPN"
     },
     {
@@ -129,5 +129,5 @@
       "source": "ESPN"
     }
   ],
-  "updatedAt": "2026-12-07T23:25:58.093Z"
+  "updatedAt": "2026-12-08T04:27:30.758Z"
 }
