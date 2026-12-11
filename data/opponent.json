@@ -37,8 +37,8 @@
       "pointsAgainst": 267,
       "scoringOffense": 22.7,
       "scoringDefense": 22.3,
-      "offenseRank": 17,
-      "defenseRank": 15
+      "offenseRank": 16,
+      "defenseRank": 16
     }
   },
   "recentGames": [
@@ -81,6 +81,14 @@
   ],
   "articles": [
     {
+      "title": "What are the longest field goals in NFL history?",
+      "url": "https://www.espn.com/nfl/story/_/id/40994229/what-longest-field-goals-nfl-history",
+      "publishedAt": "2026-12-11T04:21:55Z",
+      "summary": "Timely field goals can change game trajectories in a dramatic fashion. Check out the longest field goals in NFL history now.",
+      "image": "https://a.espncdn.com/photo/2025/0810/r1529808_608x342_16-9.jpg",
+      "source": "ESPN"
+    },
+    {
       "title": "NFL Week 14 arrivals: Patriots WR Mack Hollins pays homage to Patriots legend",
       "url": "https://www.espn.com/nfl/story/_/id/50744553/week-14-nfl-fashion",
       "publishedAt": "2026-12-11T00:23:45Z",
@@ -119,15 +127,7 @@
       "summary": "Edge rusher for the Titans? Line help for the Rams? DBs for the Steelers? We have offseason needs, free agents to watch and early draft targets for every team.",
       "image": "https://a.espncdn.com/photo/2026/1209/r1757593_608x342_16-9.jpg",
       "source": "ESPN"
-    },
-    {
-      "title": "Josh Allen, Joe Brady defend Bills offense amid struggles",
-      "url": "https://www.espn.com/video/clip/_/id/50736796/josh-allen-joe-brady-defend-bills-offense-amid-struggles",
-      "publishedAt": "2026-12-10T01:17:11Z",
-      "summary": "Nick Suss breaks down the Bills' offensive struggles and whether they can turn things around before the postseason.",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1209/dm_261209_Josh_Allen_Joe_Brady_defend_Bills_offense_amid_struggles/dm_261209_Josh_Allen_Joe_Brady_defend_Bills_offense_amid_struggles.jpg",
-      "source": "ESPN"
     }
   ],
-  "updatedAt": "2026-12-11T01:59:03.556Z"
+  "updatedAt": "2026-12-11T05:56:54.447Z"
 }
