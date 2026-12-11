@@ -1,7 +1,34 @@
 {
-  "updatedAt": "2026-12-11T05:56:54.504Z",
+  "updatedAt": "2026-12-11T23:41:43.890Z",
   "sources": {
     "packers": [
+      {
+        "title": "Packers list five questionable, rule out two vs. Bills | Week 14 Injury Report",
+        "url": "https://www.packers.com/news/packers-list-five-questionable-rule-out-two-vs-bills-week-14-injury-report",
+        "publishedAt": "Fri, 11 Dec 2026 20:42:34 GMT",
+        "summary": "C Sean Rhyan (ankle) added to injury report, questionable for Sunday",
+        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/vfxw0qbolzwjvofgntic.png",
+        "source": "Packers.com",
+        "icon": "GB"
+      },
+      {
+        "title": "Packers S Xavier McKinney chasing more picks, history",
+        "url": "https://www.packers.com/news/packers-s-xavier-mckinney-chasing-more-picks-history-dec-11-2026",
+        "publishedAt": "Fri, 11 Dec 2026 15:28:24 GMT",
+        "summary": "Nobody has more interceptions since 2024 than the two-time All-Pro",
+        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/wes7ebhkt9k7tozx41zo.png",
+        "source": "Packers.com",
+        "icon": "GB"
+      },
+      {
+        "title": "Inbox: Growth has coincided in both realms",
+        "url": "https://www.packers.com/news/inbox-growth-has-coincided-in-both-realms-dec-11-2026",
+        "publishedAt": "Fri, 11 Dec 2026 14:30:00 GMT",
+        "summary": "Go be great and see what happens",
+        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/blvngrshotzzsbtekvyz.jpg",
+        "source": "Packers.com",
+        "icon": "GB"
+      },
       {
         "title": "Lambeau Field ready for Packers-Bills Game Sunday",
         "url": "https://www.packers.com/news/lambeau-field-ready-for-packers-bills-game-sunday-dec-13-2026",
@@ -82,146 +109,191 @@
         "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/ygvurrmfpifyid5kw4qk.png",
         "source": "Packers.com",
         "icon": "GB"
-      },
-      {
-        "title": "Packers-Bills Injury Report | Dec. 9, 2026",
-        "url": "https://www.packers.com/news/packers-bills-injury-report-dec-9-2026",
-        "publishedAt": "Wed, 09 Dec 2026 22:09:52 GMT",
-        "summary": "",
-        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/k76dqa5ncwxzm1n0kzdj.png",
-        "source": "Packers.com",
-        "icon": "GB"
-      },
-      {
-        "title": "Michelle Marschel of Mukwonago High School named Packers High School Flag Football Coach of the Year",
-        "url": "https://www.packers.com/news/michelle-marschel-of-mukwonago-high-school-named-packers-high-school-flag-football-coach-of-the-year-2026",
-        "publishedAt": "Wed, 09 Dec 2026 21:03:24 GMT",
-        "summary": "Mukwonago coach named first-ever recipient after leading Indians to 6-3 record and championing girls flag growth statewide",
-        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/m5ghuikhx0v88wdaan9q.png",
-        "source": "Packers.com",
-        "icon": "GB"
-      },
-      {
-        "title": "Mike's Mid-Week Chat: What are Packers' keys to beating Bills?",
-        "url": "https://www.packers.com/news/mike-s-mid-week-chat-what-are-packers-keys-to-beating-bills-dec-9-2026",
-        "publishedAt": "Wed, 09 Dec 2026 20:25:16 GMT",
-        "summary": "Editor Mike Spofford answered fan questions in his live chat",
-        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/dthfz2vpumzveu39khzu.png",
-        "source": "Packers.com",
-        "icon": "GB"
       }
     ],
     "espn": [
       {
-        "title": "Minnesota Vikings vs. New England Patriots: Game Highlights",
-        "url": "https://www.espn.com/video/clip/_/id/50748887/game-highlights",
-        "publishedAt": "2026-12-11T04:41:43Z",
-        "summary": "Minnesota Vikings vs. New England Patriots: Game Highlights",
-        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1211/625a4732-4b2b-4fe3-9c7d-03f86ba53ad5/625a4732-4b2b-4fe3-9c7d-03f86ba53ad5.jpg",
+        "title": "Solak picks 10 races to watch in the NFL's final weeks: NFC North, receiving record, DPOY, more",
+        "url": "https://www.espn.com/nfl/story/_/id/50742950/2026-nfl-season-races-divisions-stats-playoff-seeding",
+        "publishedAt": "Fri, 11 Dec 2026 17:51:49 EST",
+        "summary": "Who will win the NFC North? Which team will have the No. 1 pick? Can Jeffery Simmons win DPOY? And will Jaxon Smith-Njigba break the receiving record?",
+        "image": "",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Jordan Mason rushes for TD, Vikings survive 3 turnovers by Kirk Cousins to beat Patriots 10-9",
-        "url": "http://www.espn.com/nfl/recap?gameId=401873109",
-        "publishedAt": "2026-12-11T05:32:32Z",
-        "summary": "— Kirk Cousins made the most of his second look at the Patriots this season.",
-        "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873109.png?templateId=espn.applewatch.awayhome.1",
+        "title": "Chiefs WR Rice on bankruptcy: Can't afford to pay off lawsuits",
+        "url": "https://www.espn.com/nfl/story/_/id/50754040/chiefs-rashee-rice-explains-bankruptcy-filing-hearing",
+        "publishedAt": "Fri, 11 Dec 2026 18:14:55 EST",
+        "summary": "Chiefs wide receiver Rashee Rice spoke in a hearing about his filing for bankruptcy. He claimed in November that he had more than $3.45 million in debts.",
+        "image": "",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Week 14 TNF Vikings at Patriots: Highlights, key plays",
-        "url": "https://www.espn.com/nfl/story/_/id/50742425/nfl-thursday-night-football-vikings-patriots-devito-cousins",
-        "publishedAt": "2026-12-11T05:00:07Z",
-        "summary": "Check out the biggest touchdowns and highlights from the Vikings versus Patriots at Gillette Stadium.",
-        "image": "https://a.espncdn.com/photo/2026/1211/r1758474_608x342_16-9.jpg",
+        "title": "Lions RB Gibbs (ankle) returns to practice, feels 'really good'",
+        "url": "https://www.espn.com/nfl/story/_/id/50754623/lions-rb-jahmyr-gibbs-returns-practice-feels-really-good",
+        "publishedAt": "Fri, 11 Dec 2026 17:51:52 EST",
+        "summary": "Lions RB Jahmyr Gibbs, who had not practiced all week due to an ankle injury, says he \"felt really good\" after returning to practice Friday.",
+        "image": "",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Vikings prevail over Patriots in tight defensive battle",
-        "url": "https://www.espn.com/nfl/story/_/id/50742398/patriots-vikings-tommy-devito-kirk-cousins-tnf",
-        "publishedAt": "2026-12-11T04:56:26Z",
-        "summary": "There wasn't much in the way of offense Thursday night, but Minnesota got just enough to win.",
-        "image": "https://a.espncdn.com/photo/2026/1211/r1758525_608x342_16-9.jpg",
+        "title": "Lions sign TE LaPorta to 4-year, $76M extension, ending contract tension",
+        "url": "https://www.espn.com/nfl/story/_/id/50754728/lions-te-sam-laporta-reach-4-year-76m-extension",
+        "publishedAt": "Fri, 11 Dec 2026 17:51:52 EST",
+        "summary": "After being unable to reach an agreement through the first part of the 2026 season, the Lions on Friday signed tight end Sam LaPorta to a four-year extension that is worth $76 million.",
+        "image": "",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "What are the longest field goals in NFL history?",
-        "url": "https://www.espn.com/nfl/story/_/id/40994229/what-longest-field-goals-nfl-history",
-        "publishedAt": "2026-12-11T04:21:55Z",
-        "summary": "Timely field goals can change game trajectories in a dramatic fashion. Check out the longest field goals in NFL history now.",
-        "image": "https://a.espncdn.com/photo/2025/0810/r1529808_608x342_16-9.jpg",
+        "title": "Bills sack leader Rousseau (knee) out for SNF vs. Packers",
+        "url": "https://www.espn.com/nfl/story/_/id/50753779/bills-olb-greg-rousseau-knee-ruled-snf-vs-packers",
+        "publishedAt": "Fri, 11 Dec 2026 17:51:53 EST",
+        "summary": "Bills OLB Greg Rousseau has been ruled out for Sunday night's match against the Packers with a knee injury.",
+        "image": "",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Mahomes and Burrow could take a back seat as the Chiefs-Bengals matchup turns gritty",
-        "url": "http://www.espn.com/nfl/preview?gameId=401873119",
-        "publishedAt": "2026-12-11T05:25:33Z",
-        "summary": "— Patrick Mahomes and Joe Burrow are usually the focus any time the Kansas City Chiefs face the Cincinnati Bengals. But Sunday's matchup might come down to the defenses and the run games.",
-        "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873119.png?templateId=espn.applewatch.awayhome.1",
+        "title": "Sources: Dart's return highly unlikely this season",
+        "url": "https://www.espn.com/nfl/story/_/id/50753108/jaxson-dart-return-highly-unlikely-season",
+        "publishedAt": "Fri, 11 Dec 2026 17:51:53 EST",
+        "summary": "New York Giants quarterback Jaxson Dart's return this season is highly unlikely, multiple sources told ESPN.",
+        "image": "",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "The Ravens will try to shake their home woes against Bucky Irving and the Tampa Bay running game",
-        "url": "http://www.espn.com/nfl/preview?gameId=401873116",
-        "publishedAt": "2026-12-11T00:39:33Z",
-        "summary": "After seven consecutive losses, the Baltimore Ravens will try to find some way to stay motivated toward the end of a season that fell apart in miserable fashion.",
-        "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873116.png?templateId=espn.applewatch.awayhome.1",
+        "title": "RB Swift questionable, CB Gordon to return when Bears face Dolphins",
+        "url": "https://www.espn.com/nfl/story/_/id/50754421/bears-list-dandre-swift-questionable-vs-dolphins",
+        "publishedAt": "Fri, 11 Dec 2026 17:51:53 EST",
+        "summary": "Bears running back D'Andre Swift is listed as questionable to play against the Dolphins after being a limited participant in practice all week. Nickel cornerback Kyler Gordon will make his return after missing the past three games.",
+        "image": "",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Jaguars looking for another bounce-back game at home against the surging Steelers on Monday night",
-        "url": "http://www.espn.com/nfl/preview?gameId=401873123",
-        "publishedAt": "2026-12-11T00:22:34Z",
-        "summary": "— The Jacksonville Jaguars seemingly have the ideal setup for another bounce-back performance: playing at home and facing the ",
-        "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873123.png?templateId=espn.applewatch.awayhome.1",
+        "title": "Texans' Fisher using assault accusation as 'learning experience'",
+        "url": "https://www.espn.com/nfl/story/_/id/50754455/texans-blake-fisher-using-assault-accusation-learning-experience",
+        "publishedAt": "Fri, 11 Dec 2026 17:51:53 EST",
+        "summary": "Texans OT Blake Fisher, who has been accused of assault after walking into a group he had argued with, said he's using the situation as a \"learning experience.\"",
+        "image": "",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Chargers' Shane Day working with Justin Herbert on footwork, comfortability",
-        "url": "https://www.espn.com/nfl/story/_/id/50746416/interim-chargers-oc-shane-day-working-justin-herbert",
-        "publishedAt": "2026-12-11T01:08:49Z",
-        "summary": "New OC Shane Day said he's letting Justin Herbert experiment with what feels best to him in an effort to recapture the comfort he's shown in the past.",
-        "image": "https://a.espncdn.com/photo/2026/0925/r1721515_600x600_1-1.jpg",
+        "title": "Browns rule out leading rusher Judkins vs. Falcons due to concussion",
+        "url": "https://www.espn.com/nfl/story/_/id/50753617/browns-rule-quinshon-judkins-concussion-vs-falcons",
+        "publishedAt": "Fri, 11 Dec 2026 17:51:52 EST",
+        "summary": "Browns leading rusher Quinshon Judkins, who has 522 yards and 4 TDs this season, will not play vs. the Falcons on Sunday as he recovers from a concussion.",
+        "image": "",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Truck driver's attorneys say lawsuit vs. Mark Sanchez 'successfully resolved'",
-        "url": "https://www.espn.com/nfl/story/_/id/50746310/truck-driver-attorneys-say-lawsuit-vs-mark-sanchez-resolved",
-        "publishedAt": "2026-12-11T00:41:44Z",
-        "summary": "Lawyers for a truck driver who was seriously injured in a fight over a year ago with Mark Sanchez say they have \"successfully resolved\" a lawsuit against the former QB.",
-        "image": "https://a.espncdn.com/photo/2025/1004/r1555562_600x600_1-1.jpg",
+        "title": "🏈 Offseason needs: Positions to upgrade, draft prospects to watch and more",
+        "url": "https://www.espn.com/nfl/story/_/id/50726494/2027-nfl-offseason-needs-free-agency-draft-prospects",
+        "publishedAt": "Fri, 11 Dec 2026 17:51:52 EST",
+        "summary": "Edge rusher for the Titans? Line help for the Rams? DBs for the Steelers? We have offseason needs, free agents to watch and early draft targets for every team.",
+        "image": "",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Washington still looking to find offensive identity as Texans and Commanders cling to playoff hopes",
-        "url": "http://www.espn.com/nfl/preview?gameId=401873113",
-        "publishedAt": "2026-12-10T23:48:33Z",
-        "summary": "— With five games left in the season, the Washington Commanders and Houston Texans are both clinging to playoff hopes by a thread that's thinning each week.",
-        "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873113.png?templateId=espn.applewatch.awayhome.1",
+        "title": "Ready for some big NFL Week 14 matchups? Here's our preview of every upcoming game, plus picks",
+        "url": "https://www.espn.com/nfl/story/_/id/50741922/week-14-picks-predictions-schedule-fantasy-odds-2026",
+        "publishedAt": "Fri, 11 Dec 2026 17:51:57 EST",
+        "summary": "Patrick Mahomes vs. Joe Burrow. Rams facing the 49ers. Bills visiting Green Bay. We have picks, stats to know and more for 14 remaining games this weekend.",
+        "image": "",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "NFL Week 14 arrivals: Patriots WR Mack Hollins pays homage to Patriots legend",
-        "url": "https://www.espn.com/nfl/story/_/id/50744553/week-14-nfl-fashion",
-        "publishedAt": "2026-12-11T00:23:45Z",
-        "summary": "Rounding up all top pregame and tunnel arrivals from around the league in Week 14.",
-        "image": "https://a.espncdn.com/photo/2026/1210/r1758438_608x342_16-9.jpg",
+        "title": "New guy on the scene: Who is Steelers' Max Hurleman?",
+        "url": "https://www.espn.com/nfl/story/_/id/50743740/pittsburgh-steelers-max-hurleman-receiver-colgate-2026",
+        "publishedAt": "Fri, 11 Dec 2026 13:57:04 EST",
+        "summary": "A utility player in every way -- and potentially the wideout who caught Aaron Rodgers' last TD pass -- the second-year pro is \"thankful to be part of it\" all.",
+        "image": "",
         "source": "ESPN NFL",
         "icon": "ESPN"
       }
     ],
     "acme": [
+      {
+        "title": "NFL predictions: Packers look to pull upset at home over Bills",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-odds/90758/packers-vs-bills-predictions-week-14-picks",
+        "publishedAt": "2026-12-11T16:30:00-05:00",
+        "summary": "The Green Bay Packers take center stage on the NFL’s Week 14 schedule, hosting a big Sunday Night Football matchup against the Buffalo Bills. While the game may not be the matchup of truly elite teams that the NFL would have hoped — thanks in large part to the Packers’ scuffles in recent weeks — [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-1244640565.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
+      {
+        "title": "Packers Injury Report: Green Bay lists 5 questionable, 2 out vs. the Bills",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-news/90876/packers-injury-report-green-bay-lists-5-questionable-2-out-vs-the-bills",
+        "publishedAt": "2026-12-11T16:23:40-05:00",
+        "summary": "The Green Bay Packers have officially ruled out receiver/returner Skyy Moore (rib) and edge defender Collin Oliver (calf) for Sunday’s action against the Buffalo Bills. Moore has been the team’s primary returner this season when healthy, while Oliver had his 21-day practice window open up earlier this week. Four players were also listed as questionable [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2307328098.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
+      {
+        "title": "Packers relied on man coverage and 6-man blitzes in win over Saints",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-analysis/90849/packers-relied-on-man-coverage-and-6-man-blitzes-in-win-over-saints",
+        "publishedAt": "2026-12-11T12:30:00-05:00",
+        "summary": "The Green Bay Packers beat the New Orleans Saints 33-20 last Sunday, doing things a bit differently on defense. The Packers were blitzing Spencer Rattler far more than usual, taking away Chris Olave, and accepting yards on the ground in exchange. The Saints averaged -0.04 EPA per play across 69 snaps, close to GB&#8217;s season [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2308066494.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
+      {
+        "title": "Vonnie Holliday’s five sacks highlight best performances against Bills",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-analysis/90860/vonnie-hollidays-five-sacks-highlight-best-performances-against-bills",
+        "publishedAt": "2026-12-11T11:27:07-05:00",
+        "summary": "Even relative to their other uncommon opponents, the Packers have relatively little history with the Buffalo Bills. Even though the Bills have been around since 1960 (spending their first decade int he AFL),&#160; the Packers have only met them 14 times. And of those 14 meetings, the Bills have won nine. You might think that [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-1878925.jpg?quality=90&#038;strip=all&#038;crop=0,4.7145267894811,100,77.592228003563",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
+      {
+        "title": "Green Bay Packers News: Looking to make new history in throwback threads",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-news/90856/green-bay-packers-news-looking-to-make-new-history-in-throwback-threads",
+        "publishedAt": "2026-12-11T09:00:00-05:00",
+        "summary": "In case you have forgotten, the Green Bay Packers are donning alternate uniforms for Sunday night’s matchup with the Buffalo Bills. The Packers will be sporting their 1923-inspired throwbacks, which were introduced last season, for this big Week 14 matchup. Green Bay fans are certainly hoping that the team has a better performance in these [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2245008279.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
+      {
+        "title": "Acme Packing Comany community year in review: The top commenters of 2026",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-discussion/90579/acme-packing-comany-community-year-in-review-the-top-commenters-of-2026",
+        "publishedAt": "2026-12-10T21:11:17-05:00",
+        "summary": "As the 2026 calendar year and this NFL regular season inch toward a close, it’s a good time to reflect on what’s gotten us here at our little slice of the internet with SB Nation and Acme Packing Company. Your favorite streaming service might have told you the songs you listened to the most or [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2302617451.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
+      {
+        "title": "Packers &#8211; Bills Injury Report: Greg Rousseau misses another practice",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-news/90829/packers-bills-injury-report-greg-rousseau-misses-another-practice",
+        "publishedAt": "2026-12-10T18:17:56-05:00",
+        "summary": "The Green Bay Packers’ injury report was basically unchanged on Thursday. The only difference between the team’s injury report on Thursday and their Wednesday estimation was that guard Aaron Banks (elbow/shoulder) went from a non-participant to a limited participant. Beyond that move, edge defender Lukas Van Ness and receiver Skyy Moore remained non-participants in practice. [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2308717248.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
+      {
+        "title": "The Packer Run Game is All-Time Bad",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-analysis/90822/the-packer-run-game-is-all-time-bad",
+        "publishedAt": "2026-12-10T18:08:52-05:00",
+        "summary": "Jordan Love has been INCREDIBLE, and the Green Bay Packers offense (as currently constructed) only works because of the specific way he plays it. Love’s numbers won’t get you all the way there. He’s averaging a good, but not great, .140 EPA per play; he’s third in the league in passing yards (3380), and sixth [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2302009178.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
       {
         "title": "Green Bay Packers news: Early down rush defense could be Packers’ key to beating the Bills",
         "url": "https://www.acmepackingcompany.com/green-bay-packers-news/90815/green-bay-packers-news-early-down-rush-defense-could-be-packers-key-to-beating-the-bills",
@@ -237,78 +309,6 @@
         "publishedAt": "2026-12-10T12:41:51-05:00",
         "summary": "On Thursday, Green Bay Packers head coach Matt LaFleur said that edge defender Lukas Van Ness, who has been battling a toe issue for a few weeks now, will not practice today. Van Ness also missed the Packers’ walkthrough on Wednesday with an injury. The good news? LaFleur expects Van Ness to play on Sunday, [&#8230;]",
         "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2308751641.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "Packers Discussion: Who do you want to play DL for Green Bay vs. the Bills?",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-discussion/90801/packers-discussion-who-do-you-want-to-play-dl-for-green-bay-vs-the-bills",
-        "publishedAt": "2026-12-10T10:00:24-05:00",
-        "summary": "I might be in the minority here, but I wouldn’t hate the idea of not having Anthony Campbell up on the game-day roster against the Buffalo Bills this week. I’m going to go through my reasoning here, but sound off in the comments if you have a different set of defensive linemen you’d like to [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2297808265.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "How many rushing yards would the Packers have to give up to break a record?",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-history/90798/how-many-rushing-yards-would-the-packers-have-to-give-up-to-break-a-record",
-        "publishedAt": "2026-12-10T09:40:12-05:00",
-        "summary": "The Green Bay Packers have given up an abysmal 487 rushing yards combined against the Los Angeles Rams and New Orleans Saints over the last two weeks, by far the most in the NFL over this time. The second-worst run defense in the league, the Chicago Bears, has only given up 360 yards, 127 yards [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2234229559.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "Packers Injury Report: Collin Oliver and Jacob Monk designated to return",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-news/90795/packers-injury-report-collin-oliver-and-jacob-monk-designated-to-return",
-        "publishedAt": "2026-12-09T19:12:56-05:00",
-        "summary": "The Green Bay Packers have opened up the practice windows of edge defender Collin Oliver and interior offensive lineman Jacob Monk, giving the team their fifth and sixth designations to return from the injured reserve this season. In total, the team is allotted eight of these moves per regular season, meaning they’re quickly exhausting these [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/11/gettyimages-2254741234.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "Packers’ roster has turned over dramatically since last matchup with Bills",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-history/90786/packers-roster-has-turned-over-dramatically-since-last-matchup-with-bills",
-        "publishedAt": "2026-12-09T11:30:00-05:00",
-        "summary": "The Packers don’t encounter the Buffalo Bills all that often, but that means their meetings are a great opportunity to Remember Some Guys. And boy, the Packers’ last game against the Bills is a goldmine for remembering some guys. In 2022, the Packers were 3-4 when they limped into Buffalo to face the Bills. Starting [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-1437799193.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,52.506157438506",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "Green Bay Packers News: Run defense needs fast fix",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-news/90782/green-bay-packers-news-run-defense-needs-fast-fix",
-        "publishedAt": "2026-12-09T09:42:02-05:00",
-        "summary": "Meet the new Packers’ defense, same as the old Packers’ defense. I’m being overly reductive, of course, but as many good things as Jonathan Gannon has done with the Packers’ defense this year, they are struggling mightily on the ground. Blame it on whatever you like. Maybe the scheme is no good. Maybe they’re just [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2308749921.jpg?quality=90&#038;strip=all&#038;crop=0,3.0594548991118,100,77.774132314687",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "Will Adam Stenavich be in play at Michigan?",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-rumors/90776/will-adam-stenavich-be-in-play-at-michigan",
-        "publishedAt": "2026-12-08T18:27:23-05:00",
-        "summary": "When the University of Michigan job opened last year, Green Bay Packers offensive coordinator Adam Stenavich was considered a “dark horse” for the job that ultimately went to Kyle Whittingham — who lasted just one season before his buy-out. With the job open again, one has to wonder if Stenavich will be in play at [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2305247157.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "Week 14 Power Rankings Round Up: Who Exactly Are the Packers?",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-power-rankings/90764/week-14-power-rankings-round-up-who-exactly-are-the-packers",
-        "publishedAt": "2026-12-08T16:58:15-05:00",
-        "summary": "The Green Bay Packers are 12 games in, just about three-quarters of the way through the season, and at 7-5, no one really has any idea what this team is. Are they a playoff team? Technically, yes. For now, anyway. Can they win a Super Bowl? Probably not, but who knows? We have seen some [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2308564961.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "Packers release OL Mekhi Becton",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-news/90765/packers-release-ol-mekhi-becton",
-        "publishedAt": "2026-12-08T16:31:00-05:00",
-        "summary": "The Green Bay Packers announced on Tuesday that they have released offensive lineman Mekhi Becton, whom they brought up from the practice squad in Week 8. Becton was originally signed to the practice squad in Week 4. With this move, the Packers now have an open roster spot on their 53-man roster. This spot is [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2302627922.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
         "source": "Acme Packing Company",
         "icon": "ACME"
       }
