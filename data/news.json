@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-11T23:41:43.890Z",
+  "updatedAt": "2026-12-12T14:53:32.924Z",
   "sources": {
     "packers": [
+      {
+        "title": "Packers face season's potential turning point vs. Bills",
+        "url": "https://www.packers.com/news/packers-face-season-s-potential-turning-point-vs-bills-2026",
+        "publishedAt": "Sat, 12 Dec 2026 14:30:00 GMT",
+        "summary": "SNF matchup with AFC frontrunner reminiscent of similar setup three years ago",
+        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/nf3w4kmkgs8wlucesjpk.png",
+        "source": "Packers.com",
+        "icon": "GB"
+      },
+      {
+        "title": "Inbox: This is a primetime game in every sense of the word",
+        "url": "https://www.packers.com/news/inbox-this-is-a-primetime-game-in-every-sense-of-the-word-dec-12-2026",
+        "publishedAt": "Sat, 12 Dec 2026 14:00:08 GMT",
+        "summary": "When you think of Packers people, you think of Christian Watson",
+        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/tbhhsg5irkldbrtpxt4l.jpg",
+        "source": "Packers.com",
+        "icon": "GB"
+      },
       {
         "title": "Packers list five questionable, rule out two vs. Bills | Week 14 Injury Report",
         "url": "https://www.packers.com/news/packers-list-five-questionable-rule-out-two-vs-bills-week-14-injury-report",
@@ -91,32 +109,23 @@
         "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/xc0ofoqwhj2jpdei75hl.png",
         "source": "Packers.com",
         "icon": "GB"
-      },
-      {
-        "title": "Micah Parsons on facing Josh Allen: 'This is a hunt game'",
-        "url": "https://www.packers.com/news/micah-parsons-on-facing-josh-allen-this-is-a-hunt-game-2026",
-        "publishedAt": "Wed, 09 Dec 2026 23:38:33 GMT",
-        "summary": "Defensive star asking Packers fans to bring it on Sunday Night Football vs. Bills",
-        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/dn3pglv0t7eqzuut28o0.png",
-        "source": "Packers.com",
-        "icon": "GB"
-      },
-      {
-        "title": "Packers QB Jordan Love scheduled to sign autographs for Salvation Army donations Dec. 14",
-        "url": "https://www.packers.com/news/packers-qb-jordan-love-scheduled-to-sign-autographs-for-salvation-army-donations-dec-14-2026",
-        "publishedAt": "Wed, 09 Dec 2026 23:15:45 GMT",
-        "summary": "Event will be limited to 300 people on a first-come, first-served basis",
-        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/ygvurrmfpifyid5kw4qk.png",
-        "source": "Packers.com",
-        "icon": "GB"
       }
     ],
     "espn": [
       {
-        "title": "Solak picks 10 races to watch in the NFL's final weeks: NFC North, receiving record, DPOY, more",
-        "url": "https://www.espn.com/nfl/story/_/id/50742950/2026-nfl-season-races-divisions-stats-playoff-seeding",
-        "publishedAt": "Fri, 11 Dec 2026 17:51:49 EST",
-        "summary": "Who will win the NFC North? Which team will have the No. 1 pick? Can Jeffery Simmons win DPOY? And will Jaxon Smith-Njigba break the receiving record?",
+        "title": "ESPN survey: How fans handle multiple Super Bowl losses through heartbreak, humor",
+        "url": "https://www.espn.com/nfl/story/_/id/50744251/super-bowl-losses-vikings-bengals-bills-falcons-panthers",
+        "publishedAt": "Sat, 12 Dec 2026 07:41:10 EST",
+        "summary": "Fans of the Falcons, Vikings, Bills, Bengals and Panthers share their hard-luck tales of championship disappointment.",
+        "image": "",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
+        "title": "Oklahoma State's Mestemaker, projected QB1, declaring for NFL draft",
+        "url": "https://www.espn.com/nfl/story/_/id/50759288/oklahoma-state-mestemaker-projected-qb1-entering-nfl-draft",
+        "publishedAt": "Sat, 12 Dec 2026 08:32:47 EST",
+        "summary": "Oklahoma State quarterback Drew Mestemaker is declaring for the 2027 NFL draft, he told ESPN, and he'll loom as the favorite to be the top QB taken.",
         "image": "",
         "source": "ESPN NFL",
         "icon": "ESPN"
@@ -124,7 +133,7 @@
       {
         "title": "Chiefs WR Rice on bankruptcy: Can't afford to pay off lawsuits",
         "url": "https://www.espn.com/nfl/story/_/id/50754040/chiefs-rashee-rice-explains-bankruptcy-filing-hearing",
-        "publishedAt": "Fri, 11 Dec 2026 18:14:55 EST",
+        "publishedAt": "Sat, 12 Dec 2026 09:09:05 EST",
         "summary": "Chiefs wide receiver Rashee Rice spoke in a hearing about his filing for bankruptcy. He claimed in November that he had more than $3.45 million in debts.",
         "image": "",
         "source": "ESPN NFL",
@@ -133,7 +142,7 @@
       {
         "title": "Lions RB Gibbs (ankle) returns to practice, feels 'really good'",
         "url": "https://www.espn.com/nfl/story/_/id/50754623/lions-rb-jahmyr-gibbs-returns-practice-feels-really-good",
-        "publishedAt": "Fri, 11 Dec 2026 17:51:52 EST",
+        "publishedAt": "Sat, 12 Dec 2026 08:32:47 EST",
         "summary": "Lions RB Jahmyr Gibbs, who had not practiced all week due to an ankle injury, says he \"felt really good\" after returning to practice Friday.",
         "image": "",
         "source": "ESPN NFL",
@@ -142,7 +151,7 @@
       {
         "title": "Lions sign TE LaPorta to 4-year, $76M extension, ending contract tension",
         "url": "https://www.espn.com/nfl/story/_/id/50754728/lions-te-sam-laporta-reach-4-year-76m-extension",
-        "publishedAt": "Fri, 11 Dec 2026 17:51:52 EST",
+        "publishedAt": "Sat, 12 Dec 2026 08:32:48 EST",
         "summary": "After being unable to reach an agreement through the first part of the 2026 season, the Lions on Friday signed tight end Sam LaPorta to a four-year extension that is worth $76 million.",
         "image": "",
         "source": "ESPN NFL",
@@ -151,7 +160,7 @@
       {
         "title": "Bills sack leader Rousseau (knee) out for SNF vs. Packers",
         "url": "https://www.espn.com/nfl/story/_/id/50753779/bills-olb-greg-rousseau-knee-ruled-snf-vs-packers",
-        "publishedAt": "Fri, 11 Dec 2026 17:51:53 EST",
+        "publishedAt": "Sat, 12 Dec 2026 08:32:48 EST",
         "summary": "Bills OLB Greg Rousseau has been ruled out for Sunday night's match against the Packers with a knee injury.",
         "image": "",
         "source": "ESPN NFL",
@@ -160,7 +169,7 @@
       {
         "title": "Sources: Dart's return highly unlikely this season",
         "url": "https://www.espn.com/nfl/story/_/id/50753108/jaxson-dart-return-highly-unlikely-season",
-        "publishedAt": "Fri, 11 Dec 2026 17:51:53 EST",
+        "publishedAt": "Sat, 12 Dec 2026 08:32:47 EST",
         "summary": "New York Giants quarterback Jaxson Dart's return this season is highly unlikely, multiple sources told ESPN.",
         "image": "",
         "source": "ESPN NFL",
@@ -169,7 +178,7 @@
       {
         "title": "RB Swift questionable, CB Gordon to return when Bears face Dolphins",
         "url": "https://www.espn.com/nfl/story/_/id/50754421/bears-list-dandre-swift-questionable-vs-dolphins",
-        "publishedAt": "Fri, 11 Dec 2026 17:51:53 EST",
+        "publishedAt": "Sat, 12 Dec 2026 08:32:48 EST",
         "summary": "Bears running back D'Andre Swift is listed as questionable to play against the Dolphins after being a limited participant in practice all week. Nickel cornerback Kyler Gordon will make his return after missing the past three games.",
         "image": "",
         "source": "ESPN NFL",
@@ -178,17 +187,8 @@
       {
         "title": "Texans' Fisher using assault accusation as 'learning experience'",
         "url": "https://www.espn.com/nfl/story/_/id/50754455/texans-blake-fisher-using-assault-accusation-learning-experience",
-        "publishedAt": "Fri, 11 Dec 2026 17:51:53 EST",
+        "publishedAt": "Sat, 12 Dec 2026 08:32:47 EST",
         "summary": "Texans OT Blake Fisher, who has been accused of assault after walking into a group he had argued with, said he's using the situation as a \"learning experience.\"",
-        "image": "",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
-      },
-      {
-        "title": "Browns rule out leading rusher Judkins vs. Falcons due to concussion",
-        "url": "https://www.espn.com/nfl/story/_/id/50753617/browns-rule-quinshon-judkins-concussion-vs-falcons",
-        "publishedAt": "Fri, 11 Dec 2026 17:51:52 EST",
-        "summary": "Browns leading rusher Quinshon Judkins, who has 522 yards and 4 TDs this season, will not play vs. the Falcons on Sunday as he recovers from a concussion.",
         "image": "",
         "source": "ESPN NFL",
         "icon": "ESPN"
@@ -196,26 +196,26 @@
       {
         "title": "🏈 Offseason needs: Positions to upgrade, draft prospects to watch and more",
         "url": "https://www.espn.com/nfl/story/_/id/50726494/2027-nfl-offseason-needs-free-agency-draft-prospects",
-        "publishedAt": "Fri, 11 Dec 2026 17:51:52 EST",
+        "publishedAt": "Sat, 12 Dec 2026 08:32:48 EST",
         "summary": "Edge rusher for the Titans? Line help for the Rams? DBs for the Steelers? We have offseason needs, free agents to watch and early draft targets for every team.",
         "image": "",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Ready for some big NFL Week 14 matchups? Here's our preview of every upcoming game, plus picks",
-        "url": "https://www.espn.com/nfl/story/_/id/50741922/week-14-picks-predictions-schedule-fantasy-odds-2026",
-        "publishedAt": "Fri, 11 Dec 2026 17:51:57 EST",
-        "summary": "Patrick Mahomes vs. Joe Burrow. Rams facing the 49ers. Bills visiting Green Bay. We have picks, stats to know and more for 14 remaining games this weekend.",
+        "title": "Predictions for NFL Week 14: What to expect from Anthony Richardson, Omarion Hampton, Josh Downs",
+        "url": "https://www.espn.com/nfl/story/_/id/50742447/week-14-predictions-upsets-fantasy-sleepers-stats-2026",
+        "publishedAt": "Sat, 12 Dec 2026 07:47:05 EST",
+        "summary": "Packers upset win over the Bills? Rushing touchdown for Anthony Richardson? 100 receiving yards for Josh Downs? Let's predict 15 things.",
         "image": "",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "New guy on the scene: Who is Steelers' Max Hurleman?",
-        "url": "https://www.espn.com/nfl/story/_/id/50743740/pittsburgh-steelers-max-hurleman-receiver-colgate-2026",
-        "publishedAt": "Fri, 11 Dec 2026 13:57:04 EST",
-        "summary": "A utility player in every way -- and potentially the wideout who caught Aaron Rodgers' last TD pass -- the second-year pro is \"thankful to be part of it\" all.",
+        "title": "Here's our preview of every Week14 game, plus picks",
+        "url": "https://www.espn.com/nfl/story/_/id/50741922/week-14-picks-predictions-schedule-fantasy-odds-2026",
+        "publishedAt": "Sat, 12 Dec 2026 07:47:05 EST",
+        "summary": "Patrick Mahomes vs. Joe Burrow. Rams facing the 49ers. Bills visiting Green Bay. We have picks, stats to know and more for 14 remaining games this weekend.",
         "image": "",
         "source": "ESPN NFL",
         "icon": "ESPN"
