@@ -81,6 +81,14 @@
   ],
   "articles": [
     {
+      "title": "NFL Week 14 uniforms: Packers throw it back to 1923, 49ers rock 'Rivalries'",
+      "url": "https://www.espn.com/nfl/story/_/id/50718091/nfl-week-14-uniforms",
+      "publishedAt": "2026-12-12T20:47:26Z",
+      "summary": "Here's a look at what each NFL team is wearing in Week 14, led by a throwback look from the Green Bay Packers.",
+      "image": "https://a.espncdn.com/photo/2026/1208/wk14-uniforms-16x9.jpg",
+      "source": "ESPN"
+    },
+    {
       "title": "ESPN survey: How fans handle multiple Super Bowl losses through heartbreak, humor",
       "url": "https://www.espn.com/nfl/story/_/id/50744251/super-bowl-losses-vikings-bengals-bills-falcons-panthers",
       "publishedAt": "2026-12-12T12:49:04Z",
@@ -113,14 +121,6 @@
       "source": "ESPN"
     },
     {
-      "title": "NFL Week 14 uniforms: Packers throw it back to 1923, 49ers rock 'Rivalries'",
-      "url": "https://www.espn.com/nfl/story/_/id/50718091/nfl-week-14-uniforms",
-      "publishedAt": "2026-12-11T21:34:16Z",
-      "summary": "Here's a look at what each NFL team is wearing in Week 14, led by a throwback look from the Green Bay Packers.",
-      "image": "https://a.espncdn.com/photo/2026/1208/wk14-uniforms-16x9.jpg",
-      "source": "ESPN"
-    },
-    {
       "title": "Bills sack leader Greg Rousseau (knee) out for SNF vs. Packers",
       "url": "https://www.espn.com/nfl/story/_/id/50753779/bills-olb-greg-rousseau-knee-ruled-snf-vs-packers",
       "publishedAt": "2026-12-11T19:49:00Z",
@@ -129,5 +129,5 @@
       "source": "ESPN"
     }
   ],
-  "updatedAt": "2026-12-12T14:53:32.889Z"
+  "updatedAt": "2026-12-13T01:33:28.022Z"
 }
