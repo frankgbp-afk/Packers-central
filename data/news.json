@@ -1,22 +1,31 @@
 {
-  "updatedAt": "2026-12-13T05:59:06.664Z",
+  "updatedAt": "2026-12-13T21:51:49.421Z",
   "sources": {
     "packers": [
       {
-        "title": "Packers announce roster moves | Dec. 12, 2026",
-        "url": "https://www.packers.com/news/packers-announce-roster-moves-dec-12-2026",
-        "publishedAt": "Sat, 12 Dec 2026 21:00:00 GMT",
-        "summary": "Green Bay activates DT Jonathan Ford, C/G Jacob Monk off IR, elevates two for gameday",
-        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/unloabaqbvuv6aulq5hn.png",
+        "title": "Packers vs. Bills | How to watch, stream & listen | Week 14",
+        "url": "https://www.packers.com/news/packers-vs-bills-how-to-watch-stream-listen-week-14-2026",
+        "publishedAt": "Sun, 13 Dec 2026 16:30:00 GMT",
+        "summary": "Green Bay Packers vs. Buffalo Bills channel listing, radio & streaming options",
+        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/f4yk577copfhsllpbdjp.png",
         "source": "Packers.com",
         "icon": "GB"
       },
       {
         "title": "Packers face season's potential turning point vs. Bills",
         "url": "https://www.packers.com/news/packers-face-season-s-potential-turning-point-vs-bills-2026",
-        "publishedAt": "Sat, 12 Dec 2026 14:30:00 GMT",
+        "publishedAt": "Sun, 13 Dec 2026 16:00:00 GMT",
         "summary": "SNF matchup with AFC frontrunner reminiscent of similar setup three years ago",
         "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/nf3w4kmkgs8wlucesjpk.png",
+        "source": "Packers.com",
+        "icon": "GB"
+      },
+      {
+        "title": "Packers announce roster moves | Dec. 12, 2026",
+        "url": "https://www.packers.com/news/packers-announce-roster-moves-dec-12-2026",
+        "publishedAt": "Sat, 12 Dec 2026 21:00:00 GMT",
+        "summary": "Green Bay activates DT Jonathan Ford, C/G Jacob Monk off IR, elevates two for gameday",
+        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/unloabaqbvuv6aulq5hn.png",
         "source": "Packers.com",
         "icon": "GB"
       },
@@ -100,128 +109,137 @@
         "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/mglvve6zy5ktxrpbx0zo.png",
         "source": "Packers.com",
         "icon": "GB"
-      },
-      {
-        "title": "Inbox: Packers fans would be wise to listen",
-        "url": "https://www.packers.com/news/inbox-packers-fans-would-be-wise-to-listen-dec-10-2026",
-        "publishedAt": "Thu, 10 Dec 2026 14:30:00 GMT",
-        "summary": "Blitzing and relentless pressure are part of the defense’s DNA",
-        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/okd0ddd1ddlvnplzakfj.jpg",
-        "source": "Packers.com",
-        "icon": "GB"
       }
     ],
     "espn": [
       {
-        "title": "Fantasy football rankings Week 14: PPR and superflex",
-        "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26main-49797082/fantasy-football-rankings-2026-qb-rb-wr-te-dst",
-        "publishedAt": "2026-12-13T02:25:39Z",
-        "summary": "Weekly composite ranks for each position in PPR and IDP formats, as well as Eric Karabell's superflex ranks.",
-        "image": "https://a.espncdn.com/photo/2026/1208/r1757119_1296x729_16-9.jpg",
+        "title": "Lions' Clark ejected for throwing punches, then flips birds, chair",
+        "url": "https://www.espn.com/nfl/story/_/id/50771663/lions-safety-clark-ejected-throwing-punches",
+        "publishedAt": "Sun, 13 Dec 2026 15:23:50 EST",
+        "summary": "Lions safety Chuck Clark was ejected Sunday after throwing punches at Titans tackle JC Latham.",
+        "image": "",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Fantasy football Week 14 inactives: Who's in and who's out?",
-        "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50742461/fantasy-football-injuries-nfl-week-14-inactive-active",
-        "publishedAt": "2026-12-12T23:16:47Z",
-        "summary": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
-        "image": "https://a.espncdn.com/photo/2026/1211/r1758859_1296x729_16-9.jpg",
+        "title": "Bears LB Bush carted off field against Dolphins with knee injury",
+        "url": "https://www.espn.com/nfl/story/_/id/50771895/bears-lb-devin-bush-carted-field-knee-injury",
+        "publishedAt": "Sun, 13 Dec 2026 15:23:50 EST",
+        "summary": "Bears linebacker Devin Bush has been ruled out with an injury to his right knee.",
+        "image": "",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Isiah Pacheco set to make Lions debut; OT Penei Sewell on IR",
-        "url": "https://www.espn.com/nfl/story/_/id/50764510/isiah-pacheco-set-make-lions-debut-ot-penei-sewell-ir",
-        "publishedAt": "2026-12-12T23:32:28Z",
-        "summary": "Lions activate Isiah Pacheco and place OT Penei Sewell on injured reserve because of a sprained MCL.",
-        "image": "https://a.espncdn.com/photo/2026/0901/r1710163_600x400_3-2.jpg",
+        "title": "Sources: Tomlin rebuffed Michigan; NFL teams must wait on talks due to contract",
+        "url": "https://www.espn.com/nfl/story/_/id/50768834/sources-mike-tomlin-contract-sought-nfl-teams",
+        "publishedAt": "Sun, 13 Dec 2026 15:23:50 EST",
+        "summary": "Mike Tomlin has expressed no interest in returning to coaching, but should an NFL team want to pursue him this offseason, it may have to wait out the expiration of his Steelers contract, sources told ESPN.",
+        "image": "",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Jaguars rule out Parker Washington; J.K. Dobbins to play",
+        "title": "Rams QB Stafford dealing with UCL sprain, sources say",
+        "url": "https://www.espn.com/nfl/story/_/id/50768782/rams-matthew-stafford-dealing-ucl-sprain-sources-say",
+        "publishedAt": "Sun, 13 Dec 2026 15:23:50 EST",
+        "summary": "Rams quarterback and reigning NFL MVP Matthew Stafford is playing through a UCL sprain in his throwing elbow, sources told NFL Network's Ian Rapoport.",
+        "image": "",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
+        "title": "Sources: Pats QB DeVito dealing with painful rib injury after game vs. Vikings",
+        "url": "https://www.espn.com/nfl/story/_/id/50770379/sources-patriots-qb-tommy-devito-dealing-rib-injury",
+        "publishedAt": "Sun, 13 Dec 2026 15:23:51 EST",
+        "summary": "Patriots quarterback Tommy DeVito is dealing with a rib injury, sources told NFL Network's Ian Rapoport and Mike Garafolo.",
+        "image": "",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
+        "title": "Browns rookie WR Boston exits vs. Falcons with concussion",
+        "url": "https://www.espn.com/nfl/story/_/id/50771582/browns-denzel-boston-concussion-ruled-vs-falcons",
+        "publishedAt": "Sun, 13 Dec 2026 15:23:50 EST",
+        "summary": "Denzel Boston caught two passes for 12 yards before exiting the game in the second quarter with a concussion.",
+        "image": "",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
+        "title": "Oklahoma State's Mestemaker, projected QB1, declaring for NFL draft",
+        "url": "https://www.espn.com/nfl/story/_/id/50759288/oklahoma-state-mestemaker-projected-qb1-entering-nfl-draft",
+        "publishedAt": "Sun, 13 Dec 2026 15:23:51 EST",
+        "summary": "Oklahoma State quarterback Drew Mestemaker is declaring for the 2027 NFL draft, he told ESPN, and he will loom as the favorite to be the top QB taken.",
+        "image": "",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
+        "title": "Jaguars rule out Washington; Dobbins to play vs. Steelers on MNF",
         "url": "https://www.espn.com/nfl/story/_/id/50763453/jaguars-rule-parker-washington-jk-dobbins-play",
-        "publishedAt": "2026-12-12T21:25:15Z",
+        "publishedAt": "Sun, 13 Dec 2026 15:23:51 EST",
         "summary": "Jaguars WR Parker Washington will not play Monday night because of a shoulder injury, while new RB acquisition J.K. Dobbins will see action vs. the Steelers.",
-        "image": "https://a.espncdn.com/photo/2026/1127/r1752092_1296x729_16-9.jpg",
+        "image": "",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "NFL Week 14 uniforms: Packers throw it back to 1923, 49ers rock 'Rivalries'",
-        "url": "https://www.espn.com/nfl/story/_/id/50718091/nfl-week-14-uniforms",
-        "publishedAt": "2026-12-12T20:47:26Z",
-        "summary": "Here's a look at what each NFL team is wearing in Week 14, led by a throwback look from the Green Bay Packers.",
-        "image": "https://a.espncdn.com/photo/2026/1208/wk14-uniforms-16x9.jpg",
+        "title": "🏈 Offseason needs: Positions to upgrade, draft prospects to watch and more",
+        "url": "https://www.espn.com/nfl/story/_/id/50726494/2027-nfl-offseason-needs-free-agency-draft-prospects",
+        "publishedAt": "Sun, 13 Dec 2026 15:23:51 EST",
+        "summary": "Edge rusher for the Titans? Line help for the Rams? DBs for the Steelers? We have offseason needs, free agents to watch and early draft targets for every team.",
+        "image": "",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Former Florida RB Chris Rainey arrested on battery charges",
-        "url": "https://www.espn.com/college-football/story/_/id/50762663/former-florida-rb-chris-rainey-arrested-battery-charges",
-        "publishedAt": "2026-12-12T20:45:06Z",
-        "summary": "Former NFL running back and Florida standout Chris Rainey was arrested earlier this week on two counts of battery amid concerns about possible CTE symptoms.",
-        "image": "https://a.espncdn.com/photo/2014/0807/nfl_g_rainey11_1296x729.jpg",
+        "title": "Answering NFL Week 14's big questions: Browns' ceiling with Shedeur Sanders? Colts keeping Anthony Richardson?",
+        "url": "https://www.espn.com/nfl/story/_/id/50770979/week-14-sunday-games-takeaways-questions-2026",
+        "publishedAt": "Sun, 13 Dec 2026 16:24:07 EST",
+        "summary": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each Sunday game. Here's what we learned from Week 14.",
+        "image": "",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Fantasy football rankings for Week 14: Running back",
-        "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50711881/nfl-fantasy-football-rankings-2026-rb-running-back",
-        "publishedAt": "2026-12-12T18:25:35Z",
-        "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-        "image": "https://a.espncdn.com/photo/2026/1207/r1756759_1296x729_16-9.jpg",
+        "title": "Best plays of NFL Week 14: Check out Sunday's exciting highlights",
+        "url": "https://www.espn.com/nfl/story/_/id/50769294/week-14-sunday-highlights-best-plays-touchdowns-2026",
+        "publishedAt": "Sun, 13 Dec 2026 16:24:07 EST",
+        "summary": "Check here for Sunday's top moments and TDs as Brock Purdy, Matthew Stafford and Fernando Mendoza take the field.",
+        "image": "",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Fantasy football rankings for Week 14: D/ST",
-        "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50712074/nfl-fantasy-football-rankings-2026-dst-defense",
-        "publishedAt": "2026-12-12T18:24:33Z",
-        "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-        "image": "https://a.espncdn.com/photo/2026/1027/r1736992_1296x729_16-9.jpg",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
-      },
-      {
-        "title": "Fantasy football rankings for Week 14: Wide receiver",
-        "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50711916/nfl-fantasy-football-rankings-2026-wr-wide-receiver",
-        "publishedAt": "2026-12-12T18:25:08Z",
-        "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-        "image": "https://a.espncdn.com/photo/2026/1207/r1756760_1296x729_16-9.jpg",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
-      },
-      {
-        "title": "Fantasy football rankings for Week 14: Tight end",
-        "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50711961/nfl-fantasy-football-rankings-2026-te-tight-end",
-        "publishedAt": "2026-12-12T18:23:07Z",
-        "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-        "image": "https://a.espncdn.com/photo/2026/1207/r1756762_1296x729_16-9.jpg",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
-      },
-      {
-        "title": "Fantasy football rankings for Week 14: Quarterback",
-        "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50711811/nfl-fantasy-football-rankings-2026-qb-quarterback",
-        "publishedAt": "2026-12-12T18:23:41Z",
-        "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-        "image": "https://a.espncdn.com/photo/2026/1207/r1756758_1296x729_16-9.jpg",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
-      },
-      {
-        "title": "Fantasy football rankings for Week 14: Kicker",
-        "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50712030/nfl-fantasy-football-rankings-2026-k-kicker",
-        "publishedAt": "2026-12-12T18:22:14Z",
-        "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-        "image": "https://a.espncdn.com/photo/2026/1207/r1756763_1296x729_16-9.jpg",
+        "title": "Inactives watch: Monitor Jahmyr Gibbs; Parker Washington ruled out",
+        "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50742461/fantasy-football-injuries-nfl-week-14-inactive-active",
+        "publishedAt": "Sun, 13 Dec 2026 09:26:14 EST",
+        "summary": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
+        "image": "",
         "source": "ESPN NFL",
         "icon": "ESPN"
       }
     ],
     "acme": [
+      {
+        "title": "Some notes on the 2026 Packers run defense",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-analysis/90886/some-notes-on-the-2026-packers-run-defense",
+        "publishedAt": "2026-12-13T16:26:54-05:00",
+        "summary": "In Week 13, the New Orleans Saints ran 39 times for 5.7 yards per carry, against the 4.2 the Green Bay Packers had allowed in Weeks 1-12. Five runs went for 17 yards or more. The overall rushing EPA (-0.06) looks fine only because it includes an aborted snap that the defense recovered and a [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-1244637640.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
+      {
+        "title": "Packers vs. Bills, Week 14 Primer: How to watch, game time, odds, &#038; more",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-game-information/90812/packers-vs-bills-week-14-primer-how-to-watch-game-time-odds-more",
+        "publishedAt": "2026-12-13T07:00:00-05:00",
+        "summary": "For the second time this season, fans of the Green Bay Packers will need to wait all day for Sunday night to see their team play. The Packers host the Buffalo Bills on Sunday Night Football in Week 14, giving Packers fans — and fans of football in general — a good matchup to finish [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-1045620790.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
       {
         "title": "Packers Roster: Green Bay makes 5 roster moves ahead of SNF",
         "url": "https://www.acmepackingcompany.com/green-bay-packers-news/90891/packers-roster-green-bay-makes-5-roster-moves-ahead-of-snf",
@@ -291,24 +309,6 @@
         "publishedAt": "2026-12-10T21:11:17-05:00",
         "summary": "As the 2026 calendar year and this NFL regular season inch toward a close, it’s a good time to reflect on what’s gotten us here at our little slice of the internet with SB Nation and Acme Packing Company. Your favorite streaming service might have told you the songs you listened to the most or [&#8230;]",
         "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2302617451.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "Packers &#8211; Bills Injury Report: Greg Rousseau misses another practice",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-news/90829/packers-bills-injury-report-greg-rousseau-misses-another-practice",
-        "publishedAt": "2026-12-10T18:17:56-05:00",
-        "summary": "The Green Bay Packers’ injury report was basically unchanged on Thursday. The only difference between the team’s injury report on Thursday and their Wednesday estimation was that guard Aaron Banks (elbow/shoulder) went from a non-participant to a limited participant. Beyond that move, edge defender Lukas Van Ness and receiver Skyy Moore remained non-participants in practice. [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2308717248.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "The Packer Run Game is All-Time Bad",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-analysis/90822/the-packer-run-game-is-all-time-bad",
-        "publishedAt": "2026-12-10T18:08:52-05:00",
-        "summary": "Jordan Love has been INCREDIBLE, and the Green Bay Packers offense (as currently constructed) only works because of the specific way he plays it. Love’s numbers won’t get you all the way there. He’s averaging a good, but not great, .140 EPA per play; he’s third in the league in passing yards (3380), and sixth [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2302009178.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
         "source": "Acme Packing Company",
         "icon": "ACME"
       }

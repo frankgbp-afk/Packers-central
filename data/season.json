@@ -15,21 +15,21 @@
   "standings": [
     {
       "team": "Bears",
-      "wins": 10,
+      "wins": 11,
       "losses": 2,
       "ties": 0,
       "packers": false
     },
     {
-      "team": "Vikings",
+      "team": "Lions",
       "wins": 10,
       "losses": 3,
       "ties": 0,
       "packers": false
     },
     {
-      "team": "Lions",
-      "wins": 9,
+      "team": "Vikings",
+      "wins": 10,
       "losses": 3,
       "ties": 0,
       "packers": false
@@ -42,5 +42,5 @@
       "packers": true
     }
   ],
-  "updatedAt": "2026-12-13T15:00:01.648Z"
+  "updatedAt": "2026-12-13T21:51:49.202Z"
 }
