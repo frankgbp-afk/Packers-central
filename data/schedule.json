@@ -341,11 +341,11 @@
       "network": "NBC",
       "venue": "Lambeau Field",
       "kickoff": "2026-12-14T01:20:00.000Z",
-      "status": "scheduled",
-      "statusDetail": "12/13 - 8:20 PM EST",
-      "packersScore": null,
-      "opponentScore": null,
-      "result": null,
+      "status": "final",
+      "statusDetail": "Final",
+      "packersScore": 37,
+      "opponentScore": 40,
+      "result": "L",
       "eventUrl": "https://www.espn.com/nfl/game/_/gameId/401873122"
     },
     {
@@ -433,5 +433,5 @@
       "eventUrl": "https://www.espn.com/nfl/game/_/gameId/401873176"
     }
   ],
-  "updatedAt": "2026-12-13T21:51:49.201Z"
+  "updatedAt": "2026-12-14T05:38:22.086Z"
 }
