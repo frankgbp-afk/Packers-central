@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T00:16:34.738Z",
+  "updatedAt": "2026-12-17T06:09:09.029Z",
   "sources": {
     "packers": [
       {
@@ -113,6 +113,24 @@
     ],
     "espn": [
       {
+        "title": "Tracking Ann Michael Maye's 'Bakemas' recipes -- and Drake Maye's grades",
+        "url": "https://www.espn.com/nfl/story/_/id/50664996/ann-michael-maye-drake-maye-bakemas",
+        "publishedAt": "2026-12-17T04:55:42Z",
+        "summary": "Here's every recipe Ann Michael Maye posted during her annual 'Bakemas' tradition.",
+        "image": "https://a.espncdn.com/photo/2026/1202/r1754515_944x531_16-9.png",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
+        "title": "Jay-Z's Super Bowl halftime debut could be a family affair",
+        "url": "https://www.espn.com/nfl/story/_/id/50803326/beyonce-jay-z-super-bowl-lxi",
+        "publishedAt": "2026-12-17T02:29:35Z",
+        "summary": "The Carters could spend Valentine's Day sharing the Super Bowl halftime stage for the first time.",
+        "image": "https://a.espncdn.com/photo/2026/1216/r1760948_608x342_16-9.jpg",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
         "title": "Vikings WR Justin Jefferson hosts fashion show for local children's hospital",
         "url": "https://www.espn.com/nfl/story/_/id/50802795/justin-jefferson-fairview-masonic-childrens-hospital-fashion-show",
         "publishedAt": "2026-12-16T23:52:50Z",
@@ -127,6 +145,15 @@
         "publishedAt": "2026-12-16T23:10:18Z",
         "summary": "Jaguars receiver Parker Washington will make his return from a shoulder injury on Sunday vs. the Texans as Jacksonville looks to potentially win the AFC South.",
         "image": "https://a.espncdn.com/photo/2026/1105/r1741380_1296x729_16-9.jpg",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
+        "title": "Inside Anthony Richardson's 'terrifying' eye injury",
+        "url": "https://www.espn.com/nfl/story/_/id/50803041/colts-anthony-richardson-sr-eye-injury",
+        "publishedAt": "2026-12-17T00:40:35Z",
+        "summary": "Just over a year ago, Colts QB Anthony Richardson wasn't sure he'd play again, and now he's looking for his second straight win.",
+        "image": "https://a.espncdn.com/photo/2026/1216/r1760947_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
@@ -192,108 +219,9 @@
         "image": "https://a.espncdn.com/photo/2026/1216/r1760832_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
-      },
-      {
-        "title": "Titans rookie Carnell Tate says he heard preseason doubters: 'I kept receipts'",
-        "url": "https://www.espn.com/nfl/story/_/id/50801489/titans-carnell-tate-early-doubters-kept-receipts",
-        "publishedAt": "2026-12-16T20:53:22Z",
-        "summary": "Carnell Tate acknowledged that he \"took it personally\" when critics doubted his ability earlier this year, adding that he \"kept receipts.\"",
-        "image": "https://a.espncdn.com/photo/2026/1122/r1749754_1296x729_16-9.jpg",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
-      },
-      {
-        "title": "Matt LaFleur disagrees with Bills player's take that Packers defense quit Sunday",
-        "url": "https://www.espn.com/nfl/story/_/id/50801421/lafleur-packers-defense-quit-vs-bills",
-        "publishedAt": "2026-12-16T19:59:38Z",
-        "summary": "Packers coach Matt LaFleur does not think his defensive players quit during Sunday's loss to the Bills, as one Buffalo player suggested.",
-        "image": "https://a.espncdn.com/photo/2026/1216/r1760841_1296x729_16-9.jpg",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
-      },
-      {
-        "title": "Todd Bowles, Baker Mayfield address Bucky Irving's absence",
-        "url": "https://www.espn.com/video/clip/_/id/50801312/todd-bowles-baker-mayfield-address-bucky-irving-absence",
-        "publishedAt": "2026-12-16T19:42:42Z",
-        "summary": "Todd Bowles, Baker Mayfield address Bucky Irving's absence",
-        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/dm_261216_bowles_on_bucky/dm_261216_bowles_on_bucky.jpg",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
       }
     ],
     "acme": [
-      {
-        "title": "Packers Injury Report: Warren Brinson designated for return",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-news/91161/packers-injury-report-warren-brinson-designated-for-return",
-        "publishedAt": "2026-12-16T17:02:01-05:00",
-        "summary": "Defensive lineman Warren Brinson joined edge defender Collin Oliver on Wednesday as players who are technically on the injured reserve but are allowed to practice with the Green Bay Packers. From here on out, the Packers have 21 days to decide whether or not to bring Brinson up to the 53-man roster or shut him [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2288625691.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "Jordan Love is running less than ever",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-analysis/91140/jordan-love-is-running-less-than-ever",
-        "publishedAt": "2026-12-16T17:00:00-05:00",
-        "summary": "The numbers are clear: passing is better than running. Virtually every time, choosing to pass the ball rather than run is going to be a good decision, and we’ve known this for a while now. Putting the ball in the air leads to bigger gains, more points, and more wins. It’s about as close to [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2302081927.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "Packers place TE Tucker Kraft on the injured reserve",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-news/91156/packers-place-te-tucker-kraft-on-the-injured-reserve",
-        "publishedAt": "2026-12-16T16:52:30-05:00",
-        "summary": "The Green Bay Packers made the move on Wednesday. As expected, tight end Tucker Kraft’s season will end on the injured reserve after he suffered an MCL injury against the Buffalo Bills on Sunday. Kraft’s spot on the 53-man roster was already given to a new tight end, Tanner Arkin, when the move was announced. [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2309761094.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "Packers poach tight end Tanner Arkin following Tucker Kraft injury",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-news/91145/packers-poach-tight-end-tanner-arkin-following-tucker-kraft-injury",
-        "publishedAt": "2026-12-16T14:32:11-05:00",
-        "summary": "The Green Bay Packers have poached former New England Patriots tight end Tanner Arkin from their practice squad, according to Mike Reiss of ESPN. The Packers were down to two healthy tight ends on the 53-man roster, following Tucker Kraft’s season-ending MCL injury: Jonnu Smith and Mark Redman. Green Bay will need to make a [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2299419736.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "The Packers will be playing their shadow on Sunday",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-analysis/91134/the-packers-will-be-playing-their-shadow-on-sunday",
-        "publishedAt": "2026-12-16T14:05:06-05:00",
-        "summary": "Obviously, there’s a lot of crossover with the Miami Dolphins and the Green Bay Packers, so I wanted to take some time today to show just how deep the winding roots are between those teams today. In total, there are four on-field coaches and four players (bonus: there are also three practice squadders) who are [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2304172004.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "Packers Analysis: All Tactics, No Strategy",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-analysis/91127/packers-analysis-all-tactics-no-strategy",
-        "publishedAt": "2026-12-16T13:39:41-05:00",
-        "summary": "When the Buffalo Bills scored a touchdown with seven minutes left in the game to cut the Green Bay Packers’ lead to just three points, several bad decisions had already been made, but the Packers were still in a relatively good spot. Holding even a small lead and the ball with half a quarter left [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/01/gettyimages-2253749182.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "Packers Film Room: Love throws 3 TDs in Loss to the Bills",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-analysis/91028/packers-film-room-love-throws-3-tds-in-loss-to-the-bills",
-        "publishedAt": "2026-12-16T13:03:21-05:00",
-        "summary": "As anticipated, Green Bay Packers quarterback Jordan Love turned in a nice day against the Buffalo Bills’ defense. Despite a couple of drops and a few late-game desperation heaves, he completed 71.4% of his passes for 282 yards and 3 TDs. Today, we’re going to take a look at those 3 TDs. Play 1: 1st [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2309766988.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "Green Bay Packers News: What if the Packers lose to the Dolphins?",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-news/91109/green-bay-packers-news-what-if-the-packers-lose-to-the-dolphins",
-        "publishedAt": "2026-12-16T10:14:55-05:00",
-        "summary": "The Packers’ 2026 season is in rough shape. They need a hot streak to even have a chance at the playoffs, and they need plenty of help besides. But in addition to wondering whether or not they’ll make the playoffs, there’s the open question of whether or not the end of their 2026 season will [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2309315176.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
       {
         "title": "Packers work out UFL 1st-round picks",
         "url": "https://www.acmepackingcompany.com/green-bay-packers-news/91093/packers-work-out-ufl-1st-round-picks",
@@ -309,6 +237,78 @@
         "publishedAt": "2026-12-15T17:26:06-05:00",
         "summary": "Let’s have an open forum here. Obviously, there seem to be two camps of fans right now. One wants the team to play so poorly that President Ed Policy will have to make some sort of change to the team’s decision-makers next season. The other camp is hoping to make the playoffs still, despite the [&#8230;]",
         "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/01/gettyimages-2226272876.jpg?quality=90&#038;strip=all&#038;crop=13.6,0,64.639993286133,100",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
+      {
+        "title": "Trey Smack is struggling",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-analysis/91080/trey-smack-is-struggling",
+        "publishedAt": "2026-12-15T17:21:12-05:00",
+        "summary": "You’re not going to get a hot take out of this article, but you are going to get some context. Green Bay Packers rookie kicker Trey Smack is struggling. We see it. They see it. Coaches on the staff have to answer questions about him nearly weekly at this point. On the year, the rookie [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2308749910.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
+      {
+        "title": "Packers make practice squad moves",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-news/91085/packers-make-practice-squad-moves",
+        "publishedAt": "2026-12-15T17:06:16-05:00",
+        "summary": "The Green Bay Packers made two moves on Tuesday, neither of which involved the injured reserve. Instead, the team added two players to their practice squad: defensive lineman Jordon Riley and safety Xavier Williams. Yes, we have a mashup between Xavier McKinney and Evan Williams now. Riley was recently cut from the 53-man roster in [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2300880191.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
+      {
+        "title": "Week 15 Power Rankings Round Up: Packers lose but don’t fall",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-power-rankings/91064/week-15-power-rankings-round-up-packers-lose-but-dont-fall",
+        "publishedAt": "2026-12-15T14:53:37-05:00",
+        "summary": "For about 50 minutes of football, the Green Bay Packers went toe to toe with one of the top teams in the NFL, holding a multi-possession lead over the AFC frontrunning Buffalo Bills. Questionable field goal attempt aside, Green Bay held a 10-point lead until they didn’t, as the defense couldn’t get a stop when [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2309778858.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
+      {
+        "title": "Packers Film Room: Long snapping on kicks in Week 14",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-analysis/91021/packers-film-room-long-snapping-on-kicks-in-week-14",
+        "publishedAt": "2026-12-15T12:20:00-05:00",
+        "summary": "In this space, we look at the Green Bay Packers’ snap-to-hold operation on field goals and extra points. We had 7 kicks last week and we have 7 kicks again this week! What fun! It didn’t go quite as well this week from a results standpoint, but how did the overall process look? We look [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/09/gettyimages-2188101585.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
+      {
+        "title": "Green Bay Packers News: Same old Packers, same old result",
+        "url": "https://www.acmepackingcompany.com/general/91060/green-bay-packers-news-same-old-packers-same-old-result",
+        "publishedAt": "2026-12-15T11:16:36-05:00",
+        "summary": "There’s plenty from which to choose, but one of the most annoying things about the Packers is the sameness. We’re stuck in a Groundhog Day loop where every game seems to end in the same way: spectacular disappointment. No lead is safe, but the outcome seems secure. The Packers will look sharp and polished for [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2309778856.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
+      {
+        "title": "NFL Draft: Tracking declarations for 2027 prospects",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-draft/90274/nfl-draft-tracking-declarations-for-2027-prospects",
+        "publishedAt": "2026-12-14T18:38:13-05:00",
+        "summary": "With the college football season winding down, underclassmen are going to start making their declarations for the 2027 NFL Draft in the coming days. This year, underclassmen declarations are going to be more important than ever, as only fifth-year seniors are going to run out of college eligibility this season. Moving forward, college athletes have [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/11/gettyimages-2307182830.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
+      {
+        "title": "Packers work out 4 defenders on Monday",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-news/91025/packers-work-out-4-defenders-on-monday",
+        "publishedAt": "2026-12-14T18:35:22-05:00",
+        "summary": "The Green Bay Packers should have a couple of roster spots open up, be it on the 53-man active roster or the 17-man practice squad, following the team’s injuries on Sunday. It has been revealed that tight end Tucker Kraft is expected to miss the remainder of the season with an MCL injury, while head [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2264240277.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
+      {
+        "title": "Packers don’t ‘anticipate’ Josh Whyle to fill in for Tucker Kraft",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-news/91019/packers-dont-anticipate-josh-whyle-to-fill-in-for-tucker-kraft",
+        "publishedAt": "2026-12-14T18:04:50-05:00",
+        "summary": "With the news of Tucker Kraft’s MCL tear, the Green Bay Packers will need to backfill at the tight end position. As of right now, once Kraft goes on the injured reserve, the Packers will have just two players available at the position on the 53-man roster: Jonnu Smith and Mark Redman. Green Bay’s in [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2292230844.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
         "source": "Acme Packing Company",
         "icon": "ACME"
       }
