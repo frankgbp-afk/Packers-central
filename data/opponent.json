@@ -23,7 +23,7 @@
       "scoringOffense": 15.5,
       "scoringDefense": 26.4,
       "offenseRank": 32,
-      "defenseRank": 25
+      "defenseRank": 24
     },
     "packers": {
       "id": "9",
@@ -81,19 +81,19 @@
   ],
   "articles": [
     {
-      "title": "NFL Week 15 uniforms: Bills rocking red helmets, Vikings debut 'Rivalries'",
-      "url": "https://www.espn.com/nfl/story/_/id/50793237/nfl-week-15-uniforms",
-      "publishedAt": "2026-12-18T00:58:32Z",
-      "summary": "Here's a look at what each NFL team is wearing in Week 15, led by an alternate helmet for the Buffalo Bills.",
-      "image": "https://a.espncdn.com/photo/2026/1216/16x9.jpg",
+      "title": "Plenty of familiar faces returning to Lambeau Field as the Packers host the Dolphins",
+      "url": "http://www.espn.com/nfl/preview?gameId=401873133",
+      "publishedAt": "2026-12-18T04:58:32Z",
+      "summary": "— The stakes involved for the home team remove much of the sentiment from what amounts to a reunion weekend when the Miami Dolphins visit the Green Bay Packers.",
+      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873133.png?templateId=espn.applewatch.awayhome.1",
       "source": "ESPN"
     },
     {
-      "title": "Plenty of familiar faces returning to Lambeau Field as the Packers host the Dolphins",
-      "url": "http://www.espn.com/nfl/preview?gameId=401873133",
-      "publishedAt": "2026-12-17T18:57:33Z",
-      "summary": "— The stakes involved for the home team remove much of the sentiment from what amounts to a reunion weekend when the Miami Dolphins visit the Green Bay Packers.",
-      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873133.png?templateId=espn.applewatch.awayhome.1",
+      "title": "NFL Week 15 uniforms: Bills rocking red helmets, Vikings debut 'Rivalries'",
+      "url": "https://www.espn.com/nfl/story/_/id/50793237/nfl-week-15-uniforms",
+      "publishedAt": "2026-12-18T03:52:43Z",
+      "summary": "Here's a look at what each NFL team is wearing in Week 15, led by an alternate helmet for the Buffalo Bills.",
+      "image": "https://a.espncdn.com/photo/2026/1216/16x9.jpg",
       "source": "ESPN"
     },
     {
@@ -129,5 +129,5 @@
       "source": "ESPN"
     }
   ],
-  "updatedAt": "2026-12-18T01:46:23.763Z"
+  "updatedAt": "2026-12-18T07:26:18.884Z"
 }
