@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-19T12:25:51.715Z",
+  "updatedAt": "2026-12-19T19:08:48.660Z",
   "sources": {
     "packers": [
+      {
+        "title": "WRs Christian Watson, Matthew Golden on pace to make Packers history",
+        "url": "https://www.packers.com/news/wrs-christian-watson-matthew-golden-on-pace-to-make-packers-history-dec-19-2026",
+        "publishedAt": "Sat, 19 Dec 2026 15:00:00 GMT",
+        "summary": "Plus a note on former Green Bay assistants coaching against Packers",
+        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/rlkrzijcuemwqyfsrqbw.png",
+        "source": "Packers.com",
+        "icon": "GB"
+      },
+      {
+        "title": "Inbox: The calendar turns and the next journey begins",
+        "url": "https://www.packers.com/news/inbox-the-calendar-turns-and-the-next-journey-begins-dec-19-2026",
+        "publishedAt": "Sat, 19 Dec 2026 14:00:00 GMT",
+        "summary": "The Packers still have talent and four weeks to play to the expectations that come with that",
+        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/lzo90i7wq5dcl2jhp0ki.jpg",
+        "source": "Packers.com",
+        "icon": "GB"
+      },
       {
         "title": "Packers list three questionable, rule out four vs. Dolphins | Week 15 Injury Report",
         "url": "https://www.packers.com/news/packers-list-three-questionable-rule-out-four-vs-dolphins-week-15-injury-report",
@@ -91,27 +109,63 @@
         "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/exzieinjfpfih38e152n.jpg",
         "source": "Packers.com",
         "icon": "GB"
-      },
-      {
-        "title": "5 things to know about new Packers TE Tanner Arkin",
-        "url": "https://www.packers.com/news/5-things-to-know-about-new-packers-te-tanner-arkin-dec-16-2026",
-        "publishedAt": "Wed, 16 Dec 2026 22:05:00 GMT",
-        "summary": "Kenosha native gives Green Bay another Y tight end option",
-        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/yufcoxttfdbbxsngiwnp.png",
-        "source": "Packers.com",
-        "icon": "GB"
-      },
-      {
-        "title": "Packers-Dolphins Injury Report | Dec. 16, 2026",
-        "url": "https://www.packers.com/news/packers-dolphins-injury-report-dec-16-2026",
-        "publishedAt": "Wed, 16 Dec 2026 22:03:21 GMT",
-        "summary": "",
-        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/ixiww2socurkoitl6qjb.png",
-        "source": "Packers.com",
-        "icon": "GB"
       }
     ],
     "espn": [
+      {
+        "title": "Colts commit to kicker Spencer Shrader with multiyear extension",
+        "url": "https://www.espn.com/nfl/story/_/id/50828937/colts-sign-kicker-spencer-shrader-multiyear-extension",
+        "publishedAt": "2026-12-19T18:59:12Z",
+        "summary": "The Colts have signed kicker Spencer Shrader to a multiyear contract extension, with a source telling ESPN the new deal runs through the 2029 season.",
+        "image": "https://a.espncdn.com/photo/2026/0927/r1722684_1296x729_16-9.jpg",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
+        "title": "Patriots QB Tommy DeVito (ribs) questionable for MNF",
+        "url": "https://www.espn.com/nfl/story/_/id/50828840/patriots-qb-tommy-devito-ribs-questionable-mnf",
+        "publishedAt": "2026-12-19T18:58:58Z",
+        "summary": "Patriots quarterback Tommy DeVito is questionable for Monday night's game against the Chiefs with a rib injury.",
+        "image": "https://a.espncdn.com/photo/2026/1211/r1758471_1296x729_16-9.jpg",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
+        "title": "Patrick Mahomes, Josh Allen among NFL stars to never win a high school state title",
+        "url": "https://www.espn.com/nfl/story/_/id/50821092/nfl-stars-high-school-state-title",
+        "publishedAt": "2026-12-19T16:10:46Z",
+        "summary": "Many NFL players hoisted a state championship trophy, but these stars surprisingly never achieved the feat.",
+        "image": "https://a.espncdn.com/photo/2020/0908/r742408_576x324_16-9.jpg",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
+        "title": "Scouts split on Arch Manning as first-round NFL draft pick if he leaves Texas",
+        "url": "https://www.espn.com/college-football/story/_/id/50827420/scouts-split-arch-manning-first-round-nfl-draft-pick",
+        "publishedAt": "2026-12-19T16:46:13Z",
+        "summary": "With a decision about where he will play next year still to be made, NFL scouts are split on whether Texas QB Arch Manning would be a first-round draft pick if he went pro.",
+        "image": "https://a.espncdn.com/photo/2026/0920/r1719224_1296x729_16-9.jpg",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
+        "title": "How to bet Seahawks-Eagles: Tips, analysis and our top prop plays",
+        "url": "https://www.espn.com/espn/betting/story/_/id/50820282/nfl-week-15-odds-seahawks-eagles-betting-preview-props",
+        "publishedAt": "2026-12-19T13:37:42Z",
+        "summary": "Odds, analysis and picks to help you bet Saturday's Seahawks-Eagles game.",
+        "image": "https://a.espncdn.com/photo/2026/1218/r1761766_1296x729_16-9.jpg",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
+        "title": "How to bet Bears-Bills: Tips, analysis and our top prop plays",
+        "url": "https://www.espn.com/espn/betting/story/_/id/50676367/nfl-week-15-odds-bears-bills-betting-preview-props",
+        "publishedAt": "2026-12-19T13:37:26Z",
+        "summary": "Odds, analysis and picks to help you bet Saturday's Bears-Bills game.",
+        "image": "https://a.espncdn.com/photo/2026/1218/r1761764_1296x729_16-9.jpg",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
       {
         "title": "NFL Week 15 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
         "url": "https://www.espn.com/nfl/story/_/id/50809979/week-15-predictions-upsets-fantasy-sleepers-stats-2026",
@@ -165,63 +219,18 @@
         "image": "https://a.espncdn.com/photo/2026/1218/r1761462_608x342_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
-      },
-      {
-        "title": "The Bears' WR room post-DJ Moore is deep and thriving",
-        "url": "https://www.espn.com/nfl/story/_/id/50820070/bears-bills-dj-moore-rome-odunze-luther-burden",
-        "publishedAt": "2026-12-19T11:49:59Z",
-        "summary": "With Rome Odunze and Luther Burden III leading the way, the Bears no longer rely on one alpha WR like DJ Moore.",
-        "image": "https://a.espncdn.com/photo/2026/1218/r1761688_2_1296x729_16-9.jpg",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
-      },
-      {
-        "title": "2026 NFL playoff picture: Chances to make it, risers and fallers for Week 15",
-        "url": "https://www.espn.com/nfl/story/_/id/49745176/2026-nfl-playoff-predictions-afc-nfc-odds-super-bowl",
-        "publishedAt": "2026-12-19T11:55:13Z",
-        "summary": "With Week 15 underway, we're looking at how the 14-team playoff picture could line up en route to the Super Bowl. Which teams can still make the field?",
-        "image": "https://a.espncdn.com/photo/2026/0806/nfl_probs_v1_1296x729.jpg",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
-      },
-      {
-        "title": "Jaguars getting help back on special teams",
-        "url": "https://www.espn.com/video/clip/_/id/50822135/jaguars-getting-help-back-special-teams",
-        "publishedAt": "2026-12-19T01:02:42Z",
-        "summary": "Mike DiRocco explains the reinforcements the Jaguars are getting on special teams.",
-        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1218/dm_261218_JAGS_IA_1218/dm_261218_JAGS_IA_1218.jpg",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
-      },
-      {
-        "title": "Fantasy football Week 15 inactives: Who's in and who's out?",
-        "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50809116/fantasy-football-injuries-nfl-week-15-inactive-active",
-        "publishedAt": "2026-12-19T00:56:17Z",
-        "summary": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
-        "image": "https://a.espncdn.com/photo/2026/1218/r1761744_1296x729_16-9.jpg",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
-      },
-      {
-        "title": "Raiders want QB Fernando Mendoza to be 'evergreen tree,' trust the process",
-        "url": "https://www.espn.com/nfl/story/_/id/50821638/raiders-want-rookie-qb-fernando-mendoza-evergreen-tree-trust-process",
-        "publishedAt": "2026-12-19T00:27:23Z",
-        "summary": "While the Raiders admire rookie Fernando Mendoza's determination to be great, they want him to allow a bit of grace for himself and trust the process. \"Rome wasn't built in a day,\" QB coach Mike Sullivan said. \"It's a process. There's no shortcut.\"",
-        "image": "https://a.espncdn.com/photo/2026/1218/r1761780_600x400_3-2.jpg",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
-      },
-      {
-        "title": "What has gone wrong with the Steelers offense?",
-        "url": "https://www.espn.com/video/clip/_/id/50821430/what-gone-wrong-steelers-offense",
-        "publishedAt": "2026-12-18T23:03:13Z",
-        "summary": "What Brooke Pryor reports on the Steelers failing offense with Mason McCormick and Chris Boswell out on injury.",
-        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1218/dm_261218_16x9_Steelers_IA/dm_261218_16x9_Steelers_IA.jpg",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
       }
     ],
     "acme": [
+      {
+        "title": "Aaron Jones’ 2018 outburst highlights Packers’ best performances against Dolphins",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-analysis/91268/aaron-jones-2018-outburst-highlights-packers-best-performances-against-dolphins",
+        "publishedAt": "2026-12-19T09:00:00-05:00",
+        "summary": "The Packers’ history with the Miami Dolphins is neither long nor particularly distinguished, but it is amusing. The Packers trail the all-time series 10-7, largely because beating the Dolphins is a relatively recent phenomenon. They first played Miami in 1971, but didn’t beat their southern counterparts for the first time until 1997, going winless in [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-1060366980.jpg?quality=90&#038;strip=all&#038;crop=0,3.4980692180786,100,67.247412027049",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
       {
         "title": "Packers-Dolphins Injury Report: QB Malik Willis listed as questionable for Sunday",
         "url": "https://www.acmepackingcompany.com/green-bay-packers-news/91264/packers-dolphins-injury-report-qb-malik-willis-listed-as-questionable-for-sunday",
@@ -300,15 +309,6 @@
         "publishedAt": "2026-12-17T11:30:00-05:00",
         "summary": "“Difficult question” season seems to come earlier every year in Green Bay. Climate change, eh? The question du jour, of course, is this: are we watching the Matt LaFleur era slow to its inevitable end? In particular, fans are questioning his leadership, his ability to hold players accountable, and whether the team has “the mental [&#8230;]",
         "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2308752044.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "Packers Injury Report: Warren Brinson designated for return",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-news/91161/packers-injury-report-warren-brinson-designated-for-return",
-        "publishedAt": "2026-12-16T17:02:01-05:00",
-        "summary": "Defensive lineman Warren Brinson joined edge defender Collin Oliver on Wednesday as players who are technically on the injured reserve but are allowed to practice with the Green Bay Packers. From here on out, the Packers have 21 days to decide whether or not to bring Brinson up to the 53-man roster or shut him [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2288625691.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
         "source": "Acme Packing Company",
         "icon": "ACME"
       }
