@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T22:08:06.825Z",
+  "updatedAt": "2026-12-19T05:24:19.849Z",
   "sources": {
     "packers": [
       {
@@ -113,115 +113,124 @@
     ],
     "espn": [
       {
-        "title": "Previewing every game in Week 15, from storylines to playoff picture spin: Our guide to a loaded slate",
-        "url": "https://www.espn.com/nfl/story/_/id/50803269/week-15-picks-predictions-schedule-fantasy-odds-2026",
-        "publishedAt": "Fri, 18 Dec 2026 13:39:05 EST",
-        "summary": "Get ready for Lions-Vikings, Browns-Giants, Bears-Bills, Cowboys-Rams and more. We have picks, predictions and more for 15 games this weekend.",
-        "image": "",
+        "title": "Jaguars getting help back on special teams",
+        "url": "https://www.espn.com/video/clip/_/id/50822135/jaguars-getting-help-back-special-teams",
+        "publishedAt": "2026-12-19T01:02:42Z",
+        "summary": "Mike DiRocco explains the reinforcements the Jaguars are getting on special teams.",
+        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1218/dm_261218_JAGS_IA_1218/dm_261218_JAGS_IA_1218.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "A look at Week 15's biggest games through the Next Gen lens",
-        "url": "https://www.espn.com/nfl/story/_/id/50811996/next-gen-bears-bills-chiefs-patriots-browns-giants",
-        "publishedAt": "Fri, 18 Dec 2026 13:39:05 EST",
-        "summary": "Here's an advanced metrics look at Browns vs. Giants, Bears vs. Bills and Patriots vs. Chiefs.",
-        "image": "",
+        "title": "Fantasy football Week 15 inactives: Who's in and who's out?",
+        "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50809116/fantasy-football-injuries-nfl-week-15-inactive-active",
+        "publishedAt": "2026-12-19T00:56:17Z",
+        "summary": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
+        "image": "https://a.espncdn.com/photo/2026/1218/r1761744_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Jaguars QB Lawrence remains in concussion protocol, won't play vs. Texans",
-        "url": "https://www.espn.com/nfl/story/_/id/50818733/jaguars-rule-qb-trevor-lawrence-vs-texans",
-        "publishedAt": "Fri, 18 Dec 2026 16:07:06 EST",
-        "summary": "Jaguars quarterback Trevor Lawrence will not play against the Texans as he remains in the concussion protocol, coach Liam Coen told reporters.",
-        "image": "",
+        "title": "Raiders want QB Fernando Mendoza to be 'evergreen tree,' trust the process",
+        "url": "https://www.espn.com/nfl/story/_/id/50821638/raiders-want-rookie-qb-fernando-mendoza-evergreen-tree-trust-process",
+        "publishedAt": "2026-12-19T00:27:23Z",
+        "summary": "While the Raiders admire rookie Fernando Mendoza's determination to be great, they want him to allow a bit of grace for himself and trust the process. \"Rome wasn't built in a day,\" QB coach Mike Sullivan said. \"It's a process. There's no shortcut.\"",
+        "image": "https://a.espncdn.com/photo/2026/1218/r1761780_600x400_3-2.jpg",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
+        "title": "What has gone wrong with the Steelers offense?",
+        "url": "https://www.espn.com/video/clip/_/id/50821430/what-gone-wrong-steelers-offense",
+        "publishedAt": "2026-12-18T23:03:13Z",
+        "summary": "What Brooke Pryor reports on the Steelers failing offense with Mason McCormick and Chris Boswell out on injury.",
+        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1218/dm_261218_16x9_Steelers_IA/dm_261218_16x9_Steelers_IA.jpg",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
+        "title": "Micah Parsons puts Packers' recent struggles on the players, not coaches",
+        "url": "https://www.espn.com/nfl/story/_/id/50821308/parsons-puts-packers-struggles-players-not-coaches",
+        "publishedAt": "2026-12-18T22:54:18Z",
+        "summary": "Packers star Micah Parsons says coach Matt LaFleur and his staff are not to blame for team's recent struggles: \"It's not playcalls. It's players.\"",
+        "image": "https://a.espncdn.com/photo/2026/1126/r1751546_600x400_3-2.jpg",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
+        "title": "Arizona State receiver Reed Harris to enter NFL draft",
+        "url": "https://www.espn.com/college-football/story/_/id/50821305/arizona-state-wide-receiver-reed-harris-enter-nfl-draft",
+        "publishedAt": "2026-12-18T23:17:53Z",
+        "summary": "Arizona State's Reed Harris, rated as the 18th-best NFL prospect by ESPN's Mel Kiper, will enter the draft after leading the Big 12 with 1,332 receiving yards.",
+        "image": "https://a.espncdn.com/photo/2026/0913/r1715968_1296x729_16-9.jpg",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
+        "title": "49ers' Mike Evans, Deebo Samuel likely not out long term",
+        "url": "https://www.espn.com/nfl/story/_/id/50820622/49ers-mike-evans-deebo-samuel-likely-not-long-term",
+        "publishedAt": "2026-12-18T21:34:28Z",
+        "summary": "49ers coach Kyle Shanahan said injuries to Mike Evans and Deebo Samuel will be monitored, and he was optimistic that neither player would be out long term.",
+        "image": "https://a.espncdn.com/photo/2026/1218/r1761725_1296x729_16-9.jpg",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
+        "title": "Bengals RB Samaje Perine questionable with hip injury",
+        "url": "https://www.espn.com/nfl/story/_/id/50820580/bengals-rb-samaje-perine-questionable-hip-injury",
+        "publishedAt": "2026-12-18T21:18:27Z",
+        "summary": "Bengals running back Samaje Perine is questionable for Sunday's game against the Carolina Panthers because of a hip injury.",
+        "image": "https://a.espncdn.com/photo/2026/1218/r1761717_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
         "title": "Rams' McVay downplays speculation over his future: 'There's no news there'",
         "url": "https://www.espn.com/nfl/story/_/id/50820509/rams-mcvay-downplays-speculation-future-la",
-        "publishedAt": "Fri, 18 Dec 2026 16:07:06 EST",
+        "publishedAt": "2026-12-18T21:33:40Z",
         "summary": "Rams head coach Sean McVay downplayed recent speculation about his future in L.A., saying \"there's no news there\" when asked about the matter Friday.",
-        "image": "",
+        "image": "https://a.espncdn.com/photo/2026/0928/r1722855_600x400_3-2.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Niners optimistic that injured Evans, Samuel won't miss extended time",
-        "url": "https://www.espn.com/nfl/story/_/id/50820622/49ers-mike-evans-deebo-samuel-likely-not-long-term",
-        "publishedAt": "Fri, 18 Dec 2026 16:07:06 EST",
-        "summary": "49ers coach Kyle Shanahan said injuries to Mike Evans and Deebo Samuel will be monitored, and he was optimistic that neither player would be out long term.",
-        "image": "",
+        "title": "Water treadmills, weights and workouts: Inside Titans RB Tony Pollard's routine",
+        "url": "https://www.espn.com/nfl/story/_/id/50799439/tennessee-titans-rb-tony-pollard-workout-routine",
+        "publishedAt": "2026-12-18T20:09:36Z",
+        "summary": "The success of Tennessee's 29-year-old featured back is a testament to the sweat equity he puts in leading up to game days.",
+        "image": "https://a.espncdn.com/photo/2026/1216/r1760709_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "49ers win but lose Evans to new Achilles injury, Samuel to shoulder issue",
-        "url": "https://www.espn.com/nfl/story/_/id/50816194/niners-lose-mike-evans-deebo-samuel-injuries-vs-chargers",
-        "publishedAt": "Fri, 18 Dec 2026 16:07:06 EST",
-        "summary": "Niners receivers Mike Evans (Achilles) and Deebo Samuel left with injuries in Thursday night's win over the Chargers as the team closes in on the NFC's No. 1 seed.",
-        "image": "",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
-      },
-      {
-        "title": "Bengals RB Perine questionable vs. Panthers with hip injury",
-        "url": "https://www.espn.com/nfl/story/_/id/50820580/bengals-rb-samaje-perine-questionable-hip-injury",
-        "publishedAt": "Fri, 18 Dec 2026 16:07:06 EST",
-        "summary": "Bengals running back Samaje Perine is questionable for Sunday's game against the Carolina Panthers because of a hip injury.",
-        "image": "",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
-      },
-      {
-        "title": "Ravens place top offseason acquisition Hendrickson on IR",
+        "title": "Ravens to place Trey Hendrickson (elbow) on IR",
         "url": "https://www.espn.com/nfl/story/_/id/50820296/ravens-place-trey-hendrickson-elbow-ir",
-        "publishedAt": "Fri, 18 Dec 2026 16:07:06 EST",
+        "publishedAt": "2026-12-18T21:25:05Z",
         "summary": "The Ravens are putting edge rusher Trey Hendrickson on IR with an elbow injury, ending a disappointing first season in Baltimore.",
-        "image": "",
+        "image": "https://a.espncdn.com/photo/2026/1211/r1758752_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Bucs rule Irving out, say RB's 'safety and well-being' are top priority",
-        "url": "https://www.espn.com/nfl/story/_/id/50819146/bucs-bucky-irving-focus-safety-well-being",
-        "publishedAt": "Fri, 18 Dec 2026 16:07:06 EST",
-        "summary": "Tampa Bay running back Bucky Irving has been ruled out for Sunday's game against the Saints, with the Bucs saying his \"safety and well-being\" are a priority.",
-        "image": "",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
-      },
-      {
-        "title": "Browns RB Judkins again ruled out; WR Boston iffy vs. Giants",
-        "url": "https://www.espn.com/nfl/story/_/id/50819938/browns-rb-quinshon-judkins-again-ruled-concussion",
-        "publishedAt": "Fri, 18 Dec 2026 16:07:06 EST",
-        "summary": "The Browns ruled out RB Quinshon Judkins for Sunday's game at the Giants as he continues to recover from a concussion, while WR Denzel Boston is questionable.",
-        "image": "",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
-      },
-      {
-        "title": "❤️ 'Crazy In Love' at Super Bowl LXI? Beyoncé could join Jay-Z at halftime",
-        "url": "https://www.espn.com/nfl/story/_/id/50803326/beyonce-jay-z-super-bowl-lxi",
-        "publishedAt": "Fri, 18 Dec 2026 16:07:06 EST",
-        "summary": "The Carters could spend Valentine's Day sharing the Super Bowl halftime stage for the first time.",
-        "image": "",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
-      },
-      {
-        "title": "NFL veterans who could unexpectedly change teams this offseason: 10 surprise cut, trade candidates",
-        "url": "https://www.espn.com/nfl/story/_/id/50809766/2027-offseason-surprise-cuts-trades-cap-move-graziano",
-        "publishedAt": "Fri, 18 Dec 2026 13:18:30 EST",
-        "summary": "Is DK Metcalf's time in Pittsburgh running out? Could the 49ers face salary cap decisions on Nick Bosa? Has Courtland Sutton become dispensable in Denver?",
-        "image": "",
+        "title": "Chuba Hubbard credits Panthers' 'superstar character' for team's success",
+        "url": "https://www.espn.com/video/clip/_/id/50820210/chuba-hubbard-credits-panthers-superstar-character-team-success",
+        "publishedAt": "2026-12-18T19:51:56Z",
+        "summary": "Chuba Hubbard credits Panthers' 'superstar character' for team's success",
+        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1218/ss_20261218_144438164_3796302/ss_20261218_144438164_3796302.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       }
     ],
     "acme": [
+      {
+        "title": "Packers-Dolphins Injury Report: QB Malik Willis listed as questionable for Sunday",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-news/91264/packers-dolphins-injury-report-qb-malik-willis-listed-as-questionable-for-sunday",
+        "publishedAt": "2026-12-18T17:08:31-05:00",
+        "summary": "There’s nothing too surprising on Green Bay’s end of the injury report this week. As expected, both defensive lineman Karl Brooks (knee) and cornerback Brandon Cisse (ankle), who were unable to finish the game against the Buffalo Bills, are both going to miss Sunday’s action against the Miami Dolphins. Beyond Brooks and Cisse, the Packers [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2304172004.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
       {
         "title": "NFL predictions: Can Packers win (and cover) against lowly Dolphins?",
         "url": "https://www.acmepackingcompany.com/green-bay-packers-odds/91192/packers-vs-dolphins-predictions-week-15-picks",
@@ -300,15 +309,6 @@
         "publishedAt": "2026-12-16T17:02:01-05:00",
         "summary": "Defensive lineman Warren Brinson joined edge defender Collin Oliver on Wednesday as players who are technically on the injured reserve but are allowed to practice with the Green Bay Packers. From here on out, the Packers have 21 days to decide whether or not to bring Brinson up to the 53-man roster or shut him [&#8230;]",
         "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2288625691.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "Jordan Love is running less than ever",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-analysis/91140/jordan-love-is-running-less-than-ever",
-        "publishedAt": "2026-12-16T17:00:00-05:00",
-        "summary": "The numbers are clear: passing is better than running. Virtually every time, choosing to pass the ball rather than run is going to be a good decision, and we’ve known this for a while now. Putting the ball in the air leads to bigger gains, more points, and more wins. It’s about as close to [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2302081927.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
         "source": "Acme Packing Company",
         "icon": "ACME"
       }
