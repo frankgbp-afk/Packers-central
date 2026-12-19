@@ -1,7 +1,16 @@
 {
-  "updatedAt": "2026-12-19T19:08:48.660Z",
+  "updatedAt": "2026-12-19T23:55:25.507Z",
   "sources": {
     "packers": [
+      {
+        "title": "Packers announce roster moves | Dec. 19, 2026",
+        "url": "https://www.packers.com/news/packers-announce-roster-moves-dec-19-2026",
+        "publishedAt": "Sat, 19 Dec 2026 21:00:00 GMT",
+        "summary": "Green Bay elevates TE Drake Dabney and DT Mazi Smith for gameday, places DT Karl Brooks on injured reserve",
+        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/splcpbl1ihe98vzudgqi.png",
+        "source": "Packers.com",
+        "icon": "GB"
+      },
       {
         "title": "WRs Christian Watson, Matthew Golden on pace to make Packers history",
         "url": "https://www.packers.com/news/wrs-christian-watson-matthew-golden-on-pace-to-make-packers-history-dec-19-2026",
@@ -100,128 +109,128 @@
         "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/hxqpsi66m2nz1pcxrb8u.png",
         "source": "Packers.com",
         "icon": "GB"
-      },
-      {
-        "title": "Inbox: Win and find out",
-        "url": "https://www.packers.com/news/inbox-win-and-find-out-dec-17-2026",
-        "publishedAt": "Thu, 17 Dec 2026 14:30:00 GMT",
-        "summary": "You’ll see Tucker Kraft’s duties split evenly among all the Packers’ skill positions",
-        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/exzieinjfpfih38e152n.jpg",
-        "source": "Packers.com",
-        "icon": "GB"
       }
     ],
     "espn": [
       {
-        "title": "Colts commit to kicker Spencer Shrader with multiyear extension",
-        "url": "https://www.espn.com/nfl/story/_/id/50828937/colts-sign-kicker-spencer-shrader-multiyear-extension",
-        "publishedAt": "2026-12-19T18:59:12Z",
-        "summary": "The Colts have signed kicker Spencer Shrader to a multiyear contract extension, with a source telling ESPN the new deal runs through the 2029 season.",
-        "image": "https://a.espncdn.com/photo/2026/0927/r1722684_1296x729_16-9.jpg",
+        "title": "Follow live: Joe Milton connects with DeVonta Smith for 73-yard TD strike to extend lead over Seahawks",
+        "url": "https://www.espn.com/nfl/story/_/id/50830268/week-15-sunday-highlights-best-plays-touchdowns-2026",
+        "publishedAt": "Sat, 19 Dec 2026 18:49:45 EST",
+        "summary": "null",
+        "image": "",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Patriots QB Tommy DeVito (ribs) questionable for MNF",
+        "title": "Dolphins activate QB Willis from IR ahead of matchup vs. Packers, his ex-team",
+        "url": "https://www.espn.com/nfl/story/_/id/50829137/dolphins-activate-qb-malik-willis-injured-reserve",
+        "publishedAt": "Sat, 19 Dec 2026 16:53:58 EST",
+        "summary": "Dolphins quarterback Malik Willis has been activated from injured reserve in time to face his former team, the Packers.",
+        "image": "",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
+        "title": "Patriots QB DeVito questionable for MNF with rib injury",
         "url": "https://www.espn.com/nfl/story/_/id/50828840/patriots-qb-tommy-devito-ribs-questionable-mnf",
-        "publishedAt": "2026-12-19T18:58:58Z",
+        "publishedAt": "Sat, 19 Dec 2026 16:53:59 EST",
         "summary": "Patriots quarterback Tommy DeVito is questionable for Monday night's game against the Chiefs with a rib injury.",
-        "image": "https://a.espncdn.com/photo/2026/1211/r1758471_1296x729_16-9.jpg",
+        "image": "",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Patrick Mahomes, Josh Allen among NFL stars to never win a high school state title",
-        "url": "https://www.espn.com/nfl/story/_/id/50821092/nfl-stars-high-school-state-title",
-        "publishedAt": "2026-12-19T16:10:46Z",
-        "summary": "Many NFL players hoisted a state championship trophy, but these stars surprisingly never achieved the feat.",
-        "image": "https://a.espncdn.com/photo/2020/0908/r742408_576x324_16-9.jpg",
+        "title": "Browns WR Boston clears concussion protocol, remains questionable",
+        "url": "https://www.espn.com/nfl/story/_/id/50830022/browns-wr-boston-clears-concussion-protocol-questionable",
+        "publishedAt": "Sat, 19 Dec 2026 16:53:59 EST",
+        "summary": "Rookie wide receiver Denzel Boston remains questionable after clearing the concussion protocol for the Browns' game Sunday against the Giants.",
+        "image": "",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Scouts split on Arch Manning as first-round NFL draft pick if he leaves Texas",
+        "title": "Sources: Falcons RB Brian Robinson Jr. to go off IR, play Sun.",
+        "url": "https://www.espn.com/nfl/story/_/id/50829576/sources-falcons-rb-brian-robinson-go-ir-play-sunday",
+        "publishedAt": "Sat, 19 Dec 2026 16:53:59 EST",
+        "summary": "Falcons running back Brian Robinson Jr. will be activated off IR and is expected to play against the Commanders on Sunday.",
+        "image": "",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
+        "title": "Poll: NFL scouts split on Manning as first-rounder if Texas QB opts to go pro",
         "url": "https://www.espn.com/college-football/story/_/id/50827420/scouts-split-arch-manning-first-round-nfl-draft-pick",
-        "publishedAt": "2026-12-19T16:46:13Z",
+        "publishedAt": "Sat, 19 Dec 2026 16:53:59 EST",
         "summary": "With a decision about where he will play next year still to be made, NFL scouts are split on whether Texas QB Arch Manning would be a first-round draft pick if he went pro.",
-        "image": "https://a.espncdn.com/photo/2026/0920/r1719224_1296x729_16-9.jpg",
+        "image": "",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "How to bet Seahawks-Eagles: Tips, analysis and our top prop plays",
-        "url": "https://www.espn.com/espn/betting/story/_/id/50820282/nfl-week-15-odds-seahawks-eagles-betting-preview-props",
-        "publishedAt": "2026-12-19T13:37:42Z",
-        "summary": "Odds, analysis and picks to help you bet Saturday's Seahawks-Eagles game.",
-        "image": "https://a.espncdn.com/photo/2026/1218/r1761766_1296x729_16-9.jpg",
+        "title": "Colts sign PK Shrader to extension; deal runs through 2029, source says",
+        "url": "https://www.espn.com/nfl/story/_/id/50828937/colts-sign-kicker-spencer-shrader-multiyear-extension",
+        "publishedAt": "Sat, 19 Dec 2026 16:53:59 EST",
+        "summary": "The Colts have signed kicker Spencer Shrader to a multiyear contract extension, with a source telling ESPN the new deal runs through the 2029 season.",
+        "image": "",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "How to bet Bears-Bills: Tips, analysis and our top prop plays",
-        "url": "https://www.espn.com/espn/betting/story/_/id/50676367/nfl-week-15-odds-bears-bills-betting-preview-props",
-        "publishedAt": "2026-12-19T13:37:26Z",
-        "summary": "Odds, analysis and picks to help you bet Saturday's Bears-Bills game.",
-        "image": "https://a.espncdn.com/photo/2026/1218/r1761764_1296x729_16-9.jpg",
+        "title": "Jaguars QB Lawrence remains in concussion protocol, won't play vs. Texans",
+        "url": "https://www.espn.com/nfl/story/_/id/50818733/jaguars-rule-qb-trevor-lawrence-vs-texans",
+        "publishedAt": "Sat, 19 Dec 2026 16:53:59 EST",
+        "summary": "Jaguars quarterback Trevor Lawrence will not play against the Texans as he remains in the concussion protocol, coach Liam Coen told reporters.",
+        "image": "",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "NFL Week 15 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
+        "title": "Parsons puts Packers' recent struggles on players, not coaches",
+        "url": "https://www.espn.com/nfl/story/_/id/50821308/parsons-puts-packers-struggles-players-not-coaches",
+        "publishedAt": "Sat, 19 Dec 2026 16:53:59 EST",
+        "summary": "Packers star Micah Parsons says coach Matt LaFleur and his staff are not to blame for team's recent struggles: \"It's not playcalls. It's players.\"",
+        "image": "",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
+        "title": "↔️ Veterans who could unexpectedly change teams this offseason",
+        "url": "https://www.espn.com/nfl/story/_/id/50809766/2027-offseason-surprise-cuts-trades-cap-move-graziano",
+        "publishedAt": "Sat, 19 Dec 2026 16:53:59 EST",
+        "summary": "Is DK Metcalf's time in Pittsburgh running out? Could the 49ers face salary cap decisions on Nick Bosa? Has Courtland Sutton become dispensable in Denver?",
+        "image": "",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
+        "title": "Our NFL Week 15 crystal ball: Five analysts make predictions, from upsets to TD scorers",
         "url": "https://www.espn.com/nfl/story/_/id/50809979/week-15-predictions-upsets-fantasy-sleepers-stats-2026",
-        "publishedAt": "2026-12-19T11:46:24Z",
+        "publishedAt": "Sat, 19 Dec 2026 18:02:26 EST",
         "summary": "A touchdown for Matthew Golden? Fantasy potential for Cade Otton? And the Commanders taking control of the NFC East? Let's predict 15 things for Week 15.",
-        "image": "https://a.espncdn.com/photo/2026/1217/r1761244_608x342_16-9.jpg",
+        "image": "",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Ravens' Derrick Henry says slump is on him, but others call it 'collective effort'",
-        "url": "https://www.espn.com/nfl/story/_/id/50799364/baltimore-ravens-derrick-henry-slump-blame-collective",
-        "publishedAt": "2026-12-19T11:00:13Z",
-        "summary": "There are other factors in play for why the Baltimore RB is averaging a career-worst 3.9 yards per carry.",
-        "image": "https://a.espncdn.com/photo/2026/1216/r1760705_1296x729_16-9.jpg",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
-      },
-      {
-        "title": "Why the Bills traded for DJ Moore ahead of the WR's crucial matchup vs. Bears",
-        "url": "https://www.espn.com/nfl/story/_/id/50800102/bills-dj-moore-trade-face-bears",
-        "publishedAt": "2026-12-19T11:00:12Z",
-        "summary": "Buffalo was able to fulfill its need for a WR1 by trading for Moore after three years in Chicago.",
-        "image": "https://a.espncdn.com/photo/2026/1216/r1760771_608x342_16-9.jpg",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
-      },
-      {
-        "title": "Healthy and primed, watch out for Saints WR Jordyn Tyson",
-        "url": "https://www.espn.com/nfl/story/_/id/50808871/new-orleans-saints-jordyn-tyson-rookie-receiver-healthy",
-        "publishedAt": "2026-12-19T11:50:50Z",
-        "summary": "Wide receivers coach Keith Williams said the rookie's \"got a chance to be a really good player, great player if he continues on this trajectory.\"",
-        "image": "https://a.espncdn.com/photo/2026/1217/r1761140_608x342_16-9.jpg",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
-      },
-      {
-        "title": "2027 NFL draft order projections for Round 1, chances for top pick in Week 15",
-        "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks",
-        "publishedAt": "2026-12-19T11:53:38Z",
-        "summary": "It's Dolphins vs. Chargers vs. Titans for the No. 1 pick. And ESPN's Football Power Index is projecting the full draft order for Round 1 throughout Week 15.",
-        "image": "https://a.espncdn.com/photo/2026/0601/r1666608_608x342_16-9.jpg",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
-      },
-      {
-        "title": "Has the Raiders' lack of interior DL improvement haunted them?",
-        "url": "https://www.espn.com/nfl/story/_/id/50814600/las-vegas-raiders-interior-defensive-line-struggles",
-        "publishedAt": "2026-12-19T11:00:03Z",
-        "summary": "Is the Raiders' lack of improvement along the defensive line costing them? Why it's a glaring issue right now.",
-        "image": "https://a.espncdn.com/photo/2026/1218/r1761462_608x342_16-9.jpg",
+        "title": "Previewing every game in Week 15, from storylines to playoff picture spin",
+        "url": "https://www.espn.com/nfl/story/_/id/50803269/week-15-picks-predictions-schedule-fantasy-odds-2026",
+        "publishedAt": "Sat, 19 Dec 2026 18:02:26 EST",
+        "summary": "Get ready for Lions-Vikings, Browns-Giants, Bears-Bills, Cowboys-Rams and more.",
+        "image": "",
         "source": "ESPN NFL",
         "icon": "ESPN"
       }
     ],
     "acme": [
+      {
+        "title": "Packers place Karl Brooks on IR, elevate 2 vs. Dolphins",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-news/91275/packers-place-karl-brooks-on-ir-elevate-2-vs-dolphins",
+        "publishedAt": "2026-12-19T16:09:16-05:00",
+        "summary": "The Green Bay Packers have announced that they have placed defensive lineman Karl Brooks, who left last week’s game with a knee injury, on the injured reserve. On Saturday, the team also brought up two players from the practice squad to the game-day roster, giving them 54 options to make up their 48-man game-day roster: [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2303781853.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
       {
         "title": "Aaron Jones’ 2018 outburst highlights Packers’ best performances against Dolphins",
         "url": "https://www.acmepackingcompany.com/green-bay-packers-analysis/91268/aaron-jones-2018-outburst-highlights-packers-best-performances-against-dolphins",
@@ -300,15 +309,6 @@
         "publishedAt": "2026-12-17T12:20:00-05:00",
         "summary": "For the second time in three weeks, the broadcast pairing of Adam Amin and Drew Brees will call a game featuring the Green Bay Packers. Amin and Brees are on the call for the Packers’ Week 15 matchup against the Miami Dolphins next Sunday, which comes two weeks after calling the Green Bay-New Orleans contest. [&#8230;]",
         "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2188043244.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "Green Bay Packers news: Has Matt LaFleur lost the locker room?",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-coaching-staff/91169/green-bay-packers-news-has-matt-lafleur-lost-the-locker-room",
-        "publishedAt": "2026-12-17T11:30:00-05:00",
-        "summary": "“Difficult question” season seems to come earlier every year in Green Bay. Climate change, eh? The question du jour, of course, is this: are we watching the Matt LaFleur era slow to its inevitable end? In particular, fans are questioning his leadership, his ability to hold players accountable, and whether the team has “the mental [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2308752044.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
         "source": "Acme Packing Company",
         "icon": "ACME"
       }
