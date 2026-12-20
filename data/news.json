@@ -1,22 +1,67 @@
 {
-  "updatedAt": "2026-12-20T12:32:18.460Z",
+  "updatedAt": "2026-12-20T19:22:53.997Z",
   "sources": {
     "packers": [
       {
-        "title": "Packers announce roster moves | Dec. 19, 2026",
-        "url": "https://www.packers.com/news/packers-announce-roster-moves-dec-19-2026",
-        "publishedAt": "Sat, 19 Dec 2026 21:00:00 GMT",
-        "summary": "Green Bay elevates TE Drake Dabney and DT Mazi Smith for gameday, places DT Karl Brooks on injured reserve",
-        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/splcpbl1ihe98vzudgqi.png",
+        "title": "Live Chat: Packers vs. Dolphins | Week 15",
+        "url": "https://www.packers.com/news/live-chat-packers-vs-dolphins-week-15-2026",
+        "publishedAt": "Sun, 20 Dec 2026 22:00:00 GMT",
+        "summary": "Follow the Green Bay Packers vs. Miami Dolphins game with live updates from Lambeau Field.",
+        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/wxqsdqjntx9qq95an34l.png",
+        "source": "Packers.com",
+        "icon": "GB"
+      },
+      {
+        "title": "Packers and Dolphins play a scoreless first quarter",
+        "url": "https://www.packers.com/news/in-game-updates-week-15-dolphins-2026",
+        "publishedAt": "Sun, 20 Dec 2026 21:00:00 GMT",
+        "summary": "Josh Jacobs catches a 23-yard screen, Jordan Love runs for 21",
+        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/qmoawpvlpiknlqedx9bl.png",
+        "source": "Packers.com",
+        "icon": "GB"
+      },
+      {
+        "title": "Packers salute U.S. Air Force veteran Brian Shanley for 'Operation Fan Mail'",
+        "url": "https://www.packers.com/news/packers-salute-u-s-air-force-veteran-brian-shanley-for-operation-fan-mail-dec-20-2026",
+        "publishedAt": "Sun, 20 Dec 2026 18:18:50 GMT",
+        "summary": "Packers, Network Health honored Shanley during Sunday’s game against the Dolphins",
+        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/atrs0lkpfjp88jhrl8fe.png",
+        "source": "Packers.com",
+        "icon": "GB"
+      },
+      {
+        "title": "WR Skyy Moore active for Green Bay | Packers-Dolphins inactives",
+        "url": "https://www.packers.com/news/packers-dolphins-week-15-inactives-dec-20-2026",
+        "publishedAt": "Sun, 20 Dec 2026 16:30:00 GMT",
+        "summary": "G Aaron Banks will not play vs. Miami",
+        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/ec3rrbjhvngirpu3qjdl.png",
+        "source": "Packers.com",
+        "icon": "GB"
+      },
+      {
+        "title": "Packers vs. Dolphins | How to watch, stream & listen | Week 15",
+        "url": "https://www.packers.com/news/packers-vs-dolphins-how-to-watch-stream-listen-week-15-2026",
+        "publishedAt": "Sun, 20 Dec 2026 13:45:00 GMT",
+        "summary": "Green Bay Packers vs. Miami Dolphins channel listing, radio & streaming options",
+        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/wpwqcgpbk6iotjmrpch0.png",
         "source": "Packers.com",
         "icon": "GB"
       },
       {
         "title": "WRs Christian Watson, Matthew Golden on pace to make Packers history",
         "url": "https://www.packers.com/news/wrs-christian-watson-matthew-golden-on-pace-to-make-packers-history-dec-19-2026",
-        "publishedAt": "Sat, 19 Dec 2026 15:00:00 GMT",
+        "publishedAt": "Sun, 20 Dec 2026 13:30:00 GMT",
         "summary": "Plus a note on former Green Bay assistants coaching against Packers",
         "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/rlkrzijcuemwqyfsrqbw.png",
+        "source": "Packers.com",
+        "icon": "GB"
+      },
+      {
+        "title": "Packers announce roster moves | Dec. 19, 2026",
+        "url": "https://www.packers.com/news/packers-announce-roster-moves-dec-19-2026",
+        "publishedAt": "Sat, 19 Dec 2026 21:00:00 GMT",
+        "summary": "Green Bay elevates TE Drake Dabney and DT Mazi Smith for gameday, places DT Karl Brooks on injured reserve",
+        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/splcpbl1ihe98vzudgqi.png",
         "source": "Packers.com",
         "icon": "GB"
       },
@@ -64,164 +109,173 @@
         "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/oh1lu5nw6m8clibeekmc.png",
         "source": "Packers.com",
         "icon": "GB"
-      },
-      {
-        "title": "Lambeau Field ready for Packers-Dolphins game Sunday",
-        "url": "https://www.packers.com/news/lambeau-field-ready-for-packers-dolphins-game-sunday-week-15-2026",
-        "publishedAt": "Thu, 17 Dec 2026 21:45:00 GMT",
-        "summary": "Game to recognize NFL Inspire Change initiative",
-        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/wgxa5sspsefaaxfpjxy8.png",
-        "source": "Packers.com",
-        "icon": "GB"
-      },
-      {
-        "title": "Packers-Dolphins Injury Report | Dec. 17, 2026",
-        "url": "https://www.packers.com/news/packers-dolphins-injury-report-dec-17-2026",
-        "publishedAt": "Thu, 17 Dec 2026 21:28:01 GMT",
-        "summary": "",
-        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/czbz1khnxu0xbjeauqsi.png",
-        "source": "Packers.com",
-        "icon": "GB"
-      },
-      {
-        "title": "Packers announce Mikayla Sandin as 2026 'Inspire Change Changemaker Award' recipient",
-        "url": "https://www.packers.com/news/packers-announce-mikayla-sandin-as-2026-inspire-change-changemaker-award-recipient",
-        "publishedAt": "Thu, 17 Dec 2026 20:45:52 GMT",
-        "summary": "The annual award is given to local leaders who are making a difference in their community",
-        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/fetw2cx1pu5i2gzx56mq.png",
-        "source": "Packers.com",
-        "icon": "GB"
-      },
-      {
-        "title": "Packers welcoming Nick Collins, T.J. Lang as featured alumni this week",
-        "url": "https://www.packers.com/news/packers-welcoming-nick-collins-t-j-lang-as-featured-alumni-this-week-15-2026",
-        "publishedAt": "Thu, 17 Dec 2026 17:37:37 GMT",
-        "summary": "Former players to greet fans near Lambeau Field on Saturday and Sunday",
-        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/o5p7zndlni6vjjcvxgyp.png",
-        "source": "Packers.com",
-        "icon": "GB"
-      },
-      {
-        "title": "Coming off strong game, Packers' offense knows what to expect from Dolphins' defense",
-        "url": "https://www.packers.com/news/coming-off-strong-game-packers-offense-knows-what-to-expect-from-dolphins-defense-dec-17-2026",
-        "publishedAt": "Thu, 17 Dec 2026 15:00:00 GMT",
-        "summary": "QB Jordan Love aware what Jeff Hafley “wants to take away”",
-        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/hxqpsi66m2nz1pcxrb8u.png",
-        "source": "Packers.com",
-        "icon": "GB"
       }
     ],
     "espn": [
       {
-        "title": "Sources: Packers brass not focused on Matt LaFleur, still eying playoff spot",
-        "url": "https://www.espn.com/nfl/story/_/id/50834602/sources-packers-not-focused-matt-lafleur-job-status",
-        "publishedAt": "2026-12-20T12:01:45Z",
-        "summary": "The Packers are not focused on coach Matt LaFleur's job status and will table any organizational analysis until after the season, according to sources.",
-        "image": "https://a.espncdn.com/photo/2026/1214/r1759817_1296x729_16-9.jpg",
+        "title": "Falcons WR Drake London suffers concussion against Commanders",
+        "url": "https://www.espn.com/nfl/story/_/id/50839214/falcons-wr-drake-london-suffers-concussion-commanders",
+        "publishedAt": "2026-12-20T19:19:26Z",
+        "summary": "Falcons wide receiver Drake London was ruled out due to a concussion in the second quarter Sunday against the Commanders.",
+        "image": "https://a.espncdn.com/photo/2026/1220/r1762425_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Lions-Vikings betting preview: Tips, analysis and our top prop plays",
-        "url": "https://www.espn.com/espn/betting/story/_/id/50672913/nfl-week-15-odds-lions-vikings-betting-preview-props",
-        "publishedAt": "2026-12-20T11:40:18Z",
-        "summary": "Odds, analysis and recommended plays to help you bet Sunday night's Lions-Vikings game.",
-        "image": "https://a.espncdn.com/photo/2026/1220/r1762201_1296x729_16-9.jpg",
+        "title": "Week 15 NFL highlights: Best plays, moments, touchdowns, more",
+        "url": "https://www.espn.com/nfl/story/_/id/50830268/week-15-sunday-highlights-best-plays-touchdowns-2026",
+        "publishedAt": "2026-12-20T18:52:36Z",
+        "summary": "Check here for top moments and TDs from Week 15.",
+        "image": "https://a.espncdn.com/photo/2026/1220/r1762420_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Will Aaron Glenn's record overshadow Jets' recent progress, cost him his job?",
-        "url": "https://www.espn.com/nfl/story/_/id/50821272/new-york-jets-aaron-glenn-future",
-        "publishedAt": "2026-12-20T11:00:11Z",
-        "summary": "There are cases to be made on both sides with New York being more competitive, even as the losses pile up.",
-        "image": "https://a.espncdn.com/photo/2026/1027/r1737046_608x342_16-9.jpg",
+        "title": "A must-listen: KC Concepcion's powerful message on stuttering",
+        "url": "https://www.espn.com/nfl/story/_/id/50608001/cleveland-browns-kc-concepcion-message-stuttering",
+        "publishedAt": "2026-12-20T17:15:20Z",
+        "summary": "There's more to the story for this Browns rookie receiver: \"Me being able to inspire people all over the world, it just means everything.\"",
+        "image": "https://a.espncdn.com/photo/2026/1128/r1752323_608x342_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "2027 NFL draft order projections for Round 1, chances for top pick in Week 15",
-        "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks",
-        "publishedAt": "2026-12-20T11:00:14Z",
-        "summary": "It's Dolphins vs. Chargers vs. Titans for the No. 1 pick. And ESPN's Football Power Index is projecting the full draft order for Round 1 throughout Week 15.",
-        "image": "https://a.espncdn.com/photo/2026/0601/r1666608_608x342_16-9.jpg",
+        "title": "NFL odds for every game: Vikings, Bills are small home favorites in big matchups",
+        "url": "https://www.espn.com/espn/betting/story/_/id/50780613/2026-nfl-week-15-schedule-odds-point-spreads-totals",
+        "publishedAt": "2026-12-20T17:12:19Z",
+        "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 15.",
+        "image": "https://a.espncdn.com/photo/2026/1214/r1759950_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Patriots notebook: QB Behren Morton's relationship with mentor Patrick Mahomes",
-        "url": "https://www.espn.com/nfl/story/_/id/50820408/new-england-patriots-notebook-qb-morton-patrick-mahomes",
-        "publishedAt": "2026-12-20T11:00:21Z",
-        "summary": "Morton, who attended Texas Tech like Mahomes, has developed a mentorship with the Chiefs star quarterback. And they could be facing each other on Monday night.",
-        "image": "https://a.espncdn.com/photo/2026/1218/r1761700_608x342_16-9.jpg",
+        "title": "Super Bowl LXI odds: All 32 teams' odds to win the championship",
+        "url": "https://www.espn.com/espn/betting/story/_/id/47809892/2026-super-bowl-lxi-odds-nfl-sports-betting-season-win-totals-playoffs",
+        "publishedAt": "2026-12-20T16:59:51Z",
+        "summary": "Every NFL team's win total, as well as odds to win the division, the conference and Super Bowl LXI.",
+        "image": "https://a.espncdn.com/photo/2026/0202/r1609489_608x342_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "2026 NFL playoff picture: Chances to make it, risers and fallers for Week 15",
-        "url": "https://www.espn.com/nfl/story/_/id/49745176/2026-nfl-playoff-predictions-afc-nfc-odds-super-bowl",
-        "publishedAt": "2026-12-20T11:00:22Z",
-        "summary": "With Week 15 underway, we're looking at how the 14-team playoff picture could line up en route to the Super Bowl. Which teams can still make the field?",
-        "image": "https://a.espncdn.com/photo/2026/0806/nfl_probs_v1_1296x729.jpg",
+        "title": "Fantasy football Week 15 inactives: Who's in and who's out?",
+        "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50809116/fantasy-football-injuries-nfl-week-15-inactive-active",
+        "publishedAt": "2026-12-20T19:06:02Z",
+        "summary": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
+        "image": "https://a.espncdn.com/photo/2026/1218/r1761744_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Bears' injury woes mount in secondary as Bills snap eight-game winning streak",
-        "url": "https://www.espn.com/nfl/story/_/id/50835805/bears-secondary-takes-more-injury-hits-loss-bills",
-        "publishedAt": "2026-12-20T08:11:02Z",
-        "summary": "Chicago lost defensive backs Kyler Gordon, Dillon Thieneman and Elijah Hicks to injuries as Buffalo snapped the Bears' eight-game winning streak Saturday night.",
-        "image": "https://a.espncdn.com/photo/2026/1220/r1762269_600x400_3-2.jpg",
+        "title": "Giants lineman CJ Okoye brings big coat energy to NFL Week 15 arrivals",
+        "url": "https://www.espn.com/nfl/story/_/id/50813336/nfl-fashion-arrivals-week-15",
+        "publishedAt": "2026-12-20T16:41:44Z",
+        "summary": "NFL players set the tone in Week 15 by arriving in style.",
+        "image": "https://a.espncdn.com/photo/2026/1220/r1762367_608x342_16-9.png",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Buffalo Bills outlast Chicago Bears, improve to 4-0 against juggernaut NFC North",
-        "url": "https://www.espn.com/nfl/story/_/id/50835505/buffalo-bills-hold-outlast-chicago-bears-get-12-2",
-        "publishedAt": "2026-12-20T07:05:38Z",
-        "summary": "With another imperfect performance that was simply strong enough to get the job done, the 12-2 Buffalo Bills posted a 34-28 victory over the Chicago Bears at Highmark Stadium on Saturday night, moving to 4-0 this season against the juggernaut NFC North.",
-        "image": "https://a.espncdn.com/photo/2026/1220/r1762258_600x600_1-1.jpg",
+        "title": "Steelers downgrade kicker Chris Boswell to out, heightening red zone concerns",
+        "url": "https://www.espn.com/nfl/story/_/id/50838112/steelers-downgrade-kicker-chris-boswell-due-back",
+        "publishedAt": "2026-12-20T16:52:19Z",
+        "summary": "The Steelers have downgraded kicker Chris Boswell (back) to out for Sunday's game against the Ravens.",
+        "image": "https://a.espncdn.com/photo/2026/1220/r1762359_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Josh Allen throws 4 TD passes and Bills clinch AFC East with 34-28 win over Chicago Bears",
-        "url": "http://www.espn.com/nfl/recap?gameId=401873126",
-        "publishedAt": "2026-12-20T06:33:32Z",
-        "summary": "— After reaching 100th regular-season victories with his 28th four-TD pass outing and clinching the Buffalo Bills their sixth division title in seven years, Josh Allen couldn’t be bothered with the...",
-        "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873126.png?templateId=espn.applewatch.awayhome.1",
+        "title": "Rex appreciates support Bucs are giving Bucky Irving",
+        "url": "https://www.espn.com/video/clip/_/id/50838005/rex-appreciates-support-bucs-giving-bucky-irving",
+        "publishedAt": "2026-12-20T16:18:38Z",
+        "summary": "Rex appreciates support Bucs are giving Bucky Irving",
+        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/ss_20261220_110853853_3799707/ss_20261220_110853853_3799707.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Chicago Bears vs. Buffalo Bills: Game Highlights",
-        "url": "https://www.espn.com/video/clip/_/id/50834795/game-highlights",
-        "publishedAt": "2026-12-20T04:57:07Z",
-        "summary": "Chicago Bears vs. Buffalo Bills: Game Highlights",
-        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1219/9bd060c95f5248f99f81d36cf973b8711437/9bd060c95f5248f99f81d36cf973b8711437.jpg",
+        "title": "Should the Bears be worried after loss to Bills?",
+        "url": "https://www.espn.com/video/clip/_/id/50837997/should-bears-worried-loss-bills",
+        "publishedAt": "2026-12-20T16:13:29Z",
+        "summary": "Should the Bears be worried after loss to Bills? ",
+        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/ss_20261220_110556252_3799698/ss_20261220_110556252_3799698.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Josh Allen fires 4 TD passes as Bills edge Bears, win AFC East",
-        "url": "https://www.espn.com/nfl/story/_/id/50832416/bears-bills-josh-allen-caleb-williams",
-        "publishedAt": "2026-12-20T06:06:24Z",
-        "summary": "Ex-Bears WR DJ Moore had two TD catches for the Bills, who scored 24 unanswered after a slow start.",
-        "image": "https://a.espncdn.com/photo/2026/1220/r1762239_1296x729_16-9.jpg",
+        "title": "KC Concepción: Beyond the words",
+        "url": "https://www.espn.com/video/clip/_/id/50837661/words",
+        "publishedAt": "2026-12-20T17:05:59Z",
+        "summary": "KC Concepción: Beyond the words",
+        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/ss_20261220_101405860_3799636/ss_20261220_101405860_3799636.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Seahawks find 'ways to win,' take 1½-game lead over Rams in NFC wild-card chase",
-        "url": "https://www.espn.com/nfl/story/_/id/50834582/seahawks-bypass-fancy-points-do-enough-outlast-eagles",
-        "publishedAt": "2026-12-20T05:06:55Z",
-        "summary": "Despite being heavily favored over the four-win Philadelphia Eagles, the Seattle Seahawks needed a second-half rally and an interception on a Hail Mary attempt in the closing seconds to escape Lincoln Financial Field with a 25-17 victory Saturday night.",
-        "image": "https://a.espncdn.com/photo/2026/1220/r1762236_600x600_1-1.jpg",
+        "title": "Bo Nix surprises Broncos teammates with holiday reunions",
+        "url": "https://www.espn.com/video/clip/_/id/50837310/bo-nix-surprises-broncos-teammates-holiday-reunions",
+        "publishedAt": "2026-12-20T16:20:13Z",
+        "summary": "Bo Nix surprises Broncos teammates with holiday reunions",
+        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/ss_20261220_085424212_3799583557/ss_20261220_085424212_3799583557.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       }
     ],
     "acme": [
+      {
+        "title": "Packers vs. Dolphins, Week 15 Live Game Discussion",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-discussion/91254/packers-vs-dolphins-week-15-live-game-discussion",
+        "publishedAt": "2026-12-20T12:45:00-05:00",
+        "summary": "It’s time for the Green Bay Packers to get their Week 15 matchup underway. The Packers and their JV team line up for a scrimmage today — whoops, excuse me, I’m told they are actually playing the Miami Dolphins, another real NFL team. You wouldn’t know it, though, based on the number of people on [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-1245546004.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
+      {
+        "title": "Packers vs. Dolphins Week 15 Primer: Game time, TV channel, odds, &#038; more",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-game-information/91187/packers-vs-dolphins-week-15-primer-game-time-tv-channel-odds-more",
+        "publishedAt": "2026-12-20T07:00:00-05:00",
+        "summary": "Wake up, Green Bay Packers fans &#8211; it’s nearly game time. The Packers kick off early this Sunday afternoon, hosting the Miami Dolphins and a host of old friends for a Week 15 matchup. This is the second consecutive game between these teams that has come late in a season at Lambeau Field, as they [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2187369058.jpg?quality=90&#038;strip=all&#038;crop=0,0,72.933325195313,69.200974676573",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
+      {
+        "title": "Dolphins at Packers, Week 15: Opponent Preview",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-analysis/91272/dolphins-at-packers-week-15-opponent-preview",
+        "publishedAt": "2026-12-19T21:00:00-05:00",
+        "summary": "Sunday, Dec. 20, 1 p.m. ET, Lambeau Field Green Bay (7-6) needs a win after blowing a late lead in a 40-37 loss to Buffalo, and it gets the NFL&#8217;s worst team. Miami (1-12) has lost five straight and will start old friend Malik Willis at quarterback after his return from injured reserve. This is [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2307310377.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
+      {
+        "title": "Packers playoff picture: Green Bay can’t climb into a playoff spot in Week 15 after Seahawks win",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-nfl-playoffs/91240/packers-playoff-picture-nfc-wild-card-standings-seahawks-week-15",
+        "publishedAt": "2026-12-19T20:03:06-05:00",
+        "summary": "The Green Bay Packers’ path to the postseason got a little tougher with the Seattle Seahawks beating the Philadelphia Eagles on Saturday. Going into the game, the Packers had a 25 percent chance of making the postseason, according to The Athletic’s playoff machine. With an Eagles win, Green Bay would jump to 39 percent — [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2309768016.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
+      {
+        "title": "Packers fans expect Matt LaFleur to return as head coach in 2027",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-discussion/91248/packers-fans-expect-matt-lafleur-to-return-as-head-coach-in-2027",
+        "publishedAt": "2026-12-19T20:00:00-05:00",
+        "summary": "Expecting something to happen and wanting it to happen are two very different things. That seems to be the case for many Green Bay Packers fans as the 2026 season enters its final phase. With four games left in the regular season, the Packers are 7-6 and clinging to hope in the NFC playoff race. [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2309315176.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
+      {
+        "title": "Packers place Karl Brooks on IR, elevate 2 vs. Dolphins",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-news/91275/packers-place-karl-brooks-on-ir-elevate-2-vs-dolphins",
+        "publishedAt": "2026-12-19T16:09:16-05:00",
+        "summary": "The Green Bay Packers have announced that they have placed defensive lineman Karl Brooks, who left last week’s game with a knee injury, on the injured reserve. On Saturday, the team also brought up two players from the practice squad to the game-day roster, giving them 54 options to make up their 48-man game-day roster: [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2303781853.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
       {
         "title": "Aaron Jones’ 2018 outburst highlights Packers’ best performances against Dolphins",
         "url": "https://www.acmepackingcompany.com/green-bay-packers-analysis/91268/aaron-jones-2018-outburst-highlights-packers-best-performances-against-dolphins",
@@ -255,60 +309,6 @@
         "publishedAt": "2026-12-18T14:00:00-05:00",
         "summary": "I’ve written about outdoor football before, but it’s time to address it again. This week, NFL reporter Ian Rapoport wrote this screed in defense of sterile, indoor football, and I need to address this. Here are Rapoport’s comments on the topic: “I love football. My goal is I don’t root for a team. All I [&#8230;]",
         "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-1191332162.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "The Bills were ready for Green Bay’s blitz packages",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-analysis/91220/the-bills-were-ready-for-green-bays-blitz-packages",
-        "publishedAt": "2026-12-18T09:20:00-05:00",
-        "summary": "On Sunday Night Football in Week 14, the Green Bay Packers blitzed the Buffalo Bills less often than their season average. When they did, Josh Allen had the answer ready. The Packers sent five or more rushers on 11 of Allen’s 40 dropbacks but Buffalo averaged +0.61 EPA per play on those 11, no blitz [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2309771341.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "Green Bay Packers News: Packers’ familiarity with Dolphins cuts both ways",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-news/91223/green-bay-packers-news-packers-familiarity-with-dolphins-cuts-both-ways",
-        "publishedAt": "2026-12-18T08:40:00-05:00",
-        "summary": "Much has been made of the fact that this year’s Miami Dolphins are effectively the junior varsity Green Bay Packers. Between their GM, their head coach, other members of the coaching staff, and their top two quarterbacks, there are a lot of people in the Dolphins’ organization who were with the Packers a year ago [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2025/10/gettyimages-2164446626.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "Matt LaFleur details Tucker Kraft recovery timeline",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-news/91184/matt-lafleur-details-tucker-kraft-recovery-timeline",
-        "publishedAt": "2026-12-17T14:39:16-05:00",
-        "summary": "The Green Bay Packers placed tight end Tucker Kraft on the injured reserve earlier this week with a torn MCL after the initial worry was that he dislocated his kneecap against the Buffalo Bills. While it’s never good for a high-priced player to go down with a season-ending knee injury, this one should be much [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2309226910.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "Josh Jacobs has an illness",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-news/91181/josh-jacobs-has-an-illness",
-        "publishedAt": "2026-12-17T13:49:24-05:00",
-        "summary": "Green Bay Packers running back Josh Jacobs missed practice on Thursday, but not due to an injury. Instead, Jacobs, who has been pushing through a surgically repaired finger, was held out of action today due to an illness. Yesterday, the Packers had a walkthrough — not a full practice — and Jacobs was listed as [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2309763153.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "Packers vs. Dolphins Week 15 Local TV Broadcast Map",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-game-information/91177/packers-vs-dolphins-week-15-local-tv-broadcast-map",
-        "publishedAt": "2026-12-17T12:20:00-05:00",
-        "summary": "For the second time in three weeks, the broadcast pairing of Adam Amin and Drew Brees will call a game featuring the Green Bay Packers. Amin and Brees are on the call for the Packers’ Week 15 matchup against the Miami Dolphins next Sunday, which comes two weeks after calling the Green Bay-New Orleans contest. [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2188043244.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "Green Bay Packers news: Has Matt LaFleur lost the locker room?",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-coaching-staff/91169/green-bay-packers-news-has-matt-lafleur-lost-the-locker-room",
-        "publishedAt": "2026-12-17T11:30:00-05:00",
-        "summary": "“Difficult question” season seems to come earlier every year in Green Bay. Climate change, eh? The question du jour, of course, is this: are we watching the Matt LaFleur era slow to its inevitable end? In particular, fans are questioning his leadership, his ability to hold players accountable, and whether the team has “the mental [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2308752044.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
         "source": "Acme Packing Company",
         "icon": "ACME"
       }
