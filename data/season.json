@@ -2,15 +2,15 @@
   "season": 2026,
   "source": "ESPN NFL",
   "regularSeason": {
-    "wins": 7,
+    "wins": 8,
     "losses": 6,
     "ties": 0,
     "divisionWins": 1,
     "divisionLosses": 3,
     "divisionTies": 0,
-    "pointsFor": 309,
-    "pointsAgainst": 307,
-    "streak": "L1"
+    "pointsFor": 337,
+    "pointsAgainst": 314,
+    "streak": "W1"
   },
   "standings": [
     {
@@ -36,11 +36,11 @@
     },
     {
       "team": "Packers",
-      "wins": 7,
+      "wins": 8,
       "losses": 6,
       "ties": 0,
       "packers": true
     }
   ],
-  "updatedAt": "2026-12-20T18:57:41.239Z"
+  "updatedAt": "2026-12-20T22:18:49.317Z"
 }

@@ -362,11 +362,11 @@
       "network": "FOX",
       "venue": "Lambeau Field",
       "kickoff": "2026-12-20T18:00:00.000Z",
-      "status": "live",
-      "statusDetail": "0:23 - 2nd",
-      "packersScore": null,
-      "opponentScore": null,
-      "result": null,
+      "status": "final",
+      "statusDetail": "Final",
+      "packersScore": 28,
+      "opponentScore": 7,
+      "result": "W",
       "eventUrl": "https://www.espn.com/nfl/game/_/gameId/401873133"
     },
     {
@@ -433,5 +433,5 @@
       "eventUrl": "https://www.espn.com/nfl/game/_/gameId/401873176"
     }
   ],
-  "updatedAt": "2026-12-20T19:22:53.733Z"
+  "updatedAt": "2026-12-20T22:18:49.315Z"
 }
