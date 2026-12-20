@@ -81,6 +81,14 @@
   ],
   "articles": [
     {
+      "title": "Dolphins QB Malik Willis returning to face Packers after IR activation",
+      "url": "https://www.espn.com/nfl/story/_/id/50829137/dolphins-activate-qb-malik-willis-injured-reserve",
+      "publishedAt": "2026-12-20T12:42:25Z",
+      "summary": "Dolphins quarterback Malik Willis has been activated from injured reserve in time to face his former team, the Packers.",
+      "image": "https://a.espncdn.com/photo/2026/1105/r1741741_1296x729_16-9.jpg",
+      "source": "ESPN"
+    },
+    {
       "title": "2027 NFL draft order projections for Round 1, chances for top pick in Week 15",
       "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks",
       "publishedAt": "2026-12-20T11:00:14Z",
@@ -105,14 +113,6 @@
       "source": "ESPN"
     },
     {
-      "title": "Dolphins QB Malik Willis returning to face Packers after IR activation",
-      "url": "https://www.espn.com/nfl/story/_/id/50829137/dolphins-activate-qb-malik-willis-injured-reserve",
-      "publishedAt": "2026-12-19T20:02:13Z",
-      "summary": "Dolphins quarterback Malik Willis has been activated from injured reserve in time to face his former team, the Packers.",
-      "image": "https://a.espncdn.com/photo/2026/1105/r1741741_1296x729_16-9.jpg",
-      "source": "ESPN"
-    },
-    {
       "title": "Will Malik Willis return vs. Packers?",
       "url": "https://www.espn.com/video/clip/_/id/50820388/will-malik-willis-return-vs-packers",
       "publishedAt": "2026-12-18T20:19:39Z",
@@ -129,5 +129,5 @@
       "source": "ESPN"
     }
   ],
-  "updatedAt": "2026-12-20T12:32:18.414Z"
+  "updatedAt": "2026-12-20T14:49:46.635Z"
 }
