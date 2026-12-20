@@ -16,7 +16,7 @@
     {
       "team": "Bears",
       "wins": 11,
-      "losses": 2,
+      "losses": 3,
       "ties": 0,
       "packers": false
     },
@@ -42,5 +42,5 @@
       "packers": true
     }
   ],
-  "updatedAt": "2026-12-20T02:23:00.652Z"
+  "updatedAt": "2026-12-20T05:14:36.379Z"
 }
