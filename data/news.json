@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T05:14:36.607Z",
+  "updatedAt": "2026-12-20T12:32:18.460Z",
   "sources": {
     "packers": [
       {
@@ -113,151 +113,115 @@
     ],
     "espn": [
       {
-        "title": "Allen fires 4 TD passes, Bills edge Bears, win AFC East",
+        "title": "Sources: Packers brass not focused on Matt LaFleur, still eying playoff spot",
+        "url": "https://www.espn.com/nfl/story/_/id/50834602/sources-packers-not-focused-matt-lafleur-job-status",
+        "publishedAt": "2026-12-20T12:01:45Z",
+        "summary": "The Packers are not focused on coach Matt LaFleur's job status and will table any organizational analysis until after the season, according to sources.",
+        "image": "https://a.espncdn.com/photo/2026/1214/r1759817_1296x729_16-9.jpg",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
+        "title": "Lions-Vikings betting preview: Tips, analysis and our top prop plays",
+        "url": "https://www.espn.com/espn/betting/story/_/id/50672913/nfl-week-15-odds-lions-vikings-betting-preview-props",
+        "publishedAt": "2026-12-20T11:40:18Z",
+        "summary": "Odds, analysis and recommended plays to help you bet Sunday night's Lions-Vikings game.",
+        "image": "https://a.espncdn.com/photo/2026/1220/r1762201_1296x729_16-9.jpg",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
+        "title": "Will Aaron Glenn's record overshadow Jets' recent progress, cost him his job?",
+        "url": "https://www.espn.com/nfl/story/_/id/50821272/new-york-jets-aaron-glenn-future",
+        "publishedAt": "2026-12-20T11:00:11Z",
+        "summary": "There are cases to be made on both sides with New York being more competitive, even as the losses pile up.",
+        "image": "https://a.espncdn.com/photo/2026/1027/r1737046_608x342_16-9.jpg",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
+        "title": "2027 NFL draft order projections for Round 1, chances for top pick in Week 15",
+        "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks",
+        "publishedAt": "2026-12-20T11:00:14Z",
+        "summary": "It's Dolphins vs. Chargers vs. Titans for the No. 1 pick. And ESPN's Football Power Index is projecting the full draft order for Round 1 throughout Week 15.",
+        "image": "https://a.espncdn.com/photo/2026/0601/r1666608_608x342_16-9.jpg",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
+        "title": "Patriots notebook: QB Behren Morton's relationship with mentor Patrick Mahomes",
+        "url": "https://www.espn.com/nfl/story/_/id/50820408/new-england-patriots-notebook-qb-morton-patrick-mahomes",
+        "publishedAt": "2026-12-20T11:00:21Z",
+        "summary": "Morton, who attended Texas Tech like Mahomes, has developed a mentorship with the Chiefs star quarterback. And they could be facing each other on Monday night.",
+        "image": "https://a.espncdn.com/photo/2026/1218/r1761700_608x342_16-9.jpg",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
+        "title": "2026 NFL playoff picture: Chances to make it, risers and fallers for Week 15",
+        "url": "https://www.espn.com/nfl/story/_/id/49745176/2026-nfl-playoff-predictions-afc-nfc-odds-super-bowl",
+        "publishedAt": "2026-12-20T11:00:22Z",
+        "summary": "With Week 15 underway, we're looking at how the 14-team playoff picture could line up en route to the Super Bowl. Which teams can still make the field?",
+        "image": "https://a.espncdn.com/photo/2026/0806/nfl_probs_v1_1296x729.jpg",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
+        "title": "Bears' injury woes mount in secondary as Bills snap eight-game winning streak",
+        "url": "https://www.espn.com/nfl/story/_/id/50835805/bears-secondary-takes-more-injury-hits-loss-bills",
+        "publishedAt": "2026-12-20T08:11:02Z",
+        "summary": "Chicago lost defensive backs Kyler Gordon, Dillon Thieneman and Elijah Hicks to injuries as Buffalo snapped the Bears' eight-game winning streak Saturday night.",
+        "image": "https://a.espncdn.com/photo/2026/1220/r1762269_600x400_3-2.jpg",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
+        "title": "Buffalo Bills outlast Chicago Bears, improve to 4-0 against juggernaut NFC North",
+        "url": "https://www.espn.com/nfl/story/_/id/50835505/buffalo-bills-hold-outlast-chicago-bears-get-12-2",
+        "publishedAt": "2026-12-20T07:05:38Z",
+        "summary": "With another imperfect performance that was simply strong enough to get the job done, the 12-2 Buffalo Bills posted a 34-28 victory over the Chicago Bears at Highmark Stadium on Saturday night, moving to 4-0 this season against the juggernaut NFC North.",
+        "image": "https://a.espncdn.com/photo/2026/1220/r1762258_600x600_1-1.jpg",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
+        "title": "Josh Allen throws 4 TD passes and Bills clinch AFC East with 34-28 win over Chicago Bears",
+        "url": "http://www.espn.com/nfl/recap?gameId=401873126",
+        "publishedAt": "2026-12-20T06:33:32Z",
+        "summary": "— After reaching 100th regular-season victories with his 28th four-TD pass outing and clinching the Buffalo Bills their sixth division title in seven years, Josh Allen couldn’t be bothered with the...",
+        "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873126.png?templateId=espn.applewatch.awayhome.1",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
+        "title": "Chicago Bears vs. Buffalo Bills: Game Highlights",
+        "url": "https://www.espn.com/video/clip/_/id/50834795/game-highlights",
+        "publishedAt": "2026-12-20T04:57:07Z",
+        "summary": "Chicago Bears vs. Buffalo Bills: Game Highlights",
+        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1219/9bd060c95f5248f99f81d36cf973b8711437/9bd060c95f5248f99f81d36cf973b8711437.jpg",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
+        "title": "Josh Allen fires 4 TD passes as Bills edge Bears, win AFC East",
         "url": "https://www.espn.com/nfl/story/_/id/50832416/bears-bills-josh-allen-caleb-williams",
-        "publishedAt": "Sat, 19 Dec 2026 23:58:01 EST",
+        "publishedAt": "2026-12-20T06:06:24Z",
         "summary": "Ex-Bears WR DJ Moore had two TD catches for the Bills, who scored 24 unanswered after a slow start.",
-        "image": "",
+        "image": "https://a.espncdn.com/photo/2026/1220/r1762239_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Seahawks find 'ways to win,' take 1.5-game lead over Rams in NFC wild-card race",
+        "title": "Seahawks find 'ways to win,' take 1½-game lead over Rams in NFC wild-card chase",
         "url": "https://www.espn.com/nfl/story/_/id/50834582/seahawks-bypass-fancy-points-do-enough-outlast-eagles",
-        "publishedAt": "Sat, 19 Dec 2026 23:12:21 EST",
+        "publishedAt": "2026-12-20T05:06:55Z",
         "summary": "Despite being heavily favored over the four-win Philadelphia Eagles, the Seattle Seahawks needed a second-half rally and an interception on a Hail Mary attempt in the closing seconds to escape Lincoln Financial Field with a 25-17 victory Saturday night.",
-        "image": "",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
-      },
-      {
-        "title": "Patriots QB DeVito questionable for MNF with rib injury",
-        "url": "https://www.espn.com/nfl/story/_/id/50828840/patriots-qb-tommy-devito-ribs-questionable-mnf",
-        "publishedAt": "Sat, 19 Dec 2026 23:12:21 EST",
-        "summary": "Patriots quarterback Tommy DeVito is questionable for Monday night's game against the Chiefs with a rib injury.",
-        "image": "",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
-      },
-      {
-        "title": "Eagles lose RB Barkley to another stinger, then see QB Milton carted off late",
-        "url": "https://www.espn.com/nfl/story/_/id/50832077/eagles-saquon-barkley-game-suffering-stinger",
-        "publishedAt": "Sat, 19 Dec 2026 23:12:21 EST",
-        "summary": "Eagles running back Saquon Barkley exited with another stinger in the first half, and quarterback Joe Milton III was carted off with an ankle injury in the fourth quarter of Saturday's 25-17 loss to the Seahawks.",
-        "image": "",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
-      },
-      {
-        "title": "Dolphins activate QB Willis from IR ahead of matchup vs. Packers, his ex-team",
-        "url": "https://www.espn.com/nfl/story/_/id/50829137/dolphins-activate-qb-malik-willis-injured-reserve",
-        "publishedAt": "Sat, 19 Dec 2026 23:12:21 EST",
-        "summary": "Dolphins quarterback Malik Willis has been activated from injured reserve in time to face his former team, the Packers.",
-        "image": "",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
-      },
-      {
-        "title": "Browns WR Boston clears concussion protocol, remains questionable",
-        "url": "https://www.espn.com/nfl/story/_/id/50830022/browns-wr-boston-clears-concussion-protocol-questionable",
-        "publishedAt": "Sat, 19 Dec 2026 23:12:21 EST",
-        "summary": "Rookie wide receiver Denzel Boston remains questionable after clearing the concussion protocol for the Browns' game Sunday against the Giants.",
-        "image": "",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
-      },
-      {
-        "title": "Sources: Falcons RB Brian Robinson Jr. to go off IR, play Sun.",
-        "url": "https://www.espn.com/nfl/story/_/id/50829576/sources-falcons-rb-brian-robinson-go-ir-play-sunday",
-        "publishedAt": "Sat, 19 Dec 2026 23:12:21 EST",
-        "summary": "Falcons running back Brian Robinson Jr. will be activated off IR and is expected to play against the Commanders on Sunday.",
-        "image": "",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
-      },
-      {
-        "title": "Poll: NFL scouts split on Manning as first-rounder if Texas QB opts to go pro",
-        "url": "https://www.espn.com/college-football/story/_/id/50827420/scouts-split-arch-manning-first-round-nfl-draft-pick",
-        "publishedAt": "Sat, 19 Dec 2026 23:12:21 EST",
-        "summary": "With a decision about where he will play next year still to be made, NFL scouts are split on whether Texas QB Arch Manning would be a first-round draft pick if he went pro.",
-        "image": "",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
-      },
-      {
-        "title": "Jaguars QB Lawrence remains in concussion protocol, won't play vs. Texans",
-        "url": "https://www.espn.com/nfl/story/_/id/50818733/jaguars-rule-qb-trevor-lawrence-vs-texans",
-        "publishedAt": "Sat, 19 Dec 2026 23:12:21 EST",
-        "summary": "Jaguars quarterback Trevor Lawrence will not play against the Texans as he remains in the concussion protocol, coach Liam Coen told reporters.",
-        "image": "",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
-      },
-      {
-        "title": "↔️ Veterans who could unexpectedly change teams this offseason",
-        "url": "https://www.espn.com/nfl/story/_/id/50809766/2027-offseason-surprise-cuts-trades-cap-move-graziano",
-        "publishedAt": "Sat, 19 Dec 2026 23:12:21 EST",
-        "summary": "Is DK Metcalf's time in Pittsburgh running out? Could the 49ers face salary cap decisions on Nick Bosa? Has Courtland Sutton become dispensable in Denver?",
-        "image": "",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
-      },
-      {
-        "title": "Big questions from NFL Week 15: What to make of Seattle's third-straight win, Joe Milton III's starts",
-        "url": "https://www.espn.com/nfl/story/_/id/50812331/week-15-games-takeaways-questions-2026",
-        "publishedAt": "Sat, 19 Dec 2026 20:31:10 EST",
-        "summary": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each Saturday game.",
-        "image": "",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
-      },
-      {
-        "title": "Our NFL Week 15 crystal ball: Five analysts make predictions, from upsets to TD scorers",
-        "url": "https://www.espn.com/nfl/story/_/id/50809979/week-15-predictions-upsets-fantasy-sleepers-stats-2026",
-        "publishedAt": "Sat, 19 Dec 2026 18:02:26 EST",
-        "summary": "A touchdown for Matthew Golden? Fantasy potential for Cade Otton? And the Commanders taking control of the NFC East? Let's predict 15 things for Week 15.",
-        "image": "",
+        "image": "https://a.espncdn.com/photo/2026/1220/r1762236_600x600_1-1.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       }
     ],
     "acme": [
-      {
-        "title": "Dolphins at Packers, Week 15: Opponent Preview",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-analysis/91272/dolphins-at-packers-week-15-opponent-preview",
-        "publishedAt": "2026-12-19T21:00:00-05:00",
-        "summary": "Sunday, Dec. 20, 1 p.m. ET, Lambeau Field Green Bay (7-6) needs a win after blowing a late lead in a 40-37 loss to Buffalo, and it gets the NFL&#8217;s worst team. Miami (1-12) has lost five straight and will start old friend Malik Willis at quarterback after his return from injured reserve. This is [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2307310377.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "Packers playoff picture: Green Bay can’t climb into a playoff spot in Week 15 after Seahawks win",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-nfl-playoffs/91240/packers-playoff-picture-nfc-wild-card-standings-seahawks-week-15",
-        "publishedAt": "2026-12-19T20:03:06-05:00",
-        "summary": "The Green Bay Packers’ path to the postseason got a little tougher with the Seattle Seahawks beating the Philadelphia Eagles on Saturday. Going into the game, the Packers had a 25 percent chance of making the postseason, according to The Athletic’s playoff machine. With an Eagles win, Green Bay would jump to 39 percent — [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2309768016.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "Packers fans expect Matt LaFleur to return as head coach in 2027",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-discussion/91248/packers-fans-expect-matt-lafleur-to-return-as-head-coach-in-2027",
-        "publishedAt": "2026-12-19T20:00:00-05:00",
-        "summary": "Expecting something to happen and wanting it to happen are two very different things. That seems to be the case for many Green Bay Packers fans as the 2026 season enters its final phase. With four games left in the regular season, the Packers are 7-6 and clinging to hope in the NFC playoff race. [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2309315176.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "Packers place Karl Brooks on IR, elevate 2 vs. Dolphins",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-news/91275/packers-place-karl-brooks-on-ir-elevate-2-vs-dolphins",
-        "publishedAt": "2026-12-19T16:09:16-05:00",
-        "summary": "The Green Bay Packers have announced that they have placed defensive lineman Karl Brooks, who left last week’s game with a knee injury, on the injured reserve. On Saturday, the team also brought up two players from the practice squad to the game-day roster, giving them 54 options to make up their 48-man game-day roster: [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2303781853.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
       {
         "title": "Aaron Jones’ 2018 outburst highlights Packers’ best performances against Dolphins",
         "url": "https://www.acmepackingcompany.com/green-bay-packers-analysis/91268/aaron-jones-2018-outburst-highlights-packers-best-performances-against-dolphins",
@@ -309,6 +273,42 @@
         "publishedAt": "2026-12-18T08:40:00-05:00",
         "summary": "Much has been made of the fact that this year’s Miami Dolphins are effectively the junior varsity Green Bay Packers. Between their GM, their head coach, other members of the coaching staff, and their top two quarterbacks, there are a lot of people in the Dolphins’ organization who were with the Packers a year ago [&#8230;]",
         "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2025/10/gettyimages-2164446626.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
+      {
+        "title": "Matt LaFleur details Tucker Kraft recovery timeline",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-news/91184/matt-lafleur-details-tucker-kraft-recovery-timeline",
+        "publishedAt": "2026-12-17T14:39:16-05:00",
+        "summary": "The Green Bay Packers placed tight end Tucker Kraft on the injured reserve earlier this week with a torn MCL after the initial worry was that he dislocated his kneecap against the Buffalo Bills. While it’s never good for a high-priced player to go down with a season-ending knee injury, this one should be much [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2309226910.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
+      {
+        "title": "Josh Jacobs has an illness",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-news/91181/josh-jacobs-has-an-illness",
+        "publishedAt": "2026-12-17T13:49:24-05:00",
+        "summary": "Green Bay Packers running back Josh Jacobs missed practice on Thursday, but not due to an injury. Instead, Jacobs, who has been pushing through a surgically repaired finger, was held out of action today due to an illness. Yesterday, the Packers had a walkthrough — not a full practice — and Jacobs was listed as [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2309763153.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
+      {
+        "title": "Packers vs. Dolphins Week 15 Local TV Broadcast Map",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-game-information/91177/packers-vs-dolphins-week-15-local-tv-broadcast-map",
+        "publishedAt": "2026-12-17T12:20:00-05:00",
+        "summary": "For the second time in three weeks, the broadcast pairing of Adam Amin and Drew Brees will call a game featuring the Green Bay Packers. Amin and Brees are on the call for the Packers’ Week 15 matchup against the Miami Dolphins next Sunday, which comes two weeks after calling the Green Bay-New Orleans contest. [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2188043244.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
+      {
+        "title": "Green Bay Packers news: Has Matt LaFleur lost the locker room?",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-coaching-staff/91169/green-bay-packers-news-has-matt-lafleur-lost-the-locker-room",
+        "publishedAt": "2026-12-17T11:30:00-05:00",
+        "summary": "“Difficult question” season seems to come earlier every year in Green Bay. Climate change, eh? The question du jour, of course, is this: are we watching the Matt LaFleur era slow to its inevitable end? In particular, fans are questioning his leadership, his ability to hold players accountable, and whether the team has “the mental [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2308752044.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
         "source": "Acme Packing Company",
         "icon": "ACME"
       }
