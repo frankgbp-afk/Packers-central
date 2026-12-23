@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-22T19:25:55.087Z",
+  "updatedAt": "2026-12-23T01:27:32.689Z",
   "sources": {
     "packers": [
+      {
+        "title": "Packers' newly reliable running game faces major test vs. Bears",
+        "url": "https://www.packers.com/news/packers-newly-reliable-running-game-faces-major-test-vs-bears-dec-22-2026",
+        "publishedAt": "Tue, 22 Dec 2026 23:28:17 GMT",
+        "summary": "Efficiency spreading to other areas of Green Bay’s offense",
+        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/iqskytcdylfi5yylvzrg.png",
+        "source": "Packers.com",
+        "icon": "GB"
+      },
+      {
+        "title": "Packers-Bears Injury Report | Dec. 22, 2026",
+        "url": "https://www.packers.com/news/packers-bears-injury-report-dec-22-2026",
+        "publishedAt": "Tue, 22 Dec 2026 21:12:16 GMT",
+        "summary": "",
+        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/siumlovdloltfuuvxotn.png",
+        "source": "Packers.com",
+        "icon": "GB"
+      },
       {
         "title": "It's the final week to vote your favorite Packers to the Pro Bowl",
         "url": "https://www.packers.com/news/it-s-the-final-week-to-vote-your-favorite-packers-to-the-pro-bowl-dec-22-2026",
@@ -91,137 +109,146 @@
         "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/jey8l3nic60xmjupkhp7.png",
         "source": "Packers.com",
         "icon": "GB"
-      },
-      {
-        "title": "Scoring drive late in first half had everything Packers needed",
-        "url": "https://www.packers.com/news/scoring-drive-late-in-first-half-had-everything-packers-needed-week-15-2026",
-        "publishedAt": "Mon, 21 Dec 2026 18:05:00 GMT",
-        "summary": "RB Chris Brooks finished it with first career TD catch",
-        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/je2tvrwwdjv04ezhefud.png",
-        "source": "Packers.com",
-        "icon": "GB"
-      },
-      {
-        "title": "Braylon Stegall of West De Pere High School named Green Bay Packers High School Football Player of the Year",
-        "url": "https://www.packers.com/news/braylon-stegall-of-west-de-pere-high-school-named-green-bay-packers-high-school-football-player-of-the-year-2026",
-        "publishedAt": "Mon, 21 Dec 2026 18:03:38 GMT",
-        "summary": "New award recognizes an outstanding football student-athlete both on and off the field",
-        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/cfzaofolpbdce6mm3uea.png",
-        "source": "Packers.com",
-        "icon": "GB"
       }
     ],
     "espn": [
       {
-        "title": "Knockout league pickups for Week 16-17: Ranking the best players for the final weeks",
-        "url": "https://www.espn.com/fantasy/football/story/_/id/50850356/fantasy-football-knockout-league-pickups-week-16-17",
-        "publishedAt": "2026-12-22T19:15:45Z",
-        "summary": "Who are the top stars for managers to turn to for the final weeks of Knockout league campaigns?",
-        "image": "https://a.espncdn.com/photo/2026/1222/r1763290_1296x729_16-9.jpg",
+        "title": "What went wrong -- again -- for Cowboys' defense in 2026?",
+        "url": "https://www.espn.com/nfl/story/_/id/50859047/dallas-cowboys-defense-schottenheimer-parker-pettine",
+        "publishedAt": "2026-12-23T00:00:30Z",
+        "summary": "We break down the myriad issues that torpedoed Dallas' defense for the second straight season.",
+        "image": "https://a.espncdn.com/photo/2026/1222/r1763361_608x342_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "2026 NFL awards tracker: Odds for MVP, Rookie of the Year and more",
-        "url": "https://www.espn.com/espn/betting/story/_/id/48476156/2026-nfl-awards-betting-odds-mvp-rookie-year-offensive-defensive-player-coach",
-        "publishedAt": "2026-12-22T19:00:17Z",
-        "summary": "Who are the favorites to win seasonlong honors? Here are the odds for MVP, Rookie of the Year and more.",
-        "image": "https://a.espncdn.com/photo/2026/1222/r1763294_608x342_16-9.jpg",
+        "title": "Bears' Colston Loveland practices for first time since Thanksgiving knee injury",
+        "url": "https://www.espn.com/nfl/story/_/id/50862617/bears-te-colston-loveland-returns-practice",
+        "publishedAt": "2026-12-23T00:17:01Z",
+        "summary": "Bears tight end Colston Loveland returned to practice Tuesday for the first time since injuring his left knee early on Thanksgiving Day.",
+        "image": "https://a.espncdn.com/photo/2026/1222/r1763457_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Super Bowl LXI odds: All 32 teams' odds to win the championship",
-        "url": "https://www.espn.com/espn/betting/story/_/id/47809892/2026-super-bowl-lxi-odds-nfl-sports-betting-season-win-totals-playoffs",
-        "publishedAt": "2026-12-22T19:00:29Z",
-        "summary": "Every NFL team's win total, as well as odds to win the division, the conference and Super Bowl LXI.",
-        "image": "https://a.espncdn.com/photo/2026/0202/r1609489_608x342_16-9.jpg",
+        "title": "Why Saints and Chargers are top Week 16 defense streaming picks",
+        "url": "https://www.espn.com/video/clip/_/id/50862345/why-saints-chargers-top-week-16-defense-streaming-picks",
+        "publishedAt": "2026-12-22T23:09:14Z",
+        "summary": "Why Saints and Chargers are top Week 16 defense streaming picks",
+        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1222/dm_261222_Why_Saints_and_Chargers_are_top_Week_16_defense_streaming_picks/dm_261222_Why_Saints_and_Chargers_are_top_Week_16_defense_streaming_picks.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "2026 NFL pass rush, run stop, blocking win rate rankings",
-        "url": "https://www.espn.com/nfl/story/_/id/49742016/2026-win-rates-team-player-rankings-pass-rush-run-stop-blocking",
-        "publishedAt": "2026-12-22T18:02:48Z",
-        "summary": "Our win rate metrics stack the NFL's top teams and players in run blocking, run stopping, pass protection and pass rushing.",
-        "image": "https://a.espncdn.com/photo/2025/0820/r1534399_608x342_16-9.jpg",
+        "title": "Tracking Ann Michael Maye's 'Bakemas' recipes -- and Drake Maye's grades",
+        "url": "https://www.espn.com/nfl/story/_/id/50664996/ann-michael-maye-drake-maye-bakemas",
+        "publishedAt": "2026-12-22T22:57:26Z",
+        "summary": "Here's every recipe Ann Michael Maye posted during her annual 'Bakemas' tradition.",
+        "image": "https://a.espncdn.com/photo/2026/1202/r1754515_944x531_16-9.png",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Fantasy football rankings Week 16: PPR and superflex",
-        "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26main-49797082/fantasy-football-rankings-2026-qb-rb-wr-te-dst",
-        "publishedAt": "2026-12-22T17:29:24Z",
-        "summary": "Weekly composite ranks for each position in PPR and IDP formats, as well as Eric Karabell's superflex ranks.",
-        "image": "https://a.espncdn.com/photo/2026/1222/r1763130_1296x729_16-9.jpg",
+        "title": "Why these Dolphins DEs are great IDP streaming options in Week 16",
+        "url": "https://www.espn.com/video/clip/_/id/50862236/why-dolphins-des-great-idp-streaming-options-week-16",
+        "publishedAt": "2026-12-22T22:50:22Z",
+        "summary": "Why these Dolphins DEs are great IDP streaming options in Week 16",
+        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1222/dm_261222_Dolphins_Defense/dm_261222_Dolphins_Defense.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Fantasy football consistency ratings: 2024 to 2026",
-        "url": "https://www.espn.com/fantasy/football/story/_/id/49954186/fantasy-football-rankings-consistency-ratings-start-sit-value",
-        "publishedAt": "2026-12-22T17:08:39Z",
-        "summary": "The consistency ratings weigh both how consistent and how start-worthy players have been from 2024 to 2026.",
-        "image": "https://a.espncdn.com/photo/2026/0923/r1720966_1296x729_16-9.jpg",
+        "title": "Is Brock Purdy a top-10 fantasy QB vs. Chiefs in Week 16?",
+        "url": "https://www.espn.com/video/clip/_/id/50862222/is-brock-purdy-top-10-fantasy-qb-vs-chiefs-week-16",
+        "publishedAt": "2026-12-22T22:45:58Z",
+        "summary": "Is Brock Purdy a top-10 fantasy QB vs. Chiefs in Week 16?",
+        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1222/dm_261222_Is_Brock_Purdy_a_top10_fantasy_QB_vs_Chiefs_in_Week_16/dm_261222_Is_Brock_Purdy_a_top10_fantasy_QB_vs_Chiefs_in_Week_16.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Fantasy football consistency ratings for 2026",
-        "url": "https://www.espn.com/fantasy/football/story/_/id/50119375/2026-fantasy-football-rankings-start-sit",
-        "publishedAt": "2026-12-22T17:04:49Z",
-        "summary": "The consistency ratings weigh how consistent, as well as how start-worthy, players have been in ESPN fantasy football leagues in 2026.",
-        "image": "https://a.espncdn.com/photo/2026/1117/r1746919_1296x729_16-9.jpg",
+        "title": "Titans induct Chris Johnson into Ring of Honor in private ceremony at his home",
+        "url": "https://www.espn.com/nfl/story/_/id/50861587/titans-induct-chris-johnson-ring-honor-home",
+        "publishedAt": "2026-12-23T00:59:13Z",
+        "summary": "The Titans inducted former running back Chris Johnson into their ring of honor last week at his home in Orlando, Florida, the team announced Tuesday.",
+        "image": "https://a.espncdn.com/photo/2026/0911/r1715062_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "NFL Week 16 playoff picture: Clinching scenarios for postseason spots, divisions",
-        "url": "https://www.espn.com/nfl/story/_/id/50850102/nfl-playoff-picture-2026-clinching-scenarios-week-16",
-        "publishedAt": "2026-12-22T17:07:22Z",
-        "summary": "Four teams have clinched playoff spots and division titles. Here's how five more can get into the postseason in Week 16, plus scenarios for the two 1-seeds.",
-        "image": "https://a.espncdn.com/photo/2026/1113/r1745160_608x342_16-9.jpg",
+        "title": "Taylor defends leaving Bengals starters in blowout despite RB Brown's injury",
+        "url": "https://www.espn.com/nfl/story/_/id/50861307/taylor-defends-leaving-bengals-starters-blowout-injury",
+        "publishedAt": "2026-12-23T01:25:20Z",
+        "summary": "Bengals coach Zac Taylor defended his decision to leave his starters in the lopsided loss to the Panthers, during which Chase Brown sustained an ankle injury.",
+        "image": "https://a.espncdn.com/photo/2026/1222/r1763386_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Fantasy football flex and superflex rankings for Week 16",
-        "url": "https://www.espn.com/fantasy/football/story/_/id/50850544/fantasy-football-superflex-rankings-2026-qb-rb-wr-te",
-        "publishedAt": "2026-12-22T17:32:18Z",
-        "summary": "Trying to decide between a couple of closely ranked players this week? Eric Karabell's ranks are here to help.",
-        "image": "https://a.espncdn.com/photo/2026/1127/r1752092_1296x729_16-9.jpg",
+        "title": "Annabel Bowlen, wife of late Broncos owner Pat, dies at 74",
+        "url": "https://www.espn.com/nfl/story/_/id/50861198/annabel-bowlen-wife-late-broncos-owner-pat-dies-74",
+        "publishedAt": "2026-12-22T21:31:30Z",
+        "summary": "Annabel Bowlen, wife of the late Denver Broncos owner Pat Bowlen, died Monday at age 74.",
+        "image": "https://a.espncdn.com/photo/2018/0627/r392673_600x400_3-2.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Colts' CJ Allen, Grover Stewart to IR, done for season",
-        "url": "https://www.espn.com/nfl/story/_/id/50859041/colts-cj-allen-grover-stewart-ir-done-season",
-        "publishedAt": "2026-12-22T18:56:21Z",
-        "summary": "Colts linebacker CJ Allen and nose tackle Grover Stewart have been placed on injured reserve and are done for the season.",
-        "image": "https://a.espncdn.com/photo/2017/0824/r248517_1296x729_16-9.jpg",
+        "title": "Mike Vrabel dismisses idea that Pats asked Tommy DeVito agent Sean Stellato to tone down persona",
+        "url": "https://www.espn.com/nfl/story/_/id/50860972/mike-vrabel-says-backs-tommy-devito-agent-sean-stellato",
+        "publishedAt": "2026-12-22T23:09:07Z",
+        "summary": "Patriots coach Mike Vrabel says the organization is happy to have Sean Stellato, the agent for QB Tommy DeVito, around the team.",
+        "image": "https://a.espncdn.com/photo/2026/1222/r1763373_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Sources: Falcons to start Daniel Jones vs. Bucs",
-        "url": "https://www.espn.com/nfl/story/_/id/50859032/falcons-start-daniel-jones-vs-bucs-sources-say",
-        "publishedAt": "2026-12-22T17:39:20Z",
-        "summary": "The Falcons are planning to start Daniel Jones at quarterback, sources told ESPN's Adam Schefter. He will be the team's fourth starting QB this season.",
-        "image": "https://a.espncdn.com/photo/2026/1217/r1761381_1296x729_16-9.jpg",
+        "title": "Nick Allegretti, Dalton Risner reflect on memorable gifts from QBs",
+        "url": "https://www.espn.com/video/clip/_/id/50860783/nick-allegretti-dalton-risner-reflect-memorable-gifts-qbs",
+        "publishedAt": "2026-12-22T19:51:02Z",
+        "summary": "Nick Allegretti, Dalton Risner reflect on memorable gifts from QBs",
+        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1222/dm_261222_nfl_linemengifts_new/dm_261222_nfl_linemengifts_new.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Fantasy football rankings for Week 16: IDP",
-        "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50855235/nfl-fantasy-football-rankings-2026-idp",
-        "publishedAt": "2026-12-22T16:38:48Z",
-        "summary": "Weekly fantasy football draft rankings for IDP leagues from Mike Clay, Tristan H. Cockcroft and Eric Moody.",
-        "image": "https://a.espncdn.com/photo/2026/1222/r1763127_1296x729_16-9.jpg",
+        "title": "Jones 'very disappointed' in being eliminated, talks risks with Schottenheimer",
+        "url": "https://www.espn.com/nfl/story/_/id/50860765/jerry-jones-talks-cowboys-being-eliminated-schottenheimer",
+        "publishedAt": "2026-12-22T20:55:48Z",
+        "summary": "When Jerry Jones named Brian Schottenheimer as the 10th coach in Cowboys history in 2025, he acknowledged it was risky to hire a first-time head coach.",
+        "image": "https://a.espncdn.com/photo/2026/1222/r1763346_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       }
     ],
     "acme": [
+      {
+        "title": "Packers Injury Report: Brandon Cisse still missing practice",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-news/91437/packers-injury-report-brandon-cisse-still-missing-practice",
+        "publishedAt": "2026-12-22T16:41:30-05:00",
+        "summary": "The Green Bay Packers held a walkthrough on Tuesday, so their participation designations today are only estimates. With that being said, the team is pretty healthy, for the most part. The only players listed as estimated non-participants on Tuesday were cornerbacks Brandon Cisse (ankle) and Kamal Hadden (hamstring). Cisse missed last week’s game after going [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2308751698.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
+      {
+        "title": "What Packers fans should avoid in Chicago",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-game-information/91428/what-packers-fans-should-avoid-in-chicago",
+        "publishedAt": "2026-12-22T16:32:19-05:00",
+        "summary": "While I am now cautiously excited for the upcoming Green Bay Packers’ game at Soldier Field on Christmas Day, due to the return of Micah Parsons and some key injuries to the Bears, instead of a proper preview, I wanted to give a word of warning to any Packer fans who may be coming down [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2308526133.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
+      {
+        "title": "Week 16 Power Rankings: Is A Playoff Push Possible?",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-power-rankings/91426/week-16-power-rankings-is-a-playoff-push-possible",
+        "publishedAt": "2026-12-22T16:27:31-05:00",
+        "summary": "Week 15 of the NFL season has come to an end, and we have reached the calendar equivalent of Whose Line Is It Anyway, where no one knows what day it is, and it doesn’t matter anyway. The Green Bay Packers had a relatively stress-free win over Miami over the weekend, a 28-7 victory in [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2310213831.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
       {
         "title": "Green Bay Packers News: Packers starting hard road to playoffs",
         "url": "https://www.acmepackingcompany.com/general/91422/green-bay-packers-news-packers-starting-hard-road-to-playoffs",
@@ -282,33 +309,6 @@
         "publishedAt": "2026-12-21T10:52:13-05:00",
         "summary": "When Micah Parsons returned to the Packers’ lineup, someone was going to have to endure a reduction in their playing time. As it turns out, that someone is Dani Dennis-Sutton. The Packers’ rookie edge rusher has seen a consistent reduction in his playing time since Parsons returned to the field. He played just nine snaps [&#8230;]",
         "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2310909571.jpg?quality=90&#038;strip=all&#038;crop=0,2.4961327520743,100,73.660525945718",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "Packers vs. Bears odds: Opening lines for Week 16 matchup",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-odds/91298/packers-vs-bears-odds-week-16-opening-lines-point-spread-total",
-        "publishedAt": "2026-12-21T10:00:00-05:00",
-        "summary": "The Green Bay Packers are 8-6, and the Chicago Bears are 11-3. That’s the stage being set for the two teams’ big matchup in the early game on Christmas Day this coming Friday, with both teams still having plenty to play for down the stretch. The Packers still have an outside shot at catching the [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/01/gettyimages-2252922851.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "Green Bay Packers News: More diverse Packers offense sets up well for stretch run",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-news/91354/green-bay-packers-news-more-diverse-packers-offense-sets-up-well-for-stretch-run",
-        "publishedAt": "2026-12-21T09:25:00-05:00",
-        "summary": "On Sunday afternoon at Lambeau Field, the Green Bay Packers put together their most complete, consistent offensive performance of the season. Yes, it comes with the caveat that the team on the other sideline was the Miami Dolphins, who are now 1-13 and don’t really look like they are actively trying to win games. But [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2310216870.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "Packers By The Numbers: Stats from the Week 15 win over the Dolphins",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-analysis/91321/packers-by-the-numbers-stats-from-the-week-15-win-over-the-dolphins",
-        "publishedAt": "2026-12-21T01:37:41-05:00",
-        "summary": "As we do every week in this space, we’re looking at some stats from the Green Bay Packers’ most recent game, courtesy of SumerSports. Today we’re looking at the 28-7 win over the Miami Dolphins in Week 15. Offense After losing Tucker Kraft last week, I assumed we’d see a more heavier 3 WR attack [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2310909584.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
         "source": "Acme Packing Company",
         "icon": "ACME"
       }
