@@ -1,7 +1,34 @@
 {
-  "updatedAt": "2026-12-23T10:20:03.244Z",
+  "updatedAt": "2026-12-23T19:05:05.281Z",
   "sources": {
     "packers": [
+      {
+        "title": "Mike's Mid-Week Chat | Dec. 23, 2026",
+        "url": "https://www.packers.com/news/mike-s-mid-week-chat-dec-23-2026",
+        "publishedAt": "Wed, 23 Dec 2026 18:30:00 GMT",
+        "summary": "Editor Mike Spofford will be answering fan questions on Wednesday, Dec. 23, at 12:30 p.m. CT.",
+        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/avxq6l2dvr3yt3fvjmry.png",
+        "source": "Packers.com",
+        "icon": "GB"
+      },
+      {
+        "title": "Savion Williams has found his groove at receiver",
+        "url": "https://www.packers.com/news/savion-williams-has-found-his-groove-at-receiver-dec-23-2026",
+        "publishedAt": "Wed, 23 Dec 2026 16:00:00 GMT",
+        "summary": "Packers wideout proving to be more than just a gadget option in Year 2",
+        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/sw5wu6q8g8qmlwathtd5.png",
+        "source": "Packers.com",
+        "icon": "GB"
+      },
+      {
+        "title": "Inbox: Pass rush discipline is no joke",
+        "url": "https://www.packers.com/news/inbox-pass-rush-discipline-is-no-joke-dec-23-2026",
+        "publishedAt": "Wed, 23 Dec 2026 14:30:00 GMT",
+        "summary": "Friday will tell that tale",
+        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/izvs3tnd8pba1zidnjlx.jpg",
+        "source": "Packers.com",
+        "icon": "GB"
+      },
       {
         "title": "Packers' newly reliable running game faces major test vs. Bears",
         "url": "https://www.packers.com/news/packers-newly-reliable-running-game-faces-major-test-vs-bears-dec-22-2026",
@@ -82,146 +109,128 @@
         "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/p27mg9fxkvsgwfofuelp.png",
         "source": "Packers.com",
         "icon": "GB"
-      },
-      {
-        "title": "Packers team up with UW Health Kids and Certor Sports to donate equipment to Wisconsin high school football teams",
-        "url": "https://www.packers.com/news/packers-team-up-with-uw-health-and-certor-sports-to-donate-equipment-to-wisconsin-high-school-football-teams-dec-21-2026",
-        "publishedAt": "Mon, 21 Dec 2026 22:37:52 GMT",
-        "summary": "Coaches encouraged to apply for program offering teams new Schutt and VICIS helmets and shoulder pads",
-        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/v1797952229/packers/wc2bchqzajuftakyhtf1.png",
-        "source": "Packers.com",
-        "icon": "GB"
-      },
-      {
-        "title": "Packers Give Back awards $250,000 Veterans Impact Grant to Fisher House Wisconsin",
-        "url": "https://www.packers.com/news/packers-give-back-awards-250-000-veterans-impact-grant-to-fisher-house-wisconsin-dec-21-2026",
-        "publishedAt": "Mon, 21 Dec 2026 20:27:26 GMT",
-        "summary": "Grant will help fund Madison VA Fisher House construction to provide complimentary lodging to military and veteran families",
-        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/baiztxe1kuuphtyaf7hb.png",
-        "source": "Packers.com",
-        "icon": "GB"
-      },
-      {
-        "title": "Packers' offensive depth provides production boost",
-        "url": "https://www.packers.com/news/packers-offensive-depth-provides-production-boost-dec-21-2026",
-        "publishedAt": "Mon, 21 Dec 2026 18:40:02 GMT",
-        "summary": "WR Savion Williams, RB Chris Brooks made significant contributions vs. Dolphins",
-        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/jey8l3nic60xmjupkhp7.png",
-        "source": "Packers.com",
-        "icon": "GB"
       }
     ],
     "espn": [
       {
-        "title": "Chuba Hubbard stars in week 15 with fifth 2+ touchdown game in six",
-        "url": "https://www.espn.com/espn/story/_/id/50865356/chuba-hubbard-stars-week-15-fifth-2+-touchdown-game-six",
-        "publishedAt": "2026-12-23T07:49:57Z",
-        "summary": "Chuba Hubbard -- a running back with ties to Nigeria through his father's side of the family -- clinched our Africa Player of the Week prize for the second straight week",
-        "image": "https://a.espncdn.com/photo/2026/1223/r1763539_1296x729_16-9.jpg",
+        "title": "Why Matt Bowen sees Gunnar Helm as a fantasy starter in Week 16",
+        "url": "https://www.espn.com/video/clip/_/id/50867885/why-matt-bowen-sees-gunnar-helm-fantasy-starter-week-16",
+        "publishedAt": "2026-12-23T18:54:46Z",
+        "summary": "Why Matt Bowen sees Gunnar Helm as a fantasy starter in Week 16",
+        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_134623180_3804666/ss_20261223_134623180_3804666.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "How renting a theater has become a Bengals holiday tradition",
-        "url": "https://www.espn.com/nfl/story/_/id/50860455/bengals-orlando-brown-movies-holiday-spirit",
-        "publishedAt": "2026-12-23T02:02:40Z",
-        "summary": "Offensive tackle Orlando Brown rents a theater and plays holiday classics to bond with his teammates.",
-        "image": "https://a.espncdn.com/photo/2026/1223/r1763472_1296x729_16-9.jpg",
+        "title": "J.J. Watt reveals the problem with the Chiefs to McAfee",
+        "url": "https://www.espn.com/video/clip/_/id/50867743/jj-watt-reveals-problem-chiefs-mcafee",
+        "publishedAt": "2026-12-23T18:51:01Z",
+        "summary": "J.J. Watt reveals the problem with the Chiefs to McAfee",
+        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_132446464_3804656819/ss_20261223_132446464_3804656819.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "What went wrong -- again -- for Cowboys' defense in 2026?",
-        "url": "https://www.espn.com/nfl/story/_/id/50859047/dallas-cowboys-defense-schottenheimer-parker-pettine",
-        "publishedAt": "2026-12-23T00:00:30Z",
-        "summary": "We break down the myriad issues that torpedoed Dallas' defense for the second straight season.",
-        "image": "https://a.espncdn.com/photo/2026/1222/r1763361_608x342_16-9.jpg",
+        "title": "Get ready for Giants vs. Lions on Monday Night Football",
+        "url": "https://www.espn.com/video/clip/_/id/50867740/get-ready-giants-vs-lions-monday-night-football",
+        "publishedAt": "2026-12-23T18:24:23Z",
+        "summary": "Get ready for Giants vs. Lions on Monday Night Football",
+        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/dm_261223_nfl_giants_lions_promo/dm_261223_nfl_giants_lions_promo.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Bears' Colston Loveland practices for first time since Thanksgiving knee injury",
-        "url": "https://www.espn.com/nfl/story/_/id/50862617/bears-te-colston-loveland-returns-practice",
-        "publishedAt": "2026-12-23T00:17:01Z",
-        "summary": "Bears tight end Colston Loveland returned to practice Tuesday for the first time since injuring his left knee early on Thanksgiving Day.",
-        "image": "https://a.espncdn.com/photo/2026/1222/r1763457_1296x729_16-9.jpg",
+        "title": "Indiana receiver Charlie Becker to enter 2027 NFL draft",
+        "url": "https://www.espn.com/college-football/story/_/id/50867620/indiana-receiver-charlie-becker-enter-2027-nfl-draft",
+        "publishedAt": "2026-12-23T18:52:53Z",
+        "summary": "Indiana wide receiver Charlie Becker, who was third in the FBS with 1,409 receiving yards and 15 touchdowns this season, says he will enter the NFL draft.",
+        "image": "https://a.espncdn.com/photo/2026/1223/r1763651_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Why Saints and Chargers are top Week 16 defense streaming picks",
-        "url": "https://www.espn.com/video/clip/_/id/50862345/why-saints-chargers-top-week-16-defense-streaming-picks",
-        "publishedAt": "2026-12-22T23:09:14Z",
-        "summary": "Why Saints and Chargers are top Week 16 defense streaming picks",
-        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1222/dm_261222_Why_Saints_and_Chargers_are_top_Week_16_defense_streaming_picks/dm_261222_Why_Saints_and_Chargers_are_top_Week_16_defense_streaming_picks.jpg",
+        "title": "Buccaneers place LT Tristan Wirfs, DT Vita Vea on IR, ending their seasons",
+        "url": "https://www.espn.com/nfl/story/_/id/50867411/buccaneers-place-lt-tristan-wirfs-dt-vita-vea-ir",
+        "publishedAt": "2026-12-23T17:19:16Z",
+        "summary": "The Buccaneers placed left tackle Tristan Wirfs and nose tackle Vita Vea on injured reserve Wednesday, ending their seasons.",
+        "image": "https://a.espncdn.com/photo/2020/1115/r775856_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Tracking Ann Michael Maye's 'Bakemas' recipes -- and Drake Maye's grades",
-        "url": "https://www.espn.com/nfl/story/_/id/50664996/ann-michael-maye-drake-maye-bakemas",
-        "publishedAt": "2026-12-22T22:57:26Z",
-        "summary": "Here's every recipe Ann Michael Maye posted during her annual 'Bakemas' tradition.",
-        "image": "https://a.espncdn.com/photo/2026/1202/r1754515_944x531_16-9.png",
+        "title": "Sources: Cowboys TE Jake Ferguson has season-ending surgery",
+        "url": "https://www.espn.com/nfl/story/_/id/50867378/sources-cowboys-te-jake-ferguson-season-ending-surgery",
+        "publishedAt": "2026-12-23T18:39:35Z",
+        "summary": "Cowboys tight end Jake Ferguson was placed on season-ending injured reserve after he had clean-up surgery on his left knee Wednesday, according to sources.",
+        "image": "https://a.espncdn.com/photo/2025/1124/r1579858_600x400_3-2.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Why these Dolphins DEs are great IDP streaming options in Week 16",
-        "url": "https://www.espn.com/video/clip/_/id/50862236/why-dolphins-des-great-idp-streaming-options-week-16",
-        "publishedAt": "2026-12-23T04:11:25Z",
-        "summary": "Why these Dolphins DEs are great IDP streaming options in Week 16",
-        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1222/dm_261222_Dolphins_Defense/dm_261222_Dolphins_Defense.jpg",
+        "title": "Sources: Eagles QB Joe Milton's season over due to high ankle sprain",
+        "url": "https://www.espn.com/nfl/story/_/id/50867307/eagles-qb-joe-milton-season-due-ankle-injury",
+        "publishedAt": "2026-12-23T18:55:55Z",
+        "summary": "Eagles quarterback Joe Milton III's season is over because of his high ankle sprain, sources told NFL Network's Ian Rapoport.",
+        "image": "https://a.espncdn.com/photo/2026/1220/r1762572_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Is Brock Purdy a top-10 fantasy QB vs. Chiefs in Week 16?",
-        "url": "https://www.espn.com/video/clip/_/id/50862222/is-brock-purdy-top-10-fantasy-qb-vs-chiefs-week-16",
-        "publishedAt": "2026-12-22T22:45:58Z",
-        "summary": "Is Brock Purdy a top-10 fantasy QB vs. Chiefs in Week 16?",
-        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1222/dm_261222_Is_Brock_Purdy_a_top10_fantasy_QB_vs_Chiefs_in_Week_16/dm_261222_Is_Brock_Purdy_a_top10_fantasy_QB_vs_Chiefs_in_Week_16.jpg",
+        "title": "Stephen A.: Cowboys' shortcomings are Jerry Jones' fault",
+        "url": "https://www.espn.com/video/clip/_/id/50867278/cowboys-shortcomings-jerry-jones-fault",
+        "publishedAt": "2026-12-23T17:50:11Z",
+        "summary": "Stephen A.: Cowboys' shortcomings are Jerry Jones' fault   ",
+        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_112508577_3804552/ss_20261223_112508577_3804552.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Titans induct Chris Johnson into Ring of Honor in private ceremony at his home",
-        "url": "https://www.espn.com/nfl/story/_/id/50861587/titans-induct-chris-johnson-ring-honor-home",
-        "publishedAt": "2026-12-23T02:46:52Z",
-        "summary": "The Titans inducted former running back Chris Johnson into their ring of honor last week at his home in Orlando, Florida, the team announced Tuesday.",
-        "image": "https://a.espncdn.com/photo/2026/0911/r1715062_1296x729_16-9.jpg",
+        "title": "Why Jaylen Warren is no longer a fantasy starter",
+        "url": "https://www.espn.com/video/clip/_/id/50867130/why-jaylen-warren-no-longer-fantasy-starter",
+        "publishedAt": "2026-12-23T16:12:47Z",
+        "summary": "Why Jaylen Warren is no longer a fantasy starter",
+        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_105052053_3804537/ss_20261223_105052053_3804537.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Taylor defends leaving Bengals starters in blowout despite RB Brown's injury",
-        "url": "https://www.espn.com/nfl/story/_/id/50861307/taylor-defends-leaving-bengals-starters-blowout-injury",
-        "publishedAt": "2026-12-23T01:25:20Z",
-        "summary": "Bengals coach Zac Taylor defended his decision to leave his starters in the lopsided loss to the Panthers, during which Chase Brown sustained an ankle injury.",
-        "image": "https://a.espncdn.com/photo/2026/1222/r1763386_1296x729_16-9.jpg",
+        "title": "Why Mike Clay is staying away from Patrick Mahomes in fantasy this week",
+        "url": "https://www.espn.com/video/clip/_/id/50867127/why-mike-clay-staying-away-patrick-mahomes-fantasy-week",
+        "publishedAt": "2026-12-23T16:22:20Z",
+        "summary": "Why Mike Clay is staying away from Patrick Mahomes in fantasy this week",
+        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_104829024_3804535/ss_20261223_104829024_3804535.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Annabel Bowlen, wife of late Broncos owner Pat, dies at 74",
-        "url": "https://www.espn.com/nfl/story/_/id/50861198/annabel-bowlen-wife-late-broncos-owner-pat-dies-74",
-        "publishedAt": "2026-12-22T21:31:30Z",
-        "summary": "Annabel Bowlen, wife of the late Denver Broncos owner Pat Bowlen, died Monday at age 74.",
-        "image": "https://a.espncdn.com/photo/2018/0627/r392673_600x400_3-2.jpg",
+        "title": "Can fantasy managers bench Bryce Young despite hot stretch?",
+        "url": "https://www.espn.com/video/clip/_/id/50867122/can-fantasy-managers-bench-bryce-young-hot-stretch",
+        "publishedAt": "2026-12-23T15:57:17Z",
+        "summary": "Can fantasy managers bench Bryce Young despite hot stretch?",
+        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_104713639_3804533/ss_20261223_104713639_3804533.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Mike Vrabel dismisses idea that Pats asked Tommy DeVito agent Sean Stellato to tone down persona",
-        "url": "https://www.espn.com/nfl/story/_/id/50860972/mike-vrabel-says-backs-tommy-devito-agent-sean-stellato",
-        "publishedAt": "2026-12-22T23:09:07Z",
-        "summary": "Patriots coach Mike Vrabel says the organization is happy to have Sean Stellato, the agent for QB Tommy DeVito, around the team.",
-        "image": "https://a.espncdn.com/photo/2026/1222/r1763373_1296x729_16-9.jpg",
+        "title": "Why Stephen A. can't dismiss Mahomes, Chiefs when it comes to Bills",
+        "url": "https://www.espn.com/video/clip/_/id/50867119/why-stephen-dismiss-mahomes-chiefs-comes-bills",
+        "publishedAt": "2026-12-23T15:51:56Z",
+        "summary": "Why Stephen A. can't dismiss Mahomes, Chiefs when it comes to Bills",
+        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_104558984_3804531/ss_20261223_104558984_3804531.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       }
     ],
     "acme": [
+      {
+        "title": "Green Bay Packers News: Can the Packers avoid embarrassment in Chicago?",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-analysis/91452/green-bay-packers-news-can-the-packers-avoid-embarrassment-in-chicago",
+        "publishedAt": "2026-12-23T11:07:49-05:00",
+        "summary": "The Packers’ 2026 season comes down, in large part, to what happens on Sunday. Er, Friday. I don’t know if a game on a weird day with both teams wearing odd alternate uniforms is going to go down in the annals of shared lore between the Packers and Bears, but you can’t discount its importance. [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2025/12/gettyimages-2250615728.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
       {
         "title": "Packers Injury Report: Brandon Cisse still missing practice",
         "url": "https://www.acmepackingcompany.com/green-bay-packers-news/91437/packers-injury-report-brandon-cisse-still-missing-practice",
@@ -300,15 +309,6 @@
         "publishedAt": "2026-12-21T12:10:00-05:00",
         "summary": "The Green Bay Packers may be catching the Chicago Bears at a good time, at least as far as the Bears’ defense is concerned. Chicago’s defense is already dealing with a glut of injuries, and in warmups before their Week 15 matchup with the Buffalo Bills last Saturday night, slot cornerback Kyler Gordon tweaked a [&#8230;]",
         "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2256050173.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "Dani Dennis-Sutton is disappearing from the Packers’ edge rusher rotation",
-        "url": "https://www.acmepackingcompany.com/general/91363/dani-dennis-sutton-is-disappearing-from-the-packers-edge-rusher-rotation",
-        "publishedAt": "2026-12-21T10:52:13-05:00",
-        "summary": "When Micah Parsons returned to the Packers’ lineup, someone was going to have to endure a reduction in their playing time. As it turns out, that someone is Dani Dennis-Sutton. The Packers’ rookie edge rusher has seen a consistent reduction in his playing time since Parsons returned to the field. He played just nine snaps [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2310909571.jpg?quality=90&#038;strip=all&#038;crop=0,2.4961327520743,100,73.660525945718",
         "source": "Acme Packing Company",
         "icon": "ACME"
       }
