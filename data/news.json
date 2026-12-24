@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T01:31:39.952Z",
+  "updatedAt": "2026-12-24T10:35:43.366Z",
   "sources": {
     "packers": [
       {
@@ -113,9 +113,18 @@
     ],
     "espn": [
       {
+        "title": "Shane Day says Chargers 'need to fix' turnover issue",
+        "url": "https://www.espn.com/nfl/story/_/id/50870457/oc-shane-day-says-chargers-need-fix-turnover-issue",
+        "publishedAt": "2026-12-24T02:43:16Z",
+        "summary": "Chargers interim offensive coordinator Shane Day issued a straightforward challenge to the offense after several mishaps in their Week 15 loss to the 49ers.",
+        "image": "https://a.espncdn.com/photo/2026/1224/r1763830_600x400_3-2.jpg",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
         "title": "Steelers QB Will Howard brushes aside 'auditioning' narrative, focused on winning",
         "url": "https://www.espn.com/nfl/story/_/id/50870060/steelers-qb-howard-eyes-real-run-playoffs",
-        "publishedAt": "2026-12-24T01:28:46Z",
+        "publishedAt": "2026-12-24T01:30:08Z",
         "summary": "Steelers QB Will Howard, who will make his first NFL start Sunday, says he's eyeing a playoff run. \"I think we have fantastic team,\" he said.",
         "image": "https://a.espncdn.com/photo/2026/1224/r1763787_600x400_3-2.jpg",
         "source": "ESPN NFL",
@@ -133,9 +142,9 @@
       {
         "title": "Packers' Micah Parsons on Santa Claus: 'Daddy got you these gifts'",
         "url": "https://www.espn.com/nfl/story/_/id/50869470/packers-micah-parsons-santa-christmas-explanation",
-        "publishedAt": "2026-12-23T23:55:07Z",
+        "publishedAt": "2026-12-24T03:26:36Z",
         "summary": "Ahead of the Packers' Christmas Day matchup against the Bears, Parsons explains why he doesn't let his kids believe in Santa Claus.",
-        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_094005106_3804503/ss_20261223_094005106_3804503.jpg",
+        "image": "https://a.espncdn.com/photo/2026/1123/r1750399_608x342_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
@@ -169,7 +178,7 @@
       {
         "title": "Packers' Ty'Ron Hopper gets new teeth, vows to use mouthguard",
         "url": "https://www.espn.com/nfl/story/_/id/50869139/packers-tyron-hopper-gets-new-teeth-vows-use-mouthguard",
-        "publishedAt": "2026-12-23T23:25:17Z",
+        "publishedAt": "2026-12-24T02:29:38Z",
         "summary": "Packers linebacker Ty'Ron Hopper, who had his front teeth knocked out in Sunday's win over the Dolphins, said he'll never play without a mouthguard again.",
         "image": "https://a.espncdn.com/photo/2026/1105/r1741680_1296x729_16-9.jpg",
         "source": "ESPN NFL",
@@ -208,15 +217,6 @@
         "publishedAt": "2026-12-23T22:45:59Z",
         "summary": "Giants quarterback Jaxson Dart worked on the side with trainers Wednesday during his first practice since injuring his knee in Week 2 in his latest step in rehab.",
         "image": "https://a.espncdn.com/photo/2026/0909/r1713791_600x400_3-2.jpg",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
-      },
-      {
-        "title": "Steelers sign veteran QB Rush to practice squad, place DL Benton on IR",
-        "url": "https://www.espn.com/nfl/story/_/id/50868826/steelers-sign-veteran-qb-rush-place-dl-benton-ir",
-        "publishedAt": "2026-12-23T21:39:48Z",
-        "summary": "The Steelers signed well-traveled quarterback Cooper Rush to the practice squad Wednesday, giving the team veteran depth behind new starter Will Howard.",
-        "image": "https://a.espncdn.com/photo/2026/0913/r1716116_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       }
