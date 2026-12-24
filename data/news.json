@@ -1,13 +1,31 @@
 {
-  "updatedAt": "2026-12-23T19:05:05.281Z",
+  "updatedAt": "2026-12-24T01:31:39.952Z",
   "sources": {
     "packers": [
       {
-        "title": "Mike's Mid-Week Chat | Dec. 23, 2026",
-        "url": "https://www.packers.com/news/mike-s-mid-week-chat-dec-23-2026",
-        "publishedAt": "Wed, 23 Dec 2026 18:30:00 GMT",
-        "summary": "Editor Mike Spofford will be answering fan questions on Wednesday, Dec. 23, at 12:30 p.m. CT.",
-        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/avxq6l2dvr3yt3fvjmry.png",
+        "title": "Packers G Kevin Zeitler 'just gets the job done'",
+        "url": "https://www.packers.com/news/packers-g-kevin-zeitler-just-gets-the-job-done-dec-23-2026",
+        "publishedAt": "Thu, 24 Dec 2026 00:05:33 GMT",
+        "summary": "Key comments from Green Bay’s coordinators",
+        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/a1ialve8zhccbriphort.png",
+        "source": "Packers.com",
+        "icon": "GB"
+      },
+      {
+        "title": "Packers-Bears Injury Report | Dec. 23, 2026",
+        "url": "https://www.packers.com/news/packers-bears-injury-report-dec-23-2026",
+        "publishedAt": "Wed, 23 Dec 2026 20:43:36 GMT",
+        "summary": "",
+        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/nrm5cwflo9aiyvelheue.png",
+        "source": "Packers.com",
+        "icon": "GB"
+      },
+      {
+        "title": "Mike's Mid-Week Chat: Will the weather affect Packers-Bears on Christmas?",
+        "url": "https://www.packers.com/news/mike-s-mid-week-chat-will-the-weather-affect-packers-bears-on-christmas-dec-23-2026",
+        "publishedAt": "Wed, 23 Dec 2026 19:55:49 GMT",
+        "summary": "Editor Mike Spofford answered fan questions in his live chat",
+        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/u4sibuean1t17eclhi2d.png",
         "source": "Packers.com",
         "icon": "GB"
       },
@@ -91,137 +109,137 @@
         "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/rkroillodvs9grwhpnuo.jpg",
         "source": "Packers.com",
         "icon": "GB"
-      },
-      {
-        "title": "Embracing the elements: Dress codes, strategies and preparation for gamedays in Green Bay",
-        "url": "https://www.packers.com/news/embracing-the-elements-dress-codes-strategies-and-preparation-for-gamedays-in-green-bay-2026",
-        "publishedAt": "Tue, 22 Dec 2026 13:00:00 GMT",
-        "summary": "How to flourish in the Frozen Tundra",
-        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/egjma9k6ylmhdr5eachp.png",
-        "source": "Packers.com",
-        "icon": "GB"
-      },
-      {
-        "title": "Packers face the Bears on Christmas",
-        "url": "https://www.packers.com/news/packers-face-the-bears-on-christmas-week-16-2026",
-        "publishedAt": "Tue, 22 Dec 2026 00:25:14 GMT",
-        "summary": "Green Bay has won 26 of the last 33 meetings at Soldier Field",
-        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/p27mg9fxkvsgwfofuelp.png",
-        "source": "Packers.com",
-        "icon": "GB"
       }
     ],
     "espn": [
       {
-        "title": "Why Matt Bowen sees Gunnar Helm as a fantasy starter in Week 16",
-        "url": "https://www.espn.com/video/clip/_/id/50867885/why-matt-bowen-sees-gunnar-helm-fantasy-starter-week-16",
-        "publishedAt": "2026-12-23T18:54:46Z",
-        "summary": "Why Matt Bowen sees Gunnar Helm as a fantasy starter in Week 16",
-        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_134623180_3804666/ss_20261223_134623180_3804666.jpg",
+        "title": "Steelers QB Will Howard brushes aside 'auditioning' narrative, focused on winning",
+        "url": "https://www.espn.com/nfl/story/_/id/50870060/steelers-qb-howard-eyes-real-run-playoffs",
+        "publishedAt": "2026-12-24T01:28:46Z",
+        "summary": "Steelers QB Will Howard, who will make his first NFL start Sunday, says he's eyeing a playoff run. \"I think we have fantastic team,\" he said.",
+        "image": "https://a.espncdn.com/photo/2026/1224/r1763787_600x400_3-2.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "J.J. Watt reveals the problem with the Chiefs to McAfee",
-        "url": "https://www.espn.com/video/clip/_/id/50867743/jj-watt-reveals-problem-chiefs-mcafee",
-        "publishedAt": "2026-12-23T18:51:01Z",
-        "summary": "J.J. Watt reveals the problem with the Chiefs to McAfee",
-        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_132446464_3804656819/ss_20261223_132446464_3804656819.jpg",
+        "title": "Five Broncos hit with illness ahead of Christmas Day game against Bills",
+        "url": "https://www.espn.com/nfl/story/_/id/50869763/denver-broncos-illness-ahead-christmas-day-buffalo-bills",
+        "publishedAt": "2026-12-24T00:26:37Z",
+        "summary": "As a Christmas Day showdown against the Buffalo Bills approaches, the Denver Broncos have had five players miss practice over the past two days because of illness.",
+        "image": "https://a.espncdn.com/photo/2026/1223/r1763785_1024x576_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Get ready for Giants vs. Lions on Monday Night Football",
-        "url": "https://www.espn.com/video/clip/_/id/50867740/get-ready-giants-vs-lions-monday-night-football",
-        "publishedAt": "2026-12-23T18:24:23Z",
-        "summary": "Get ready for Giants vs. Lions on Monday Night Football",
-        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/dm_261223_nfl_giants_lions_promo/dm_261223_nfl_giants_lions_promo.jpg",
+        "title": "Packers' Micah Parsons on Santa Claus: 'Daddy got you these gifts'",
+        "url": "https://www.espn.com/nfl/story/_/id/50869470/packers-micah-parsons-santa-christmas-explanation",
+        "publishedAt": "2026-12-23T23:55:07Z",
+        "summary": "Ahead of the Packers' Christmas Day matchup against the Bears, Parsons explains why he doesn't let his kids believe in Santa Claus.",
+        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_094005106_3804503/ss_20261223_094005106_3804503.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Indiana receiver Charlie Becker to enter 2027 NFL draft",
-        "url": "https://www.espn.com/college-football/story/_/id/50867620/indiana-receiver-charlie-becker-enter-2027-nfl-draft",
-        "publishedAt": "2026-12-23T18:52:53Z",
-        "summary": "Indiana wide receiver Charlie Becker, who was third in the FBS with 1,409 receiving yards and 15 touchdowns this season, says he will enter the NFL draft.",
-        "image": "https://a.espncdn.com/photo/2026/1223/r1763651_1296x729_16-9.jpg",
+        "title": "Eagles host Texans in Christmas Eve matchup of teams eliminated from playoff race",
+        "url": "http://www.espn.com/nfl/preview?gameId=401873140",
+        "publishedAt": "2026-12-23T23:35:45Z",
+        "summary": "— The Philadelphia Eagles' final home game of the regular season is usually one of coronation, celebration and the anticipation of the playoffs ahead.",
+        "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873140.png?templateId=espn.applewatch.awayhome.1",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Buccaneers place LT Tristan Wirfs, DT Vita Vea on IR, ending their seasons",
-        "url": "https://www.espn.com/nfl/story/_/id/50867411/buccaneers-place-lt-tristan-wirfs-dt-vita-vea-ir",
-        "publishedAt": "2026-12-23T17:19:16Z",
-        "summary": "The Buccaneers placed left tackle Tristan Wirfs and nose tackle Vita Vea on injured reserve Wednesday, ending their seasons.",
-        "image": "https://a.espncdn.com/photo/2020/1115/r775856_1296x729_16-9.jpg",
+        "title": "Joe Burrow gives Christmas gift to offensive linemen centuries in the making",
+        "url": "https://www.espn.com/nfl/story/_/id/50869068/joe-burrow-crystals-bengals-gift",
+        "publishedAt": "2026-12-24T00:01:00Z",
+        "summary": "The Cincinnati Bengals QB had previously given samurai swords and fossils to his protectors.",
+        "image": "https://a.espncdn.com/photo/2026/1208/r1757150_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Sources: Cowboys TE Jake Ferguson has season-ending surgery",
-        "url": "https://www.espn.com/nfl/story/_/id/50867378/sources-cowboys-te-jake-ferguson-season-ending-surgery",
-        "publishedAt": "2026-12-23T18:39:35Z",
-        "summary": "Cowboys tight end Jake Ferguson was placed on season-ending injured reserve after he had clean-up surgery on his left knee Wednesday, according to sources.",
-        "image": "https://a.espncdn.com/photo/2025/1124/r1579858_600x400_3-2.jpg",
+        "title": "Rams rule star WR Davante Adams out for Christmas showdown vs. Seahawks",
+        "url": "https://www.espn.com/nfl/story/_/id/50869338/rams-rule-davante-adams-game-vs-seahawks",
+        "publishedAt": "2026-12-24T00:49:27Z",
+        "summary": "Rams wide receiver Davante Adams will not be activated from injured reserve this week, sidelining him for Friday's game against the Seahawks.",
+        "image": "https://a.espncdn.com/photo/2026/1019/r1733109_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Sources: Eagles QB Joe Milton's season over due to high ankle sprain",
-        "url": "https://www.espn.com/nfl/story/_/id/50867307/eagles-qb-joe-milton-season-due-ankle-injury",
-        "publishedAt": "2026-12-23T18:55:55Z",
-        "summary": "Eagles quarterback Joe Milton III's season is over because of his high ankle sprain, sources told NFL Network's Ian Rapoport.",
-        "image": "https://a.espncdn.com/photo/2026/1220/r1762572_1296x729_16-9.jpg",
+        "title": "Packers' Ty'Ron Hopper gets new teeth, vows to use mouthguard",
+        "url": "https://www.espn.com/nfl/story/_/id/50869139/packers-tyron-hopper-gets-new-teeth-vows-use-mouthguard",
+        "publishedAt": "2026-12-23T23:25:17Z",
+        "summary": "Packers linebacker Ty'Ron Hopper, who had his front teeth knocked out in Sunday's win over the Dolphins, said he'll never play without a mouthguard again.",
+        "image": "https://a.espncdn.com/photo/2026/1105/r1741680_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Stephen A.: Cowboys' shortcomings are Jerry Jones' fault",
-        "url": "https://www.espn.com/video/clip/_/id/50867278/cowboys-shortcomings-jerry-jones-fault",
-        "publishedAt": "2026-12-23T17:50:11Z",
-        "summary": "Stephen A.: Cowboys' shortcomings are Jerry Jones' fault   ",
-        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_112508577_3804552/ss_20261223_112508577_3804552.jpg",
+        "title": "2027 NFL draft rankings: Jordan Reid's top 50 prospects, scouting reports",
+        "url": "https://www.espn.com/nfl/draft2027/story/_/id/50068479/2027-nfl-draft-rankings-jordan-reid-top-prospects-players-positions",
+        "publishedAt": "2026-12-23T23:17:03Z",
+        "summary": "Now that the playoffs and bowl season are in full swing, Jordan Reid is updating his top 50 list. How does the class look heading into the New Year?",
+        "image": "https://a.espncdn.com/photo/2026/1223/r1763736_608x342_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Why Jaylen Warren is no longer a fantasy starter",
-        "url": "https://www.espn.com/video/clip/_/id/50867130/why-jaylen-warren-no-longer-fantasy-starter",
-        "publishedAt": "2026-12-23T16:12:47Z",
-        "summary": "Why Jaylen Warren is no longer a fantasy starter",
-        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_105052053_3804537/ss_20261223_105052053_3804537.jpg",
+        "title": "Daniel Jones takes reins as Falcons' QB1 with focus on Sunday vs. Bucs, future",
+        "url": "https://www.espn.com/nfl/story/_/id/50869082/daniel-jones-takes-falcons-qb1-eye-future",
+        "publishedAt": "2026-12-23T22:48:46Z",
+        "summary": "Daniel Jones will make his debut as the starting quarterback of the Falcons on Sunday with an eye toward the future.",
+        "image": "https://a.espncdn.com/photo/2026/1223/r1763748_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Why Mike Clay is staying away from Patrick Mahomes in fantasy this week",
-        "url": "https://www.espn.com/video/clip/_/id/50867127/why-mike-clay-staying-away-patrick-mahomes-fantasy-week",
-        "publishedAt": "2026-12-23T16:22:20Z",
-        "summary": "Why Mike Clay is staying away from Patrick Mahomes in fantasy this week",
-        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_104829024_3804535/ss_20261223_104829024_3804535.jpg",
+        "title": "Chiefs workers reportedly receive holiday bonus from Taylor Swift",
+        "url": "https://www.espn.com/nfl/story/_/id/50868121/taylor-swift-100-bills-chiefs",
+        "publishedAt": "2026-12-23T22:02:09Z",
+        "summary": "The pop superstar was in attendance for the Kansas City Chiefs' loss to the New England Patriots on \"Monday Night Football.\"",
+        "image": "https://a.espncdn.com/photo/2026/1223/r1763687_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Can fantasy managers bench Bryce Young despite hot stretch?",
-        "url": "https://www.espn.com/video/clip/_/id/50867122/can-fantasy-managers-bench-bryce-young-hot-stretch",
-        "publishedAt": "2026-12-23T15:57:17Z",
-        "summary": "Can fantasy managers bench Bryce Young despite hot stretch?",
-        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_104713639_3804533/ss_20261223_104713639_3804533.jpg",
+        "title": "Giants' Dart works on side with trainers, but return unlikely",
+        "url": "https://www.espn.com/nfl/story/_/id/50868963/giants-dart-works-side-trainers-return-unlikely",
+        "publishedAt": "2026-12-23T22:45:59Z",
+        "summary": "Giants quarterback Jaxson Dart worked on the side with trainers Wednesday during his first practice since injuring his knee in Week 2 in his latest step in rehab.",
+        "image": "https://a.espncdn.com/photo/2026/0909/r1713791_600x400_3-2.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Why Stephen A. can't dismiss Mahomes, Chiefs when it comes to Bills",
-        "url": "https://www.espn.com/video/clip/_/id/50867119/why-stephen-dismiss-mahomes-chiefs-comes-bills",
-        "publishedAt": "2026-12-23T15:51:56Z",
-        "summary": "Why Stephen A. can't dismiss Mahomes, Chiefs when it comes to Bills",
-        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_104558984_3804531/ss_20261223_104558984_3804531.jpg",
+        "title": "Steelers sign veteran QB Rush to practice squad, place DL Benton on IR",
+        "url": "https://www.espn.com/nfl/story/_/id/50868826/steelers-sign-veteran-qb-rush-place-dl-benton-ir",
+        "publishedAt": "2026-12-23T21:39:48Z",
+        "summary": "The Steelers signed well-traveled quarterback Cooper Rush to the practice squad Wednesday, giving the team veteran depth behind new starter Will Howard.",
+        "image": "https://a.espncdn.com/photo/2026/0913/r1716116_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       }
     ],
     "acme": [
+      {
+        "title": "Packers preparing for Bears’ &#8220;game wrecker&#8221; Jeffery Simmons",
+        "url": "https://www.acmepackingcompany.com/general/91463/packers-preparing-for-bears-game-wrecker-jeffery-simmons",
+        "publishedAt": "2026-12-23T17:48:30-05:00",
+        "summary": "The Green Bay Packers will face a much different version of the Chicago Bears this week than they did in Week 5. Not only is Caleb Williams back after a hamstring injury earlier this year, but the Bears’ defense will now feature All-Pro defensive tackle Jeffery Simmons. The Bears added Simmons via a blockbuster deal [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2310764380.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,74.499554638789",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
+      {
+        "title": "Packers Injury Report: Green Bay remains unchanged; Chicago gets healthier",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-news/91454/packers-injury-report-green-bay-remains-unchanged-chicago-gets-healthier",
+        "publishedAt": "2026-12-23T15:55:19-05:00",
+        "summary": "The Green Bay Packers’ injury report did not budge an inch on Wednesday, their first real practice of the week after having a walkthrough on Tuesday. Two players remain non-participants: cornerbacks Brandon Cisse (ankle) and Kamal Hadden (hamstring). Head coach Matt LaFleur said that Cisse is expected to return sooner rather than later, which is [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2307327968.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
       {
         "title": "Green Bay Packers News: Can the Packers avoid embarrassment in Chicago?",
         "url": "https://www.acmepackingcompany.com/green-bay-packers-analysis/91452/green-bay-packers-news-can-the-packers-avoid-embarrassment-in-chicago",
@@ -291,24 +309,6 @@
         "publishedAt": "2026-12-21T14:00:00-05:00",
         "summary": "We’ve been using this space as a way to break down all of Jordan Love’s TD passes from the previous week. We’re going to do that again today — because we do not like messing with a good thing — but we’re also going to look at his rushing TD. Play 1: 4th &#38; 2, [&#8230;]",
         "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2310205004.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "Packers Film Room: Long snapping on kicks in Week 15",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-analysis/91367/packers-film-room-long-snapping-on-kicks-in-week-15",
-        "publishedAt": "2026-12-21T13:00:00-05:00",
-        "summary": "In this space, we look at the Green Bay Packers’ snap-to-hold operation on field goals and extra points. After two straight weeks of 7 kicks, we now have a relatively light week. Only 4 kicks to cover this week, and all of them extra points. Although one was from 15 yards further back, due to [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/09/gettyimages-2188101585.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "Bears’ top slot corner likely to miss Week 16 game vs. Packers",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-news/91375/bears-top-slot-corner-likely-to-miss-week-16-game-vs-packers",
-        "publishedAt": "2026-12-21T12:10:00-05:00",
-        "summary": "The Green Bay Packers may be catching the Chicago Bears at a good time, at least as far as the Bears’ defense is concerned. Chicago’s defense is already dealing with a glut of injuries, and in warmups before their Week 15 matchup with the Buffalo Bills last Saturday night, slot cornerback Kyler Gordon tweaked a [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2256050173.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
         "source": "Acme Packing Company",
         "icon": "ACME"
       }
