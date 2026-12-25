@@ -1,85 +1,93 @@
 {
   "season": 2026,
-  "opponentId": "3",
-  "opponent": "Chicago Bears",
-  "opponentAbbr": "CHI",
-  "gameId": "401873141",
-  "week": "WK 16",
-  "kickoff": "2026-12-25T18:00:00.000Z",
+  "opponentId": "34",
+  "opponent": "Houston Texans",
+  "opponentAbbr": "HOU",
+  "gameId": "401873171",
+  "week": "WK 17",
+  "kickoff": "2027-01-05T01:15:00.000Z",
   "statsSource": "ESPN NFL standings (regular season)",
   "scoringBasis": "Points per game (regular season). Scoring defense: opponent points allowed per game; lower is better.",
   "hasLeagueRanks": true,
   "teams": {
     "opponent": {
-      "id": "3",
-      "name": "Chicago Bears",
-      "abbreviation": "CHI",
-      "games": 14,
-      "wins": 11,
-      "losses": 3,
+      "id": "34",
+      "name": "Houston Texans",
+      "abbreviation": "HOU",
+      "games": 15,
+      "wins": 6,
+      "losses": 9,
       "ties": 0,
-      "pointsFor": 385,
-      "pointsAgainst": 298,
-      "scoringOffense": 27.5,
-      "scoringDefense": 21.3,
-      "offenseRank": 6,
-      "defenseRank": 10
+      "pointsFor": 341,
+      "pointsAgainst": 309,
+      "scoringOffense": 22.7,
+      "scoringDefense": 20.6,
+      "offenseRank": 15,
+      "defenseRank": 9
     },
     "packers": {
       "id": "9",
       "name": "Green Bay Packers",
       "abbreviation": "GB",
-      "games": 14,
+      "games": 15,
       "wins": 8,
-      "losses": 6,
+      "losses": 7,
       "ties": 0,
-      "pointsFor": 337,
-      "pointsAgainst": 314,
-      "scoringOffense": 24.1,
-      "scoringDefense": 22.4,
-      "offenseRank": 12,
+      "pointsFor": 356,
+      "pointsAgainst": 335,
+      "scoringOffense": 23.7,
+      "scoringDefense": 22.3,
+      "offenseRank": 13,
       "defenseRank": 14
     }
   },
   "recentGames": [
     {
-      "date": "2026-12-20T01:20Z",
-      "opponent": "Buffalo Bills",
-      "opponentAbbr": "BUF",
-      "homeAway": "AT",
-      "result": "L",
-      "pointsFor": 28,
-      "pointsAgainst": 34
-    },
-    {
-      "date": "2026-12-13T18:00Z",
-      "opponent": "Miami Dolphins",
-      "opponentAbbr": "MIA",
+      "date": "2026-12-25T01:15Z",
+      "opponent": "Philadelphia Eagles",
+      "opponentAbbr": "PHI",
       "homeAway": "AT",
       "result": "W",
-      "pointsFor": 29,
-      "pointsAgainst": 23
+      "pointsFor": 17,
+      "pointsAgainst": 13
     },
     {
-      "date": "2026-12-06T18:00Z",
+      "date": "2026-12-20T18:00Z",
       "opponent": "Jacksonville Jaguars",
       "opponentAbbr": "JAX",
       "homeAway": "VS",
-      "result": "W",
-      "pointsFor": 27,
-      "pointsAgainst": 9
+      "result": "L",
+      "pointsFor": 10,
+      "pointsAgainst": 16
     },
     {
-      "date": "2026-11-26T18:00Z",
-      "opponent": "Detroit Lions",
-      "opponentAbbr": "DET",
+      "date": "2026-12-13T18:00Z",
+      "opponent": "Washington Commanders",
+      "opponentAbbr": "WSH",
       "homeAway": "AT",
-      "result": "W",
-      "pointsFor": 39,
-      "pointsAgainst": 35
+      "result": "L",
+      "pointsFor": 19,
+      "pointsAgainst": 22
+    },
+    {
+      "date": "2026-12-07T01:20Z",
+      "opponent": "Pittsburgh Steelers",
+      "opponentAbbr": "PIT",
+      "homeAway": "AT",
+      "result": "L",
+      "pointsFor": 10,
+      "pointsAgainst": 13
     }
   ],
   "articles": [
+    {
+      "title": "Cold weather, bold fashion: Micah Parsons leads NFL Week 16 arrivals",
+      "url": "https://www.espn.com/nfl/story/_/id/50875482/nfl-fashion-arrivals-week-16",
+      "publishedAt": "2026-12-25T20:22:01Z",
+      "summary": "NFL players set the tone in Week 16 by arriving in style.",
+      "image": "https://a.espncdn.com/photo/2026/1225/r1764100_1296x729_16-9.png",
+      "source": "ESPN"
+    },
     {
       "title": "Week 16 NFL highlights: Best plays, moments, touchdowns, more",
       "url": "https://www.espn.com/nfl/story/_/id/50876017/week-16-highlights-best-plays-touchdowns-2026",
@@ -89,35 +97,27 @@
       "source": "ESPN"
     },
     {
-      "title": "Cold weather, bold fashion: Will Anderson Jr. leads NFL Week 16 arrivals",
-      "url": "https://www.espn.com/nfl/story/_/id/50875482/nfl-fashion-arrivals-week-16",
-      "publishedAt": "2026-12-25T17:17:41Z",
-      "summary": "NFL players set the tone in Week 16 by arriving in style.",
-      "image": "https://a.espncdn.com/photo/2026/1225/r1764100_1296x729_16-9.png",
+      "title": "Texans snap 3-game skid on Stroud's late TD toss to ex-Buckeyes buddy Harrison",
+      "url": "https://www.espn.com/nfl/story/_/id/50877980/texans-snap-3-game-skid-stroud-late-td-toss-harrison",
+      "publishedAt": "2026-12-25T14:02:39Z",
+      "summary": "On a gloomy wet night, C.J. Stroud saved his best for last, throwing the game-winning touchdown pass in the Texans' 17-13 win over the Eagles, snapping a three-game losing streak.",
+      "image": "https://a.espncdn.com/photo/2026/1225/r1764076_600x400_3-2.jpg",
       "source": "ESPN"
     },
     {
-      "title": "What do Steelers expect Will Howard to bring to offense?",
-      "url": "https://www.espn.com/video/clip/_/id/50878645/what-do-steelers-expect-howard-bring-offense",
-      "publishedAt": "2026-12-25T16:09:09Z",
-      "summary": "Brooke Pryor details what the Steelers expect Will Howard to bring to the offense as the starter.",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1225/dm_261225_What_do_Steelers_expect_Will_Howard_to_bring_to_offense/dm_261225_What_do_Steelers_expect_Will_Howard_to_bring_to_offense.jpg",
+      "title": "NFL Week 16, Christmas games preview: Picks, predictions, schedule, betting odds",
+      "url": "https://www.espn.com/nfl/story/_/id/50849746/week-16-picks-predictions-schedule-fantasy-odds-2026",
+      "publishedAt": "2026-12-25T11:46:47Z",
+      "summary": "Get ready for Bills-Broncos, 49ers-Chiefs and more. We have picks, predictions and more for 15 remaining games this week -- including three Christmas Day matchups.",
+      "image": "https://a.espncdn.com/photo/2026/1221/r1762947_608x342_16-9.jpg",
       "source": "ESPN"
     },
     {
-      "title": "Live tracking 2026 NFL playoff picture in Week 16: Bracket, seeds, draft order",
-      "url": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances",
-      "publishedAt": "2026-12-25T11:38:18Z",
-      "summary": "We're following the NFL playoff picture and tight races in Weeks 16-18, plus the projected draft order. Which teams will make the postseason field?",
-      "image": "https://a.espncdn.com/photo/2026/1217/nfl_playoffprobabilities_tt_1296x729.jpg",
-      "source": "ESPN"
-    },
-    {
-      "title": "NFL Christmas Day, Week 16 predictions: Upsets, stat lines, TD scorers, more",
-      "url": "https://www.espn.com/nfl/story/_/id/50867345/week-16-predictions-upsets-touchdowns-stats-2026",
-      "publishedAt": "2026-12-25T11:36:28Z",
-      "summary": "Four sacks for the Bills? Touchdowns for T.J. Hockenson and Isaiah Likely? An upset for the Steelers? Let's predict 12 things for Week 16.",
-      "image": "https://a.espncdn.com/photo/2026/1116/r1746745_608x342_16-9.jpg",
+      "title": "2027 NFL draft order projections for Round 1, chances for top pick in Week 16",
+      "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks",
+      "publishedAt": "2026-12-25T11:39:26Z",
+      "summary": "ESPN's Football Power Index is projecting the full draft order for Round 1 throughout Week 16, and Chargers-Dolphins will impact the No. 1 pick race.",
+      "image": "https://a.espncdn.com/photo/2026/0601/r1666608_608x342_16-9.jpg",
       "source": "ESPN"
     },
     {
@@ -129,5 +129,5 @@
       "source": "ESPN"
     }
   ],
-  "updatedAt": "2026-12-25T18:47:19.165Z"
+  "updatedAt": "2026-12-25T21:47:33.668Z"
 }

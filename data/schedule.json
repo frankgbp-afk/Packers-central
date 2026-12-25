@@ -383,11 +383,11 @@
       "network": "Netflix",
       "venue": "Soldier Field",
       "kickoff": "2026-12-25T18:00:00.000Z",
-      "status": "live",
-      "statusDetail": "14:46 - 2nd",
-      "packersScore": null,
-      "opponentScore": null,
-      "result": null,
+      "status": "final",
+      "statusDetail": "Final",
+      "packersScore": 19,
+      "opponentScore": 21,
+      "result": "L",
       "eventUrl": "https://www.espn.com/nfl/game/_/gameId/401873141"
     },
     {
@@ -433,5 +433,5 @@
       "eventUrl": "https://www.espn.com/nfl/game/_/gameId/401873176"
     }
   ],
-  "updatedAt": "2026-12-25T18:47:18.850Z"
+  "updatedAt": "2026-12-25T21:47:33.462Z"
 }
