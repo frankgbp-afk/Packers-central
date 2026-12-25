@@ -81,6 +81,14 @@
   ],
   "articles": [
     {
+      "title": "NFL Week 16 uniforms: Bears debut Rivalries, Vikings rock 'Winter Warrior' look",
+      "url": "https://www.espn.com/nfl/story/_/id/50860890/nfl-week-16-uniforms",
+      "publishedAt": "2026-12-25T01:59:38Z",
+      "summary": "Here's a look at what each NFL team is wearing in Week 16, led by the Chicago Bears debuting their Rivalries look.",
+      "image": "https://a.espncdn.com/photo/2026/1224/r1763992_608x342_16-9.jpg",
+      "source": "ESPN"
+    },
+    {
       "title": "Cold weather, bold fashion: Will Anderson Jr. leads NFL Week 16 arrivals",
       "url": "https://www.espn.com/nfl/story/_/id/50875482/nfl-fashion-arrivals-week-16",
       "publishedAt": "2026-12-24T23:59:07Z",
@@ -105,14 +113,6 @@
       "source": "ESPN"
     },
     {
-      "title": "NFL Week 16 uniforms: Bears debut Rivalries, Vikings rock 'Winter Warrior' look",
-      "url": "https://www.espn.com/nfl/story/_/id/50860890/nfl-week-16-uniforms",
-      "publishedAt": "2026-12-24T21:10:40Z",
-      "summary": "Here's a look at what each NFL team is wearing in Week 16, led by the Chicago Bears debuting their Rivalries look.",
-      "image": "https://a.espncdn.com/photo/2026/1224/r1763992_608x342_16-9.jpg",
-      "source": "ESPN"
-    },
-    {
       "title": "Packers-Bears rivalry has a different look for the second meeting of the season",
       "url": "http://www.espn.com/nfl/preview?gameId=401873141",
       "publishedAt": "2026-12-24T19:03:33Z",
@@ -129,5 +129,5 @@
       "source": "ESPN"
     }
   ],
-  "updatedAt": "2026-12-25T01:24:54.735Z"
+  "updatedAt": "2026-12-25T02:41:48.676Z"
 }
