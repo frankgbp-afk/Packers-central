@@ -1,7 +1,61 @@
 {
-  "updatedAt": "2026-12-25T10:44:17.847Z",
+  "updatedAt": "2026-12-25T18:47:19.212Z",
   "sources": {
     "packers": [
+      {
+        "title": "Live Chat: Packers vs. Bears | Week 16",
+        "url": "https://www.packers.com/news/live-chat-packers-vs-bears-week-16-2026",
+        "publishedAt": "Fri, 25 Dec 2026 23:00:00 GMT",
+        "summary": "Follow the Green Bay Packers vs. Chicago Bears game with live updates from Soldier Field.",
+        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/abgvxgprwmwbkuk2xeux.png",
+        "source": "Packers.com",
+        "icon": "GB"
+      },
+      {
+        "title": "Bears lead Packers 7-0 after first quarter",
+        "url": "https://www.packers.com/news/in-game-updates-week-16-bears-2026",
+        "publishedAt": "Fri, 25 Dec 2026 22:00:00 GMT",
+        "summary": "Jordan Love throws for 60 yards",
+        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/z72rjuahoht7um4b6k5c.png",
+        "source": "Packers.com",
+        "icon": "GB"
+      },
+      {
+        "title": "DT Warren Brinson active for Green Bay | Packers-Bears inactives",
+        "url": "https://www.packers.com/news/packers-bears-week-16-inactives-dec-25-2026",
+        "publishedAt": "Fri, 25 Dec 2026 16:30:00 GMT",
+        "summary": "Second-year D-lineman to make his 2026 debut in Chicago",
+        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/svclbmkk41qjwzghljve.png",
+        "source": "Packers.com",
+        "icon": "GB"
+      },
+      {
+        "title": "Packers vs. Bears | How to watch, stream & listen | Week 16",
+        "url": "https://www.packers.com/news/packers-vs-bears-how-to-watch-stream-listen-week-16-2026",
+        "publishedAt": "Fri, 25 Dec 2026 15:30:00 GMT",
+        "summary": "Green Bay Packers vs. Chicago Bears channel listing, radio & streaming options",
+        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/gnlpnukbi1o8kvu643fh.png",
+        "source": "Packers.com",
+        "icon": "GB"
+      },
+      {
+        "title": "For now, here's what to know about Packers' playoff chances",
+        "url": "https://www.packers.com/news/for-now-here-s-what-to-know-about-packers-playoff-chances-dec-24-2026",
+        "publishedAt": "Fri, 25 Dec 2026 15:15:00 GMT",
+        "summary": "Plus a note about the franchise’s Christmas football history",
+        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/udj8bxvoqqrj1svxzlbs.png",
+        "source": "Packers.com",
+        "icon": "GB"
+      },
+      {
+        "title": "Inbox: That would be the greatest present of all",
+        "url": "https://www.packers.com/news/inbox-that-would-be-the-greatest-present-of-all-dec-25-2026",
+        "publishedAt": "Fri, 25 Dec 2026 14:30:00 GMT",
+        "summary": "Who’s ready for some Christmas Day football?",
+        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/gimvqne9rvxqqq8lekbf.jpg",
+        "source": "Packers.com",
+        "icon": "GB"
+      },
       {
         "title": "Packers announce roster moves | Dec. 24, 2026",
         "url": "https://www.packers.com/news/packers-announce-roster-moves-dec-24-2026",
@@ -17,15 +71,6 @@
         "publishedAt": "Thu, 24 Dec 2026 18:50:40 GMT",
         "summary": "DT Warren Brinson questionable; CB Brandon Cisse won’t play on Christmas",
         "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/ajl8yngzqpd5w9ghyxw6.png",
-        "source": "Packers.com",
-        "icon": "GB"
-      },
-      {
-        "title": "For now, here's what to know about Packers' playoff chances",
-        "url": "https://www.packers.com/news/for-now-here-s-what-to-know-about-packers-playoff-chances-dec-24-2026",
-        "publishedAt": "Thu, 24 Dec 2026 15:00:00 GMT",
-        "summary": "Plus a note about the franchise’s Christmas football history",
-        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/udj8bxvoqqrj1svxzlbs.png",
         "source": "Packers.com",
         "icon": "GB"
       },
@@ -64,164 +109,137 @@
         "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/u4sibuean1t17eclhi2d.png",
         "source": "Packers.com",
         "icon": "GB"
-      },
-      {
-        "title": "Savion Williams has found his groove at receiver",
-        "url": "https://www.packers.com/news/savion-williams-has-found-his-groove-at-receiver-dec-23-2026",
-        "publishedAt": "Wed, 23 Dec 2026 16:00:00 GMT",
-        "summary": "Packers wideout proving to be more than just a gadget option in Year 2",
-        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/sw5wu6q8g8qmlwathtd5.png",
-        "source": "Packers.com",
-        "icon": "GB"
-      },
-      {
-        "title": "Inbox: Pass rush discipline is no joke",
-        "url": "https://www.packers.com/news/inbox-pass-rush-discipline-is-no-joke-dec-23-2026",
-        "publishedAt": "Wed, 23 Dec 2026 14:30:00 GMT",
-        "summary": "Friday will tell that tale",
-        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/izvs3tnd8pba1zidnjlx.jpg",
-        "source": "Packers.com",
-        "icon": "GB"
-      },
-      {
-        "title": "Packers' newly reliable running game faces major test vs. Bears",
-        "url": "https://www.packers.com/news/packers-newly-reliable-running-game-faces-major-test-vs-bears-dec-22-2026",
-        "publishedAt": "Tue, 22 Dec 2026 23:28:17 GMT",
-        "summary": "Efficiency spreading to other areas of Green Bay’s offense",
-        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/iqskytcdylfi5yylvzrg.png",
-        "source": "Packers.com",
-        "icon": "GB"
-      },
-      {
-        "title": "Packers-Bears Injury Report | Dec. 22, 2026",
-        "url": "https://www.packers.com/news/packers-bears-injury-report-dec-22-2026",
-        "publishedAt": "Tue, 22 Dec 2026 21:12:16 GMT",
-        "summary": "",
-        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/siumlovdloltfuuvxotn.png",
-        "source": "Packers.com",
-        "icon": "GB"
-      },
-      {
-        "title": "It's the final week to vote your favorite Packers to the Pro Bowl",
-        "url": "https://www.packers.com/news/it-s-the-final-week-to-vote-your-favorite-packers-to-the-pro-bowl-dec-22-2026",
-        "publishedAt": "Tue, 22 Dec 2026 18:36:56 GMT",
-        "summary": "Xavier McKinney continues to lead all NFL free safeties in fan voting",
-        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/ijvmm74osoyqv9mfgwp6.png",
-        "source": "Packers.com",
-        "icon": "GB"
       }
     ],
     "espn": [
       {
-        "title": "Lions' St. Brown hopes to play through broken rib with NFC North up for grabs",
-        "url": "https://www.espn.com/nfl/story/_/id/50875230/lions-amon-ra-st-brown-hopes-play-broken-rib-vs-giants",
-        "publishedAt": "Fri, 25 Dec 2026 01:11:39 EST",
-        "summary": "Lions receiver Amon-Ra St. Brown said he suffered a broken rib last week against the Vikings but will \"do everything I can to be out there\" Monday night against the Giants.",
-        "image": "",
+        "title": "Week 16 NFL highlights: Best plays, moments, touchdowns, more",
+        "url": "https://www.espn.com/nfl/story/_/id/50876017/week-16-highlights-best-plays-touchdowns-2026",
+        "publishedAt": "2026-12-25T18:35:30Z",
+        "summary": "Check here for top moments and TDs from Week 16.",
+        "image": "https://a.espncdn.com/photo/2026/1225/r1764122_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Sirianni takes blame as Ertz goes untargeted with Eagles record within reach",
-        "url": "https://www.espn.com/nfl/story/_/id/50877228/zach-ertz-gets-no-targets-stays-one-catch-shy-eagles-mark",
-        "publishedAt": "Fri, 25 Dec 2026 01:11:39 EST",
-        "summary": "Eagles coach Nick Sirianni took the heat after tight end Zach Ertz, who needed one catch to set the franchise career receptions record, was inexplicably blanked in Thursday's 17-13 loss to the Texans.",
-        "image": "",
+        "title": "Cold weather, bold fashion: Will Anderson Jr. leads NFL Week 16 arrivals",
+        "url": "https://www.espn.com/nfl/story/_/id/50875482/nfl-fashion-arrivals-week-16",
+        "publishedAt": "2026-12-25T17:17:41Z",
+        "summary": "NFL players set the tone in Week 16 by arriving in style.",
+        "image": "https://a.espncdn.com/photo/2026/1225/r1764100_1296x729_16-9.png",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Bears get Christmas boost with TE Loveland set to return against Packers",
-        "url": "https://www.espn.com/nfl/story/_/id/50875118/bears-colston-loveland-set-return-christmas-day-vs-packers",
-        "publishedAt": "Fri, 25 Dec 2026 01:11:40 EST",
-        "summary": "Bears tight end Colston Loveland, who has been out since injuring his knee Nov. 26, will make his return Christmas Day against the Packers.",
-        "image": "",
+        "title": "Packers' Micah Parsons in Grinch mode for Bears game, affirms anti-Santa stance",
+        "url": "https://www.espn.com/nfl/story/_/id/50878816/packers-micah-parsons-goes-grinch-reaffirms-anti-santa",
+        "publishedAt": "2026-12-25T18:20:11Z",
+        "summary": "The Packers' Micah Parsons seemed to reaffirm his anti-Santa stance when he arrived for the Christmas Day game against the Chicago Bears wearing a Grinch mask.",
+        "image": "https://a.espncdn.com/photo/2026/1028/r1737483_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Sources: Broncos' Singleton, NFL's leading tackler, has surgery, eyes playoffs",
-        "url": "https://www.espn.com/nfl/story/_/id/50874973/sources-broncos-alex-singleton-ankle-playoffs",
-        "publishedAt": "Fri, 25 Dec 2026 01:11:40 EST",
-        "summary": "Broncos LB Alex Singleton, who has an NFL-high 155 tackles, had a procedure on his right ankle and is targeting a return during the playoffs, sources told ESPN.",
-        "image": "",
+        "title": "Micah Parsons arrives as the Grinch to pivotal Packers' matchup in Chicago",
+        "url": "https://www.espn.com/video/clip/_/id/50878745/micah-parsons-arrives-grinch-pivotal-packers-matchup-chicago",
+        "publishedAt": "2026-12-25T16:49:27Z",
+        "summary": "Micah Parsons arrives as the Grinch to pivotal Packers' matchup in Chicago",
+        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1225/dm_261225_nfl_micah_grinch/dm_261225_nfl_micah_grinch.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Seahawks rule out RB Charbonnet, CB Jobe for Christmas game against Rams",
-        "url": "https://www.espn.com/nfl/story/_/id/50875170/seahawks-rule-charbonnet-jobe-christmas-game-rams",
-        "publishedAt": "Fri, 25 Dec 2026 01:11:39 EST",
-        "summary": "The Seattle Seahawks ruled out running back Zach Charbonnet on Thursday for their Christmas Day matchup against the Los Angeles Rams because of a concussion.",
-        "image": "",
+        "title": "'First Take' crew criticizes Sirianni after Ertz doesn't get Eagles' record",
+        "url": "https://www.espn.com/video/clip/_/id/50878577/first-take-crew-criticizes-sirianni-ertz-get-eagles-record",
+        "publishedAt": "2026-12-25T16:01:50Z",
+        "summary": "'First Take' crew criticizes Sirianni after Ertz doesn't get Eagles' record",
+        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1225/ss_20261225_103931143_3805858647/ss_20261225_103931143_3805858647.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Cardinals activate RB Love from IR, setting stage for possible Sunday return",
-        "url": "https://www.espn.com/nfl/story/_/id/50875333/cardinals-jeremiyah-love-activated-ir-return-vs-saints",
-        "publishedAt": "Fri, 25 Dec 2026 01:11:39 EST",
-        "summary": "Cardinals running back Jeremiyah Love was a limited participant at Thursday's practice and could return from a six-game absence Sunday against the Saints.",
-        "image": "",
+        "title": "Why Tannenbaum, Whitner expect Chiefs to be one-and-done in playoffs",
+        "url": "https://www.espn.com/video/clip/_/id/50878404/why-tannenbaum-whitner-expect-chiefs-one-done-playoffs",
+        "publishedAt": "2026-12-25T14:57:02Z",
+        "summary": "Why Tannenbaum, Whitner expect Chiefs to be one-and-done in playoffs",
+        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1225/ss_20261225_093217501_3805842592/ss_20261225_093217501_3805842592.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Jaguars' Lawrence clears concussion protocol, 'ready to roll' vs. Cowboys",
-        "url": "https://www.espn.com/nfl/story/_/id/50874761/jaguars-trevor-lawrence-clears-concussion-protocol-start",
-        "publishedAt": "Fri, 25 Dec 2026 01:11:39 EST",
-        "summary": "Jaguars quarterback Trevor Lawrence is out of the NFL's concussion protocol and will return to the field against the Cowboys on Sunday.",
-        "image": "",
+        "title": "Fantasy football flex and superflex rankings for Week 16",
+        "url": "https://www.espn.com/fantasy/football/story/_/id/50850544/fantasy-football-superflex-rankings-2026-qb-rb-wr-te",
+        "publishedAt": "2026-12-25T13:44:15Z",
+        "summary": "Trying to decide between a couple of closely ranked players this week? Eric Karabell's ranks are here to help.",
+        "image": "https://a.espncdn.com/photo/2026/1127/r1752092_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Cowboys' Jones laments 'bum rap' about spending on coaches, wants incentive plan",
-        "url": "https://www.espn.com/nfl/story/_/id/50874641/cowboys-jerry-jones-laments-bum-rap-coach-spending",
-        "publishedAt": "Fri, 25 Dec 2026 01:11:39 EST",
-        "summary": "Cowboys owner Jerry Jones said he has a \"bum rap\" about not spending money on coaching and that nobody in the NFL has spent more than he has.",
-        "image": "",
+        "title": "Fantasy football rankings for Week 16: Wide receiver",
+        "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50850471/nfl-fantasy-football-rankings-2026-wr-wide-receiver",
+        "publishedAt": "2026-12-25T13:49:53Z",
+        "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+        "image": "https://a.espncdn.com/photo/2026/1221/r1762939_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "🎅 Green Bay's Grinch? Micah Parsons shares his stance on Santa Claus",
-        "url": "https://www.espn.com/nfl/story/_/id/50869470/packers-micah-parsons-santa-christmas-explanation",
-        "publishedAt": "Fri, 25 Dec 2026 01:11:39 EST",
-        "summary": "Ahead of the Packers' Christmas Day matchup against the Bears, Parsons explains why he doesn't let his kids believe in Santa Claus.",
-        "image": "",
+        "title": "Fantasy football rankings Week 16: PPR and superflex",
+        "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26main-49797082/fantasy-football-rankings-2026-qb-rb-wr-te-dst",
+        "publishedAt": "2026-12-25T13:43:02Z",
+        "summary": "Weekly composite ranks for each position in PPR and IDP formats, as well as Eric Karabell's superflex ranks.",
+        "image": "https://a.espncdn.com/photo/2026/1222/r1763130_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Antonio Brown's troubles are fodder for his new comedy routine",
-        "url": "https://www.espn.com/nfl/story/_/id/50868984/antonio-brown-felony-bankrupt-stand-comedy-belichick",
-        "publishedAt": "Thu, 24 Dec 2026 09:43:15 EST",
-        "summary": "Weekend debut at Harvard Square club draws raucous crowd and call-in from Bill Belichick",
-        "image": "",
+        "title": "Fantasy football rankings for Week 16: Running back",
+        "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50850321/nfl-fantasy-football-rankings-2026-rb-running-back",
+        "publishedAt": "2026-12-25T13:48:57Z",
+        "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+        "image": "https://a.espncdn.com/photo/2026/1221/r1762929_2_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Our guide to NFL Week 16 games: Matchup previews, predictions, picks and nuggets",
-        "url": "https://www.espn.com/nfl/story/_/id/50849746/week-16-picks-predictions-schedule-fantasy-odds-2026",
-        "publishedAt": "Thu, 24 Dec 2026 13:28:58 EST",
-        "summary": "Get ready for Bills-Broncos, 49ers-Chiefs and more. We have picks, predictions and more for the 16 games this week -- including three Christmas Day matchups.",
-        "image": "",
+        "title": "Fantasy football rankings for Week 16: Tight end",
+        "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50854954/nfl-fantasy-football-rankings-2026-te-tight-end",
+        "publishedAt": "2026-12-25T13:50:41Z",
+        "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+        "image": "https://a.espncdn.com/photo/2026/1222/r1763123_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Insider notebook: Fowler, Graziano and Wolfe share their latest intel",
-        "url": "https://www.espn.com/nfl/story/_/id/50858076/week-16-buzz-predictions-coaching-graziano-fowler-2026",
-        "publishedAt": "Thu, 24 Dec 2026 13:28:58 EST",
-        "summary": "Will Drake Maye return for the Pats -- and when? And what's the latest on the coaching carousel?",
-        "image": "",
+        "title": "Fantasy football rankings for Week 16: D/ST",
+        "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50855167/nfl-fantasy-football-rankings-2026-dst-defense",
+        "publishedAt": "2026-12-25T13:41:47Z",
+        "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+        "image": "https://a.espncdn.com/photo/2026/1222/r1763126_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       }
     ],
     "acme": [
+      {
+        "title": "Packers vs. Bears Week 16 Live Game Discussion",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-discussion/91521/packers-vs-bears-week-16-live-game-discussion",
+        "publishedAt": "2026-12-25T12:45:00-05:00",
+        "summary": "Merry Christmas to all! The Green Bay Packers hope to deliver a giant present to their fans today in the form of a win over their arch-rivals, the Chicago Bears. The two teams meet at Noon Central time today at Soldier Field in the first of three NFL games on the schedule today. Today’s game [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2255757145.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
+      {
+        "title": "Packers Inactives: MarShawn Lloyd and Aaron Banks will play vs. the Bears",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-roster/91524/packers-inactives-marshawn-lloyd-and-aaron-banks-will-play-vs-the-bears",
+        "publishedAt": "2026-12-25T11:38:25-05:00",
+        "summary": "When the Green Bay Packers made four roster moves on Thursday, it was pretty clear which positions the team was going to scratch against the Chicago Bears. The Packers needed to make six inactive decisions, with two of them already coming from injured cornerbacks Brandon Cisse and Kamal Hadden. The other four were going to [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2301389936.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
       {
         "title": "Dillon Thieneman passes concussion protocol",
         "url": "https://www.acmepackingcompany.com/green-bay-packers-news/91508/dillon-thieneman-passes-concussion-protocol",
@@ -291,24 +309,6 @@
         "publishedAt": "2026-12-24T09:00:00-05:00",
         "summary": "Potential ultimately doesn’t get you very far in the NFL. Plenty of guys have hung around for a year or two longer than they should on the promise (or hope) that they could become useful someday. But most guys who have to skate by on reminders of their potential never deliver. That was the fear [&#8230;]",
         "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2310490282.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,79.265691651432",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "Packers preparing for Bears’ &#8220;game wrecker&#8221; Jeffery Simmons",
-        "url": "https://www.acmepackingcompany.com/general/91463/packers-preparing-for-bears-game-wrecker-jeffery-simmons",
-        "publishedAt": "2026-12-23T17:48:30-05:00",
-        "summary": "The Green Bay Packers will face a much different version of the Chicago Bears this week than they did in Week 5. Not only is Caleb Williams back after a hamstring injury earlier this year, but the Bears’ defense will now feature All-Pro defensive tackle Jeffery Simmons. The Bears added Simmons via a blockbuster deal [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2310764380.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,74.499554638789",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "Packers Injury Report: Green Bay remains unchanged; Chicago gets healthier",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-news/91454/packers-injury-report-green-bay-remains-unchanged-chicago-gets-healthier",
-        "publishedAt": "2026-12-23T15:55:19-05:00",
-        "summary": "The Green Bay Packers’ injury report did not budge an inch on Wednesday, their first real practice of the week after having a walkthrough on Tuesday. Two players remain non-participants: cornerbacks Brandon Cisse (ankle) and Kamal Hadden (hamstring). Head coach Matt LaFleur said that Cisse is expected to return sooner rather than later, which is [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2307327968.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
         "source": "Acme Packing Company",
         "icon": "ACME"
       }
