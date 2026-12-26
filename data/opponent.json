@@ -22,7 +22,7 @@
       "pointsAgainst": 309,
       "scoringOffense": 22.7,
       "scoringDefense": 20.6,
-      "offenseRank": 15,
+      "offenseRank": 14,
       "defenseRank": 9
     },
     "packers": {
@@ -83,9 +83,17 @@
     {
       "title": "Week 16 NFL highlights: Best plays, moments, touchdowns, more",
       "url": "https://www.espn.com/nfl/story/_/id/50876017/week-16-highlights-best-plays-touchdowns-2026",
-      "publishedAt": "2026-12-26T01:29:57Z",
+      "publishedAt": "2026-12-26T04:34:52Z",
       "summary": "Check here for top moments and TDs from Week 16.",
-      "image": "https://a.espncdn.com/photo/2026/1226/r1764215_608x342_16-9.jpg",
+      "image": "https://a.espncdn.com/photo/2026/1226/r1764245_608x342_16-9.jpg",
+      "source": "ESPN"
+    },
+    {
+      "title": "NFL Week 16 uniforms: Bears debut Rivalries, Vikings rock 'Winter Warrior' look",
+      "url": "https://www.espn.com/nfl/story/_/id/50860890/nfl-week-16-uniforms",
+      "publishedAt": "2026-12-26T01:58:35Z",
+      "summary": "Here's a look at what each NFL team is wearing in Week 16, led by the Chicago Bears debuting their Rivalries look.",
+      "image": "https://a.espncdn.com/photo/2026/1224/r1763992_608x342_16-9.jpg",
       "source": "ESPN"
     },
     {
@@ -105,14 +113,6 @@
       "source": "ESPN"
     },
     {
-      "title": "NFL Week 16, Christmas games preview: Picks, predictions, schedule, betting odds",
-      "url": "https://www.espn.com/nfl/story/_/id/50849746/week-16-picks-predictions-schedule-fantasy-odds-2026",
-      "publishedAt": "2026-12-25T11:46:47Z",
-      "summary": "Get ready for Bills-Broncos, 49ers-Chiefs and more. We have picks, predictions and more for 15 remaining games this week -- including three Christmas Day matchups.",
-      "image": "https://a.espncdn.com/photo/2026/1221/r1762947_608x342_16-9.jpg",
-      "source": "ESPN"
-    },
-    {
       "title": "2027 NFL draft order projections for Round 1, chances for top pick in Week 16",
       "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks",
       "publishedAt": "2026-12-25T11:39:26Z",
@@ -129,5 +129,5 @@
       "source": "ESPN"
     }
   ],
-  "updatedAt": "2026-12-26T01:53:37.750Z"
+  "updatedAt": "2026-12-26T08:13:03.075Z"
 }
