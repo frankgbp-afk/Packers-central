@@ -30,7 +30,7 @@
     {
       "team": "Vikings",
       "wins": 10,
-      "losses": 4,
+      "losses": 5,
       "ties": 0,
       "packers": false
     },
@@ -42,5 +42,5 @@
       "packers": true
     }
   ],
-  "updatedAt": "2026-12-26T21:58:52.671Z"
+  "updatedAt": "2026-12-27T05:56:20.198Z"
 }
