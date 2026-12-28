@@ -22,7 +22,7 @@
       "pointsAgainst": 309,
       "scoringOffense": 22.7,
       "scoringDefense": 20.6,
-      "offenseRank": 14,
+      "offenseRank": 16,
       "defenseRank": 9
     },
     "packers": {
@@ -37,8 +37,8 @@
       "pointsAgainst": 335,
       "scoringOffense": 23.7,
       "scoringDefense": 22.3,
-      "offenseRank": 13,
-      "defenseRank": 14
+      "offenseRank": 12,
+      "defenseRank": 15
     }
   },
   "recentGames": [
@@ -83,17 +83,17 @@
     {
       "title": "Week 16 NFL highlights: Best plays, moments, touchdowns, more",
       "url": "https://www.espn.com/nfl/story/_/id/50876017/week-16-highlights-best-plays-touchdowns-2026",
-      "publishedAt": "2026-12-27T20:19:23Z",
+      "publishedAt": "2026-12-28T00:32:16Z",
       "summary": "Check here for top moments and TDs from Week 16.",
-      "image": "https://a.espncdn.com/photo/2026/1227/r1764684_800x450_16-9.jpg",
+      "image": "https://a.espncdn.com/photo/2026/1228/r1764829_608x342_16-9.jpg",
       "source": "ESPN"
     },
     {
-      "title": "NFL Week 16 uniforms: Bears debut Rivalries, Vikings rock 'Winter Warrior' look",
-      "url": "https://www.espn.com/nfl/story/_/id/50860890/nfl-week-16-uniforms",
-      "publishedAt": "2026-12-27T20:10:18Z",
-      "summary": "Here's a look at what each NFL team is wearing in Week 16, led by the Chicago Bears debuting their Rivalries look.",
-      "image": "https://a.espncdn.com/photo/2026/1224/r1763992_608x342_16-9.jpg",
+      "title": "How active NFL players continue to redefine all-time sack list",
+      "url": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald",
+      "publishedAt": "2026-12-27T22:17:22Z",
+      "summary": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
+      "image": "https://a.espncdn.com/photo/2026/0928/nfl_data_viz_von_miller_cr_608x342.jpg",
       "source": "ESPN"
     },
     {
@@ -129,5 +129,5 @@
       "source": "ESPN"
     }
   ],
-  "updatedAt": "2026-12-27T21:00:52.985Z"
+  "updatedAt": "2026-12-28T00:58:46.845Z"
 }
