@@ -22,7 +22,7 @@
     },
     {
       "team": "Lions",
-      "wins": 11,
+      "wins": 12,
       "losses": 3,
       "ties": 0,
       "packers": false
@@ -42,5 +42,5 @@
       "packers": true
     }
   ],
-  "updatedAt": "2026-12-29T02:21:02.617Z"
+  "updatedAt": "2026-12-29T07:19:35.537Z"
 }
