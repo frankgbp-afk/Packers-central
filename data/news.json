@@ -1,7 +1,34 @@
 {
-  "updatedAt": "2026-12-30T06:44:05.462Z",
+  "updatedAt": "2026-12-30T17:06:03.897Z",
   "sources": {
     "packers": [
+      {
+        "title": "Mike's Mid-Week Chat | Dec. 30, 2026",
+        "url": "https://www.packers.com/news/mike-s-mid-week-chat-dec-30-2026",
+        "publishedAt": "Wed, 30 Dec 2026 19:00:00 GMT",
+        "summary": "Editor Mike Spofford will be answering fan questions on Wednesday, Dec. 30, at 1 p.m. CT.",
+        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/fgyr0zb3pqgl178nr7ip.png",
+        "source": "Packers.com",
+        "icon": "GB"
+      },
+      {
+        "title": "Packers DT Warren Brinson 'gave us some juice'",
+        "url": "https://www.packers.com/news/packers-dt-warren-brinson-gave-us-some-juice-dec-30-2026",
+        "publishedAt": "Wed, 30 Dec 2026 15:00:00 GMT",
+        "summary": "Key comments from Green Bay’s coordinators",
+        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/sqapkvbsvw9ybai828if.png",
+        "source": "Packers.com",
+        "icon": "GB"
+      },
+      {
+        "title": "Inbox: All the game film matters",
+        "url": "https://www.packers.com/news/inbox-all-the-game-film-matters-dec-30-2026",
+        "publishedAt": "Wed, 30 Dec 2026 14:30:00 GMT",
+        "summary": "The story would’ve been a huge response to adversity of their own making",
+        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/q7y7cz0mtf200kahajfc.jpg",
+        "source": "Packers.com",
+        "icon": "GB"
+      },
       {
         "title": "Packers vs. Texans | How to watch, stream & listen | Week 17",
         "url": "https://www.packers.com/news/packers-vs-texans-how-to-watch-stream-listen-week-17-2026-season",
@@ -82,146 +109,137 @@
         "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/hbr7brh8qlazoxlx6916.png",
         "source": "Packers.com",
         "icon": "GB"
-      },
-      {
-        "title": "Game notes: Packers lament penalties, missed opportunities in loss to Bears",
-        "url": "https://www.packers.com/news/game-notes-packers-lament-penalties-missed-opportunities-in-loss-to-bears-week-16-2026",
-        "publishedAt": "Fri, 25 Dec 2026 23:35:00 GMT",
-        "summary": "Savion Williams’ career day gave Packers a chance at comeback",
-        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/djnjyqjpi55jhi9zhzdr.png",
-        "source": "Packers.com",
-        "icon": "GB"
-      },
-      {
-        "title": "Rapid reaction: Packers hurt themselves, had their chances",
-        "url": "https://www.packers.com/news/rapid-reaction-packers-hurt-themselves-had-their-chances-week-16-2026",
-        "publishedAt": "Fri, 25 Dec 2026 23:30:00 GMT",
-        "summary": "Christmas loss just another one full of regrets",
-        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/wzcd9vakykkba8a2cfks.png",
-        "source": "Packers.com",
-        "icon": "GB"
-      },
-      {
-        "title": "Packers fall to Bears on Christmas, 21-19",
-        "url": "https://www.packers.com/news/in-game-updates-week-16-bears-2026",
-        "publishedAt": "Fri, 25 Dec 2026 22:00:00 GMT",
-        "summary": "Late two-point conversion and onside kick both fail",
-        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/vsmneul3fvibnhf07unt.png",
-        "source": "Packers.com",
-        "icon": "GB"
       }
     ],
     "espn": [
       {
-        "title": "5 ways Aaron Glenn has flipped the Jets' narrative, including one about his job security",
-        "url": "https://www.espn.com/nfl/story/_/id/50913417/jets-turnaround-aaron-glenn-david-bailey",
-        "publishedAt": "2026-12-30T00:04:56Z",
-        "summary": "The Jets have gone 4-1 since Week 11, including a thumping of the Patriots, as Aaron Glenn's future in New York appears stronger.",
-        "image": "https://a.espncdn.com/photo/2026/1229/r1765405_1296x729_16-9.jpg",
+        "title": "Why Mad Dog has more questions about about the Bears than the Lions",
+        "url": "https://www.espn.com/video/clip/_/id/50920497/why-mad-dog-more-questions-bears-lions",
+        "publishedAt": "2026-12-30T16:36:12Z",
+        "summary": "Why Mad Dog has more questions about about the Bears than the Lions",
+        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1230/ss_20261230_112923291_3810788693/ss_20261230_112923291_3810788693.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Cockcroft: Make sure you start DeMarcco Hellams in Week 17",
-        "url": "https://www.espn.com/video/clip/_/id/50914130/make-sure-start-demarcco-hellams-week-17",
-        "publishedAt": "2026-12-29T23:25:50Z",
-        "summary": "Cockcroft: Make sure you start DeMarcco Hellams in Week 17",
-        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1229/ss_20261229_182301314_3809783/ss_20261229_182301314_3809783.jpg",
+        "title": "NFL Week 17 latest intel, buzz questions, coaching carousel updates, news, more",
+        "url": "https://www.espn.com/nfl/story/_/id/50909936/week-17-buzz-predictions-coaching-graziano-fowler-2026",
+        "publishedAt": "2026-12-30T16:30:00Z",
+        "summary": "Are things getting messier in Pittsburgh? How many coaching and QB1 changes will we see this offseason? And could we see any playoff race surprises?",
+        "image": "https://a.espncdn.com/photo/2026/1229/r1765379_608x342_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "The Ashton Jeanty fantasy upside in Week 17 vs. Cardinals",
-        "url": "https://www.espn.com/video/clip/_/id/50914114/the-ashton-jeanty-fantasy-upside-week-17-vs-cardinals",
-        "publishedAt": "2026-12-29T23:23:21Z",
-        "summary": "The Ashton Jeanty fantasy upside in Week 17 vs. Cardinals",
-        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1229/ss_20261229_182036377_3809779/ss_20261229_182036377_3809779.jpg",
+        "title": "Jordan Rodgers calls for the Giants to sign his brother Aaron",
+        "url": "https://www.espn.com/video/clip/_/id/50920185/jordan-rodgers-calls-giants-sign-brother-aaron",
+        "publishedAt": "2026-12-30T15:45:50Z",
+        "summary": "Jordan Rodgers calls for the Giants to sign his brother Aaron ",
+        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1230/ss_20261230_103743355_3810764/ss_20261230_103743355_3810764.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Why Cockcroft is encouraging fantasy managers to take the Raiders' defense in Week 17",
-        "url": "https://www.espn.com/video/clip/_/id/50913980/why-cockcroft-encouraging-fantasy-managers-take-raiders-defense-week-17",
-        "publishedAt": "2026-12-29T23:15:03Z",
-        "summary": "Why Cockcroft is encouraging fantasy managers to take the Raiders' defense in Week 17",
-        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1229/ss_20261229_180548543_3809764/ss_20261229_180548543_3809764.jpg",
+        "title": "Jordan Rodgers: Cowboys should hire Kirby Smart as head coach",
+        "url": "https://www.espn.com/video/clip/_/id/50920079/cowboys-hire-kirby-smart-head-coach",
+        "publishedAt": "2026-12-30T15:25:43Z",
+        "summary": "Jordan Rodgers: Cowboys should hire Kirby Smart as head coach",
+        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1230/ss_20261230_101132415_3810750/ss_20261230_101132415_3810750.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Chiefs second-year DE Ashton Gillotte records two sacks, forced fumble vs. 49ers",
-        "url": "https://www.espn.com/nfl/story/_/id/50913760/chiefs-defense-gillotte-stars-sacks-win-49ers",
-        "publishedAt": "2026-12-30T00:45:23Z",
-        "summary": "If Kansas City wants to continue leaning on its defense in the playoffs, Ashton Gillotte will need to continue his stellar play.",
-        "image": "https://a.espncdn.com/photo/2026/1229/r1765425_2_608x342_16-9.jpg",
+        "title": "Does Eli Manning deserve to be in the Hall of Fame?",
+        "url": "https://www.espn.com/video/clip/_/id/50920049/does-eli-manning-deserve-the-hall-fame",
+        "publishedAt": "2026-12-30T15:08:12Z",
+        "summary": "Does Eli Manning deserve to be in the Hall of Fame?",
+        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1230/ss_20261230_100154033_3810747/ss_20261230_100154033_3810747.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Goodell applauds Fins, Bolts playing to win despite No. 1 pick closer with loss",
-        "url": "https://www.espn.com/nfl/story/_/id/50913905/goodell-applauds-dolphins-chargers-trying-win-game",
-        "publishedAt": "2026-12-29T23:47:19Z",
-        "summary": "NFL commissioner Roger Goodell wrote in a memo that \"Week 16 was one of the proudest moments\" of the season for him because of the intensity of the competition.",
-        "image": "https://a.espncdn.com/photo/2026/1021/r1733985_1296x729_16-9.jpg",
+        "title": "Week 17 odds for every game: Bears early favorites over Lions",
+        "url": "https://www.espn.com/espn/betting/story/_/id/50901579/2026-nfl-week-17-schedule-odds-point-spreads-totals",
+        "publishedAt": "2026-12-30T14:22:43Z",
+        "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 17.",
+        "image": "https://a.espncdn.com/photo/2026/1228/r1764997_608x342_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Bears' Ben Johnson calls out Franklin's actions that led to Monangai injury",
-        "url": "https://www.espn.com/nfl/story/_/id/50913686/bears-ben-johnson-addresses-zaire-franklin-post-whistle-actions-injured-kyle-monangai",
-        "publishedAt": "2026-12-30T05:50:00Z",
-        "summary": "Bears coach Ben Johnson, addressing the actions of Packers linebacker Zaire Franklin that led to running back Kyle Monangai's knee injury on Christmas Day, said Tuesday, \"When I turned on the tape, I was not happy with what I saw.\"",
-        "image": "https://a.espncdn.com/photo/2026/1229/r1765409_600x400_3-2.jpg",
+        "title": "Who's most to blame for Vikings' offensive struggles?",
+        "url": "https://www.espn.com/video/clip/_/id/50919824/most-blame-vikings-offensive-struggles",
+        "publishedAt": "2026-12-30T15:44:44Z",
+        "summary": "Who's most to blame for Vikings' offensive struggles?",
+        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1230/ss_20261230_091818858_3810731/ss_20261230_091818858_3810731.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Jacory Croskey-Merritt has given Commanders' run game a needed spark",
-        "url": "https://www.espn.com/nfl/story/_/id/50912702/croskey-merritt-commanders-rush-jags-playoffs-nfc-east",
-        "publishedAt": "2026-12-30T00:14:30Z",
-        "summary": "With a host of receivers down, Jacory Croskey-Merritt and the Washington run game are beginning to step up.",
-        "image": "https://a.espncdn.com/photo/2026/1229/r1765380_608x342_16-9.jpg",
+        "title": "Facts vs. Feelings: Caleb Williams among seven players giving championship vibes",
+        "url": "https://www.espn.com/fantasy/football/story/_/id/50919810/facts-feelings-fantasy-advice-week-17",
+        "publishedAt": "2026-12-30T16:25:10Z",
+        "summary": "Liz Loza provides the facts to guide your feelings as you set the most important lineup of your season.",
+        "image": "https://a.espncdn.com/photo/2026/1230/r1765624_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Miami QB Darian Mensah, a projected top-10 pick, weighing 5th season vs. NFL draft",
-        "url": "https://www.espn.com/college-football/story/_/id/50913354/miami-qb-darian-mensah-undecided-5th-season-vs-nfl-draft",
-        "publishedAt": "2026-12-30T03:34:58Z",
-        "summary": "Miami Hurricanes quarterback Darian Mensah said Tuesday he is still weighing whether to return to the Hurricanes for his fifth collegiate season or leave for the NFL.",
-        "image": "https://a.espncdn.com/photo/2026/1215/r1760509_600x400_3-2.jpg",
+        "title": "Sources: Aaron Rodgers among contingency QBs considered by injury-plagued Giants",
+        "url": "https://www.espn.com/nfl/story/_/id/50919778/source-aaron-rodgers-qbs-considered-giants",
+        "publishedAt": "2026-12-30T15:57:35Z",
+        "summary": "The New York Giants are considering all options in their pursuit to add another quarterback, with Aaron Rodgers among them, a sources told ESPN and NFL Network.",
+        "image": "https://a.espncdn.com/photo/2026/1125/r1751146_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Ian Rapoport: Giants haven't ruled out Jaxson Dart's return for the playoffs",
-        "url": "https://www.espn.com/video/clip/_/id/50913010/giants-ruled-jaxson-dart-return-playoffs",
-        "publishedAt": "2026-12-29T21:55:22Z",
-        "summary": "Ian Rapoport: Giants haven't ruled out Jaxson Dart's return for the playoffs",
-        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1229/ss_20261229_162425775_38096701009/ss_20261229_162425775_38096701009.jpg",
+        "title": "Fantasy football matchup ranks: Burrow, Douglas in good spots; what about Hubbard?",
+        "url": "https://www.espn.com/fantasy/football/story/_/id/50913977/fantasy-football-rankings-start-sit-matchup-qb-rb-wr-te",
+        "publishedAt": "2026-12-30T12:52:23Z",
+        "summary": "The most and least favorable matchups in the NFL for this week's games at the four key fantasy positions.",
+        "image": "https://a.espncdn.com/photo/2026/1229/r1765428_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Source: Former All-Pro LB Matt Milano signs with Bears on practice squad",
-        "url": "https://www.espn.com/nfl/story/_/id/50912996/source-lb-matt-milano-signs-bears-practice-squad",
-        "publishedAt": "2026-12-29T21:41:58Z",
-        "summary": "Former All-Pro linebacker Matt Milano has signed with the Bears on their practice squad, a source told ESPN's Adam Schefter on Tuesday.",
-        "image": "https://a.espncdn.com/photo/2026/0122/r1604341_1296x729_16-9.jpg",
+        "title": "Wildest bets of 2026: Big bets on big games, small bets on long shots made for some big winners (and losers)",
+        "url": "https://www.espn.com/espn/betting/story/_/id/50903752/wildest-bets-2026-longshots-favorites-parlays",
+        "publishedAt": "2026-12-30T12:24:49Z",
+        "summary": "Let's take a look at some of the wildest bets of 2026, from small bets that paid off big and even a few big bets that went awry.",
+        "image": "https://a.espncdn.com/photo/2026/1229/espn_wildest-bets_16x9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "2026 NFL awards tracker: Odds for MVP, Rookie of the Year and more",
-        "url": "https://www.espn.com/espn/betting/story/_/id/48476156/2026-nfl-awards-betting-odds-mvp-rookie-year-offensive-defensive-player-coach",
-        "publishedAt": "2026-12-29T21:33:05Z",
-        "summary": "Who are the favorites to win seasonlong honors? Here are the odds for MVP, Rookie of the Year and more.",
-        "image": "https://a.espncdn.com/photo/2026/1229/r1765359_608x342_16-9.jpg",
+        "title": "Kirk Cousins' 'critical errors' leave Vikings in tough spot",
+        "url": "https://www.espn.com/nfl/story/_/id/50914950/vikings-quarterback-kirk-cousins-turnovers",
+        "publishedAt": "2026-12-30T13:40:56Z",
+        "summary": "Cousins' bad plays at critical times are causing the Vikings to search for answers as the postseason nears.",
+        "image": "https://a.espncdn.com/photo/2026/1230/r1765469_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       }
     ],
     "acme": [
+      {
+        "title": "Packers need a top to bottom rebuild of their offensive line",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-analysis/91710/packers-need-a-top-to-bottom-rebuild-of-their-offensive-line",
+        "publishedAt": "2026-12-30T11:00:00-05:00",
+        "summary": "It’s a foregone conclusion the Packers will be upgrading their offensive line this offseason. But while the top-end of the roster certainly needs work, the Packers also need an injection of talent into the lower ends of their developmental pipeline. The cupboard is currently bare of up-and-coming talent, and there’s a good case to be [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2307327756.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
+      {
+        "title": "Green Bay Packers News: A Matt LaFleur move might shake up NFL offseason",
+        "url": "https://www.acmepackingcompany.com/general/91708/green-bay-packers-news-a-matt-lafleur-move-might-shake-up-nfl-offseason",
+        "publishedAt": "2026-12-30T09:42:03-05:00",
+        "summary": "Moving on from Matt LaFleur may or may not be a good idea. But I don’t think anybody can argue it wouldn’t be a major shakeup in the NFL. I think the idea that LaFleur could walk into a new job without much trouble is essentially true. To a point, a re-tread head coach is [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2310743142.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
       {
         "title": "Packers make 2 roster moves, work out linebackers",
         "url": "https://www.acmepackingcompany.com/green-bay-packers-news/91703/packers-make-2-roster-moves-work-out-linebackers",
@@ -291,24 +309,6 @@
         "publishedAt": "2026-12-28T10:42:46-05:00",
         "summary": "Now that we’re all over the loss to the Chicago Bears (yeah, right), let’s take a look at some of the changes that happened on the Green Bay Packers’ depth chart this week. Some things were expected, like Carrington Valentine subbing in for the injured Brandon Cisse at cornerback, while other adjustments seemingly came out [&#8230;]",
         "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2310188714.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "Is this how the Matt LaFleur era ends?",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-analysis/91653/is-this-how-the-matt-lafleur-era-ends",
-        "publishedAt": "2026-12-27T21:00:57-05:00",
-        "summary": "The Green Bay Packers are not technically eliminated as of this moment, but it would take a lot of luck and, importantly, good play to finish the season, and this team hasn’t had much of either. It’s likely not going to happen. The loss to the Bears was as disappointing as it was predictable. Christian [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2310744425.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "Packers Film Room: Long snapping on kicks in Week 16",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-analysis/91626/packers-film-room-long-snapping-on-kicks-in-week-16",
-        "publishedAt": "2026-12-27T20:38:32-05:00",
-        "summary": "In this space, we look at the Green Bay Packers’ snap-to-hold operation on field goals and extra points. Much like last week, we’ve got another light week. Only 3 plays to look at this week. We look at the long-snapping operation in two main ways: accuracy and timing. We start by looking at the snap [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/09/gettyimages-2188101585.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
         "source": "Acme Packing Company",
         "icon": "ACME"
       }
