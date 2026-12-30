@@ -1,13 +1,22 @@
 {
-  "updatedAt": "2026-12-30T17:06:03.897Z",
+  "updatedAt": "2026-12-30T23:43:06.827Z",
   "sources": {
     "packers": [
       {
-        "title": "Mike's Mid-Week Chat | Dec. 30, 2026",
-        "url": "https://www.packers.com/news/mike-s-mid-week-chat-dec-30-2026",
-        "publishedAt": "Wed, 30 Dec 2026 19:00:00 GMT",
-        "summary": "Editor Mike Spofford will be answering fan questions on Wednesday, Dec. 30, at 1 p.m. CT.",
-        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/fgyr0zb3pqgl178nr7ip.png",
+        "title": "Packers activate EDGE Collin Oliver off injured reserve",
+        "url": "https://www.packers.com/news/packers-activate-edge-collin-oliver-off-injured-reserve-dec-30-2026",
+        "publishedAt": "Wed, 30 Dec 2026 21:00:00 GMT",
+        "summary": "Green Bay places G Aaron Banks on injured reserve, signs LB Curtis Jacobs to the practice squad",
+        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/ywqkwulxthf6nt9dz9df.png",
+        "source": "Packers.com",
+        "icon": "GB"
+      },
+      {
+        "title": "Mike's Mid-Week Chat: How do the Packers attack the Texans?",
+        "url": "https://www.packers.com/news/mike-s-mid-week-chat-how-do-the-packers-attack-the-texans-dec-30-2026",
+        "publishedAt": "Wed, 30 Dec 2026 20:03:41 GMT",
+        "summary": "Editor Mike Spofford answered fan questions in his live chat",
+        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/bmwaknd4ibpfsc9afowc.png",
         "source": "Packers.com",
         "icon": "GB"
       },
@@ -100,128 +109,173 @@
         "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/hs4qutwvrwwk9ohfzw5q.jpg",
         "source": "Packers.com",
         "icon": "GB"
-      },
-      {
-        "title": "Game recap: 5 takeaways from Packers' loss to Bears on Christmas",
-        "url": "https://www.packers.com/news/game-recap-5-takeaways-from-packers-loss-to-bears-on-christmas-week-16-2026",
-        "publishedAt": "Fri, 25 Dec 2026 23:40:00 GMT",
-        "summary": "Self-inflicted wounds were too much to overcome",
-        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/hbr7brh8qlazoxlx6916.png",
-        "source": "Packers.com",
-        "icon": "GB"
       }
     ],
     "espn": [
       {
-        "title": "Why Mad Dog has more questions about about the Bears than the Lions",
-        "url": "https://www.espn.com/video/clip/_/id/50920497/why-mad-dog-more-questions-bears-lions",
-        "publishedAt": "2026-12-30T16:36:12Z",
-        "summary": "Why Mad Dog has more questions about about the Bears than the Lions",
-        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1230/ss_20261230_112923291_3810788693/ss_20261230_112923291_3810788693.jpg",
+        "title": "Zach Ertz disappointed not to set Eagles record at home, frustrated with role",
+        "url": "https://www.espn.com/nfl/story/_/id/50923870/zach-ertz-disappointed-not-set-eagles-record-home",
+        "publishedAt": "2026-12-30T23:22:19Z",
+        "summary": "TE Zach Ertz on Wednesday expressed disappointment about not getting the chance to break the Eagles receptions record at home last week.",
+        "image": "https://a.espncdn.com/photo/2026/1225/r1764071_600x600_1-1.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "NFL Week 17 latest intel, buzz questions, coaching carousel updates, news, more",
-        "url": "https://www.espn.com/nfl/story/_/id/50909936/week-17-buzz-predictions-coaching-graziano-fowler-2026",
-        "publishedAt": "2026-12-30T16:30:00Z",
-        "summary": "Are things getting messier in Pittsburgh? How many coaching and QB1 changes will we see this offseason? And could we see any playoff race surprises?",
-        "image": "https://a.espncdn.com/photo/2026/1229/r1765379_608x342_16-9.jpg",
+        "title": "Saints QB Tyler Shough placed on IR, to remain starter in '27, says Kellen Moore",
+        "url": "https://www.espn.com/nfl/story/_/id/50923654/saints-qb-shough-placed-ir-remain-starter-2027",
+        "publishedAt": "2026-12-30T22:57:40Z",
+        "summary": "The Saints placed QB Tyler Shough on injured reserve Wednesday, ending his season, but head coach Kellen Moore says Shough will remain the team's starter in 2027.",
+        "image": "https://a.espncdn.com/photo/2026/1129/r1753167_600x400_3-2.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Jordan Rodgers calls for the Giants to sign his brother Aaron",
-        "url": "https://www.espn.com/video/clip/_/id/50920185/jordan-rodgers-calls-giants-sign-brother-aaron",
-        "publishedAt": "2026-12-30T15:45:50Z",
-        "summary": "Jordan Rodgers calls for the Giants to sign his brother Aaron ",
-        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1230/ss_20261230_103743355_3810764/ss_20261230_103743355_3810764.jpg",
+        "title": "Why Lions fans are voting for Bears QB Caleb Williams for the Pro Bowl",
+        "url": "https://www.espn.com/nfl/story/_/id/50922344/detroit-lions-fans-vote-caleb-williams-pro-bowl",
+        "publishedAt": "2026-12-30T21:48:23Z",
+        "summary": "Lions fans have a sneaky strategy to make the Bears signal-caller a first-ballot Pro Bowler.",
+        "image": "https://a.espncdn.com/photo/2026/1230/r1765801_608x342_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Jordan Rodgers: Cowboys should hire Kirby Smart as head coach",
-        "url": "https://www.espn.com/video/clip/_/id/50920079/cowboys-hire-kirby-smart-head-coach",
-        "publishedAt": "2026-12-30T15:25:43Z",
-        "summary": "Jordan Rodgers: Cowboys should hire Kirby Smart as head coach",
-        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1230/ss_20261230_101132415_3810750/ss_20261230_101132415_3810750.jpg",
+        "title": "Mike LaFleur backs Monti Ossenfort, but not surprised by Cardinals firing GM",
+        "url": "https://www.espn.com/nfl/story/_/id/50923172/mike-lafleur-unsurprised-cards-firing-gm-monti-ossenfort",
+        "publishedAt": "2026-12-30T21:57:22Z",
+        "summary": "Mike LaFleur said he wasn't surprised when Cardinals GM Monti Ossenfort was fired.",
+        "image": "https://a.espncdn.com/photo/2026/1230/r1765832_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Does Eli Manning deserve to be in the Hall of Fame?",
-        "url": "https://www.espn.com/video/clip/_/id/50920049/does-eli-manning-deserve-the-hall-fame",
-        "publishedAt": "2026-12-30T15:08:12Z",
-        "summary": "Does Eli Manning deserve to be in the Hall of Fame?",
-        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1230/ss_20261230_100154033_3810747/ss_20261230_100154033_3810747.jpg",
+        "title": "Panthers' Ickey Ekwonu to make season debut at left guard",
+        "url": "https://www.espn.com/nfl/story/_/id/50923143/panthers-ickey-ekwonu-make-season-debut-left-guard",
+        "publishedAt": "2026-12-30T22:35:37Z",
+        "summary": "Longtime Panthers left tackle Ickey Ekwonu will make his 2026 regular-season debut at a new position against the Seahawks on Sunday.",
+        "image": "https://a.espncdn.com/photo/2025/0827/r1537603_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Week 17 odds for every game: Bears early favorites over Lions",
-        "url": "https://www.espn.com/espn/betting/story/_/id/50901579/2026-nfl-week-17-schedule-odds-point-spreads-totals",
-        "publishedAt": "2026-12-30T14:22:43Z",
-        "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 17.",
-        "image": "https://a.espncdn.com/photo/2026/1228/r1764997_608x342_16-9.jpg",
+        "title": "Cowboys WR George Pickens fined $100K for violating NFL's media policy",
+        "url": "https://www.espn.com/nfl/story/_/id/50922942/cowboys-wr-pickens-fined-100k-violating-nfl-media-policy",
+        "publishedAt": "2026-12-30T22:01:21Z",
+        "summary": "The NFL has fined Cowboys wide receiver George Pickens $100,000 for failing to adhere to the league's media policy.",
+        "image": "https://a.espncdn.com/photo/2026/1108/r1742981_600x400_3-2.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Who's most to blame for Vikings' offensive struggles?",
-        "url": "https://www.espn.com/video/clip/_/id/50919824/most-blame-vikings-offensive-struggles",
-        "publishedAt": "2026-12-30T15:44:44Z",
-        "summary": "Who's most to blame for Vikings' offensive struggles?",
-        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1230/ss_20261230_091818858_3810731/ss_20261230_091818858_3810731.jpg",
+        "title": "Rams' Stetson Bennett suspended by NFL for two games for PED policy violation",
+        "url": "https://www.espn.com/nfl/story/_/id/50922646/rams-qb-stetson-bennett-suspended-two-games-nfl",
+        "publishedAt": "2026-12-30T21:23:03Z",
+        "summary": "Rams quarterback Stetson Bennett IV has been suspended for the final two games of the season for violating the NFL's performance-enhancing substances policy.",
+        "image": "https://a.espncdn.com/photo/2026/1230/r1765806_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Facts vs. Feelings: Caleb Williams among seven players giving championship vibes",
-        "url": "https://www.espn.com/fantasy/football/story/_/id/50919810/facts-feelings-fantasy-advice-week-17",
-        "publishedAt": "2026-12-30T16:25:10Z",
-        "summary": "Liz Loza provides the facts to guide your feelings as you set the most important lineup of your season.",
-        "image": "https://a.espncdn.com/photo/2026/1230/r1765624_1296x729_16-9.jpg",
+        "title": "2027 NFL Pro Bowl: Where to watch roster selection show",
+        "url": "https://www.espn.com/nfl/story/_/id/50921870/2027-nfl-pro-bowl-where-watch-roster-selection-show",
+        "publishedAt": "2026-12-30T21:43:20Z",
+        "summary": "The NFL is set to unveil the selections for this season's Pro Bowl team.",
+        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1228/ss_20261228_213446933_38089661307/ss_20261228_213446933_38089661307.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Sources: Aaron Rodgers among contingency QBs considered by injury-plagued Giants",
-        "url": "https://www.espn.com/nfl/story/_/id/50919778/source-aaron-rodgers-qbs-considered-giants",
-        "publishedAt": "2026-12-30T15:57:35Z",
-        "summary": "The New York Giants are considering all options in their pursuit to add another quarterback, with Aaron Rodgers among them, a sources told ESPN and NFL Network.",
-        "image": "https://a.espncdn.com/photo/2026/1125/r1751146_1296x729_16-9.jpg",
+        "title": "Should Jets start Cade Klubnik if Geno Smith is healthy?",
+        "url": "https://www.espn.com/video/clip/_/id/50922378/should-jets-start-cade-klubnik-geno-smith-healthy",
+        "publishedAt": "2026-12-30T20:45:46Z",
+        "summary": "Should Jets start Cade Klubnik if Geno Smith is healthy?",
+        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1230/ss_20261230_153718871_3811022/ss_20261230_153718871_3811022.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Fantasy football matchup ranks: Burrow, Douglas in good spots; what about Hubbard?",
-        "url": "https://www.espn.com/fantasy/football/story/_/id/50913977/fantasy-football-rankings-start-sit-matchup-qb-rb-wr-te",
-        "publishedAt": "2026-12-30T12:52:23Z",
-        "summary": "The most and least favorable matchups in the NFL for this week's games at the four key fantasy positions.",
-        "image": "https://a.espncdn.com/photo/2026/1229/r1765428_1296x729_16-9.jpg",
+        "title": "Packers' Zaire Franklin fined by NFL, not suspended for Kyle Monangai leg grab",
+        "url": "https://www.espn.com/nfl/story/_/id/50922210/zaire-franklin-fined-not-suspended-kyle-monangai-grab",
+        "publishedAt": "2026-12-30T20:33:16Z",
+        "summary": "The NFL has fined Zaire Franklin but will not suspend the Packers LB for grabbing the leg of Bears RB Kyle Monangai on Christmas Day.",
+        "image": "https://a.espncdn.com/photo/2026/1228/r1765087_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Wildest bets of 2026: Big bets on big games, small bets on long shots made for some big winners (and losers)",
-        "url": "https://www.espn.com/espn/betting/story/_/id/50903752/wildest-bets-2026-longshots-favorites-parlays",
-        "publishedAt": "2026-12-30T12:24:49Z",
-        "summary": "Let's take a look at some of the wildest bets of 2026, from small bets that paid off big and even a few big bets that went awry.",
-        "image": "https://a.espncdn.com/photo/2026/1229/espn_wildest-bets_16x9.jpg",
+        "title": "A New Year's Eve AFC North clincher on the line as the Bengals host the Ravens",
+        "url": "http://www.espn.com/nfl/preview?gameId=401873156",
+        "publishedAt": "2026-12-30T20:14:33Z",
+        "summary": "Everything is set up for the Bengals to make it one of the best New Year's Eve celebrations in the city of Cincinnati's history on Thursday night.",
+        "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873156.png?templateId=espn.applewatch.awayhome.1",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Kirk Cousins' 'critical errors' leave Vikings in tough spot",
-        "url": "https://www.espn.com/nfl/story/_/id/50914950/vikings-quarterback-kirk-cousins-turnovers",
-        "publishedAt": "2026-12-30T13:40:56Z",
-        "summary": "Cousins' bad plays at critical times are causing the Vikings to search for answers as the postseason nears.",
-        "image": "https://a.espncdn.com/photo/2026/1230/r1765469_1296x729_16-9.jpg",
+        "title": "Bengals RB Chase Brown set to return for potential AFC North clincher vs. Ravens",
+        "url": "https://www.espn.com/nfl/story/_/id/50922126/bengals-rb-chase-brown-set-return-vs-ravens",
+        "publishedAt": "2026-12-30T20:48:02Z",
+        "summary": "Bengals running back Chase Brown doesn't have an injury status for Thursday night's game against the Ravens and is set to return.",
+        "image": "https://a.espncdn.com/photo/2026/1222/r1763386_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       }
     ],
     "acme": [
+      {
+        "title": "Aaron Banks rivals Joe Johnson as worst free agent signing in Packers history",
+        "url": "https://www.acmepackingcompany.com/general/91728/aaron-banks-rivals-joe-johnson-as-worst-free-agent-signing-in-packers-history",
+        "publishedAt": "2026-12-30T17:11:00-05:00",
+        "summary": "The Aaron Banks era in Green Bay is probably over. Moved to injured reserve earlier today, it’s hard to imagine Banks coming back to the Packers in 2027. The Packers re-worked his contract last offseason, meaning it’ll actually be slightly more expensive to cut him than keep him, but let’s be real: that ship has [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2308751875.jpg?quality=90&#038;strip=all&#038;crop=0,3.8402943795997,100,88.083016922139",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
+      {
+        "title": "Packers place Aaron Banks on IR, activate Collin Oliver",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-news/91726/packers-place-aaron-banks-on-ir-activate-collin-oliver",
+        "publishedAt": "2026-12-30T16:18:44-05:00",
+        "summary": "The Green Bay Packers have shut down offensive lineman Aaron Banks moving forward. Banks, who came in as an injury replacement for Kevin Zeitler against the Chicago Bears, likely played his final snaps for the Packers last weekend. Banks is scheduled to carry a $25.4 million cap hit in 2027 (up from $9.1 million in [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2302893778.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
+      {
+        "title": "Packers Discussion: Do you have any draft crushes yet?",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-discussion/91723/packers-discussion-do-you-have-any-draft-crushes-yet",
+        "publishedAt": "2026-12-30T16:08:08-05:00",
+        "summary": "With the Green Bay Packers having about a five-ish percent chance to make the postseason for the 2026 season, I know at least a couple of you have already turned your attention to the upcoming offseason. With the college football playoff quarterfinal games coming up this week, I wanted to ask if any of you [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2306548548.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
+      {
+        "title": "The Athletic posts a list of NFL players’ favorite coaches",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-news/91719/the-athletic-posts-a-list-of-nfl-players-favorite-coaches",
+        "publishedAt": "2026-12-30T15:58:01-05:00",
+        "summary": "Obviously, Green Bay Packers head coach Matt LaFleur is an absolute lightning rod right now. Only adding fuel to the fire will be this new poll that The Athletic has run. Mike Jones had 79 players vote on which coaches they’d rather play for than their own head coach, which presented some results that leave [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2312283391.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
+      {
+        "title": "Packers LB Zaire Franklin fined for unsportsmanlike conduct",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-news/91716/packers-lb-zaire-franklin-fined-for-unsportsmanlike-conduct",
+        "publishedAt": "2026-12-30T15:36:01-05:00",
+        "summary": "As expected, Green Bay Packers linebacker Zaire Franklin was not suspended for his incident with Chicago Bears running back Kyle Monangai, which left Monangai with an MCL sprain, but Franklin was fined by the NFL on Wednesday for his actions. In total, Franklin will be fined $17,911 for “unsportsmanlike conduct.” For perspective, Franklin has a [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2311900365.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
+      {
+        "title": "Matt LaFleur will “take same approach” to fix Packers’ problems",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-analysis/91713/matt-lafleur-will-take-same-approach-to-fix-packers-problems",
+        "publishedAt": "2026-12-30T14:00:00-05:00",
+        "summary": "Matt LaFleur wanted the 2026 Packers to finish better. After the meltdown that was the end of the 2025 season, it would have been hard to reach any other conclusion. 16 weeks into the 2026 season, it’s hard to argue they’ve met that goal. LaFleur admitted as much during his press conference on Tuesday. Despite [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2310744129.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,79.992500410134",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
       {
         "title": "Packers need a top to bottom rebuild of their offensive line",
         "url": "https://www.acmepackingcompany.com/green-bay-packers-analysis/91710/packers-need-a-top-to-bottom-rebuild-of-their-offensive-line",
@@ -255,60 +309,6 @@
         "publishedAt": "2026-12-29T17:33:04-05:00",
         "summary": "The Green Bay Packers lost on Christmas Day to the Chicago Bears, a game that feels like an eternity ago. In case you don’t recall, Green Bay lost that game despite looking like the better team, but once again got in their own way. Bad penalties that extended drives, an offensive line that couldn’t get [&#8230;]",
         "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2310745203.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "Packers vs. Texans odds: Opening lines for Week 17 matchup",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-odds/91492/packers-vs-texans-odds-week-17-opening-lines-point-spread-total",
-        "publishedAt": "2026-12-29T16:42:51-05:00",
-        "summary": "Well, this certainly looked like an exciting matchup before the 2026 regular season began. The Green Bay Packers and the Houston Texans meet on Monday Night Football in Week 17, and after both teams made the playoffs a year ago, it seemed that this could be a great game to put on national television late [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2180078120.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "Green Bay Packers News: Matt LaFleur debate intensifies",
-        "url": "https://www.acmepackingcompany.com/general/91687/green-bay-packers-news-matt-lafleur-debate-intensifies",
-        "publishedAt": "2026-12-29T10:36:53-05:00",
-        "summary": "Let’s welcome the national media to the Matt LaFleur debate. It’s plenty crowded, since most of us have been here for a while. A good portion of the participants showed up late last season, but there’s no small number of people who have been banging the drum for moving on from LaFleur since at least [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2310745459.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,81.614165846341",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "Report: Zaire Franklin is not expected to be suspended vs. Texans",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-news/91675/report-zaire-franklin-is-not-expected-to-be-suspended-vs-texans",
-        "publishedAt": "2026-12-28T18:13:09-05:00",
-        "summary": "ESPN/NFL Network’s Adam Schefter is reporting on Monday that Green Bay Packers linebacker Zaire Franklin is not expected to be suspended by the NFL for a situation late in the fourth quarter against the Chicago Bears in which Franklin held onto Bears running back Kyle Monangai’s leg, leading to a knee injury to the back. [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2311705917.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "Packers Injuries: Updates on Kevin Zeitler, Brandon Cisse",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-news/91673/packers-injuries-updates-on-kevin-zeitler-brandon-cisse",
-        "publishedAt": "2026-12-28T17:26:27-05:00",
-        "summary": "On Monday, Green Bay Packers head coach Matt LaFleur spoke to the press for the first time since his post-game presser following the team’s loss to the Chicago Bears. He gave us updates on two players’ injuries: guard Kevin Zeitler and cornerback Brandon Cisse. On the topic of Zeitler, LaFleur said the guard is “50-50” [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2307327968.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "Packers Discussion: Would you keep Matt LaFleur in 2027?",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-discussion/91670/packers-discussion-would-you-keep-matt-lafleur-in-2027",
-        "publishedAt": "2026-12-28T16:50:23-05:00",
-        "summary": "There’s been a lot of speculation on both sides of this one. For the second straight year, the local beat seems to be pushing that the Green Bay Packers need to make a change at head coach — while the national media generally laughs off the idea of letting head coach Matt LaFleur go. Today, [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2310743142.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "Packers Snap Counts: Micah Parsons is still on a pitch count",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-depth-chart/91665/packers-snap-counts-micah-parsons-is-still-on-a-pitch-count",
-        "publishedAt": "2026-12-28T10:42:46-05:00",
-        "summary": "Now that we’re all over the loss to the Chicago Bears (yeah, right), let’s take a look at some of the changes that happened on the Green Bay Packers’ depth chart this week. Some things were expected, like Carrington Valentine subbing in for the injured Brandon Cisse at cornerback, while other adjustments seemingly came out [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2310188714.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
         "source": "Acme Packing Company",
         "icon": "ACME"
       }
