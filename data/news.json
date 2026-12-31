@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-30T23:43:06.827Z",
+  "updatedAt": "2026-12-31T06:41:38.921Z",
   "sources": {
     "packers": [
+      {
+        "title": "Packers S Xavier McKinney named to 2027 Pro Bowl team",
+        "url": "https://www.packers.com/news/packers-s-xavier-mckinney-named-to-2027-pro-bowl-team",
+        "publishedAt": "Thu, 31 Dec 2026 03:01:00 GMT",
+        "summary": "It’s his second time as NFC selection",
+        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/qg8h4iab0spunoaeftq6.png",
+        "source": "Packers.com",
+        "icon": "GB"
+      },
+      {
+        "title": "S Xavier McKinney named to Pro Bowl",
+        "url": "https://www.packers.com/news/s-xavier-mckinney-named-to-the-pro-bowl-2027",
+        "publishedAt": "Thu, 31 Dec 2026 03:00:00 GMT",
+        "summary": "McKinney earns second Pro Bowl selection of his career",
+        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/mp5iivs2nqhlqfb5xkhv.png",
+        "source": "Packers.com",
+        "icon": "GB"
+      },
       {
         "title": "Packers activate EDGE Collin Oliver off injured reserve",
         "url": "https://www.packers.com/news/packers-activate-edge-collin-oliver-off-injured-reserve-dec-30-2026",
@@ -91,32 +109,95 @@
         "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/gzdxvhkwg4tkhdxwoim5.png",
         "source": "Packers.com",
         "icon": "GB"
-      },
-      {
-        "title": "Inbox: The Bears controlled the line of scrimmage",
-        "url": "https://www.packers.com/news/inbox-the-bears-controlled-the-line-of-scrimmage-dec-28-2026",
-        "publishedAt": "Mon, 28 Dec 2026 14:30:00 GMT",
-        "summary": "That’s why the predictor models put Green Bay’s percentages so low",
-        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/mfegbz4dsx8akji0a4qb.jpg",
-        "source": "Packers.com",
-        "icon": "GB"
-      },
-      {
-        "title": "Inbox: Nobody's been immune from a costly mistake",
-        "url": "https://www.packers.com/news/inbox-nobody-s-been-immune-from-a-costly-mistake-dec-26-2026",
-        "publishedAt": "Sat, 26 Dec 2026 14:00:00 GMT",
-        "summary": "All that left a lotta points out there",
-        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/hs4qutwvrwwk9ohfzw5q.jpg",
-        "source": "Packers.com",
-        "icon": "GB"
       }
     ],
     "espn": [
       {
+        "title": "How Caleb Williams' Pro Bowl nod could benefit Lions, complicate Bears' cap",
+        "url": "https://www.espn.com/nfl/story/_/id/50922344/detroit-lions-fans-vote-caleb-williams-pro-bowl",
+        "publishedAt": "2026-12-31T05:05:37Z",
+        "summary": "The Bears quarterback's Pro Bowl nod could have costly implications for Chicago's future salary cap -- just as Detroit fans had hoped.",
+        "image": "https://a.espncdn.com/photo/2026/1230/r1765801_608x342_16-9.jpg",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
+        "title": "Dion Dawkins says being selected for sixth consecutive Pro Bowl an 'honor'",
+        "url": "https://www.espn.com/video/clip/_/id/50926177/dion-dawkins-says-being-selected-sixth-consecutive-pro-bowl-honor",
+        "publishedAt": "2026-12-31T03:29:31Z",
+        "summary": "Dion Dawkins says being selected for sixth consecutive Pro Bowl an 'honor'",
+        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1230/ss_20261230_222221627_3811840/ss_20261230_222221627_3811840.jpg",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
+        "title": "2027 Pro Bowl contract incentives: Who will cash in?",
+        "url": "https://www.espn.com/nfl/story/_/id/50922319/2027-nfl-pro-bowl-contract-incentives-cash-in",
+        "publishedAt": "2026-12-31T03:42:50Z",
+        "summary": "ESPN examined the contracts of every Pro Bowl player this season to determine the players who will benefit from being named to the initial roster.",
+        "image": "https://a.espncdn.com/photo/2026/1230/r1765837_608x342_16-9.jpg",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
+        "title": "2027 Pro Bowl rosters for AFC, NFC: Which of the NFL's top players made it?",
+        "url": "https://www.espn.com/nfl/story/_/id/50912722/2027-nfl-pro-bowl-rosters-afc-nfc-top-players",
+        "publishedAt": "2026-12-31T04:07:14Z",
+        "summary": "One team had 10 selections while 7 didn't have any. Here are the picks, including one rookie, and one \"did you know\" nugget for each team.",
+        "image": "https://a.espncdn.com/photo/2026/1228/nfl_probowl_rosters_5x2.jpg",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
+        "title": "49ers lead NFL with 10 Pro Bowl picks; Panthers among seven teams shut out",
+        "url": "https://www.espn.com/nfl/story/_/id/50925986/49ers-lead-nfl-10-pro-bowl-picks-bengals-land-seven",
+        "publishedAt": "2026-12-31T03:43:50Z",
+        "summary": "Nine of the 49ers' NFL-high 10 Pro Bowl selections were named NFC starters, while seven teams didn't have a player make the rosters, including the Panthers and Patriots.",
+        "image": "https://a.espncdn.com/photo/2025/1209/r1587400_600x400_3-2.jpg",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
+        "title": "2027 Pro Bowl roster snubs: 16 NFL players who should, could or would be in",
+        "url": "https://www.espn.com/nfl/story/_/id/50915524/2027-nfl-pro-bowl-roster-snubs-misses-prescott-styles-hubbard",
+        "publishedAt": "2026-12-31T03:17:21Z",
+        "summary": "Should Dak Prescott be a Pro Bowler? Do Sonny Styles, Khalil Shakir and Chuba Hubbard have cases? We picked all-star snubs after rosters were announced.",
+        "image": "https://a.espncdn.com/photo/2026/1230/r1765783_608x342_16-9.jpg",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
+        "title": "Dak Prescott ends speculation about future: 'I'm a Cowboy'",
+        "url": "https://www.espn.com/nfl/story/_/id/50925593/cowboy",
+        "publishedAt": "2026-12-31T02:33:11Z",
+        "summary": "Cowboys quarterback Dak Prescott ended any speculation about where he wants to spend his future by telling the Dallas Morning News that he isn't leaving Dallas.",
+        "image": "https://a.espncdn.com/photo/2026/1221/r1762692_600x400_3-2.jpg",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
+        "title": "Giants' John Harbaugh: No tension with Cam Skattebo, who will be used 'a ton'",
+        "url": "https://www.espn.com/nfl/story/_/id/50924807/giants-john-harbaugh-says-no-tension-cam-skattebo",
+        "publishedAt": "2026-12-31T04:02:57Z",
+        "summary": "Cam Skattebo will be the Giants' starting running back Sunday despite comments he made to coach John Harbaugh on the sideline vs. the Lions.",
+        "image": "https://a.espncdn.com/photo/2026/1231/r1765902_600x600_1-1.jpg",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
+        "title": "Lions' Jahmyr Gibbs (hip) off injury report, on track for showdown with Bears",
+        "url": "https://www.espn.com/nfl/story/_/id/50924521/lions-jahmyr-gibbs-track-nfc-north-showdown-vs-bears",
+        "publishedAt": "2026-12-31T00:53:18Z",
+        "summary": "Lions RB Jahmyr Gibbs, who said he had a \"little bone bruise\" on his hip, is on track to play in Sunday's NFC North title showdown with the Bears.",
+        "image": "https://a.espncdn.com/photo/2026/1217/r1761370_600x400_3-2.jpg",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
         "title": "Zach Ertz disappointed not to set Eagles record at home, frustrated with role",
         "url": "https://www.espn.com/nfl/story/_/id/50923870/zach-ertz-disappointed-not-set-eagles-record-home",
-        "publishedAt": "2026-12-30T23:22:19Z",
-        "summary": "TE Zach Ertz on Wednesday expressed disappointment about not getting the chance to break the Eagles receptions record at home last week.",
+        "publishedAt": "2026-12-30T23:53:42Z",
+        "summary": "Tight end Zach Ertz on Wednesday expressed disappointment about not getting the chance to break the Eagles receptions record at home last week.",
         "image": "https://a.espncdn.com/photo/2026/1225/r1764071_600x600_1-1.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
@@ -131,15 +212,6 @@
         "icon": "ESPN"
       },
       {
-        "title": "Why Lions fans are voting for Bears QB Caleb Williams for the Pro Bowl",
-        "url": "https://www.espn.com/nfl/story/_/id/50922344/detroit-lions-fans-vote-caleb-williams-pro-bowl",
-        "publishedAt": "2026-12-30T21:48:23Z",
-        "summary": "Lions fans have a sneaky strategy to make the Bears signal-caller a first-ballot Pro Bowler.",
-        "image": "https://a.espncdn.com/photo/2026/1230/r1765801_608x342_16-9.jpg",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
-      },
-      {
         "title": "Mike LaFleur backs Monti Ossenfort, but not surprised by Cardinals firing GM",
         "url": "https://www.espn.com/nfl/story/_/id/50923172/mike-lafleur-unsurprised-cards-firing-gm-monti-ossenfort",
         "publishedAt": "2026-12-30T21:57:22Z",
@@ -147,81 +219,18 @@
         "image": "https://a.espncdn.com/photo/2026/1230/r1765832_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
-      },
-      {
-        "title": "Panthers' Ickey Ekwonu to make season debut at left guard",
-        "url": "https://www.espn.com/nfl/story/_/id/50923143/panthers-ickey-ekwonu-make-season-debut-left-guard",
-        "publishedAt": "2026-12-30T22:35:37Z",
-        "summary": "Longtime Panthers left tackle Ickey Ekwonu will make his 2026 regular-season debut at a new position against the Seahawks on Sunday.",
-        "image": "https://a.espncdn.com/photo/2025/0827/r1537603_1296x729_16-9.jpg",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
-      },
-      {
-        "title": "Cowboys WR George Pickens fined $100K for violating NFL's media policy",
-        "url": "https://www.espn.com/nfl/story/_/id/50922942/cowboys-wr-pickens-fined-100k-violating-nfl-media-policy",
-        "publishedAt": "2026-12-30T22:01:21Z",
-        "summary": "The NFL has fined Cowboys wide receiver George Pickens $100,000 for failing to adhere to the league's media policy.",
-        "image": "https://a.espncdn.com/photo/2026/1108/r1742981_600x400_3-2.jpg",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
-      },
-      {
-        "title": "Rams' Stetson Bennett suspended by NFL for two games for PED policy violation",
-        "url": "https://www.espn.com/nfl/story/_/id/50922646/rams-qb-stetson-bennett-suspended-two-games-nfl",
-        "publishedAt": "2026-12-30T21:23:03Z",
-        "summary": "Rams quarterback Stetson Bennett IV has been suspended for the final two games of the season for violating the NFL's performance-enhancing substances policy.",
-        "image": "https://a.espncdn.com/photo/2026/1230/r1765806_1296x729_16-9.jpg",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
-      },
-      {
-        "title": "2027 NFL Pro Bowl: Where to watch roster selection show",
-        "url": "https://www.espn.com/nfl/story/_/id/50921870/2027-nfl-pro-bowl-where-watch-roster-selection-show",
-        "publishedAt": "2026-12-30T21:43:20Z",
-        "summary": "The NFL is set to unveil the selections for this season's Pro Bowl team.",
-        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1228/ss_20261228_213446933_38089661307/ss_20261228_213446933_38089661307.jpg",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
-      },
-      {
-        "title": "Should Jets start Cade Klubnik if Geno Smith is healthy?",
-        "url": "https://www.espn.com/video/clip/_/id/50922378/should-jets-start-cade-klubnik-geno-smith-healthy",
-        "publishedAt": "2026-12-30T20:45:46Z",
-        "summary": "Should Jets start Cade Klubnik if Geno Smith is healthy?",
-        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1230/ss_20261230_153718871_3811022/ss_20261230_153718871_3811022.jpg",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
-      },
-      {
-        "title": "Packers' Zaire Franklin fined by NFL, not suspended for Kyle Monangai leg grab",
-        "url": "https://www.espn.com/nfl/story/_/id/50922210/zaire-franklin-fined-not-suspended-kyle-monangai-grab",
-        "publishedAt": "2026-12-30T20:33:16Z",
-        "summary": "The NFL has fined Zaire Franklin but will not suspend the Packers LB for grabbing the leg of Bears RB Kyle Monangai on Christmas Day.",
-        "image": "https://a.espncdn.com/photo/2026/1228/r1765087_1296x729_16-9.jpg",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
-      },
-      {
-        "title": "A New Year's Eve AFC North clincher on the line as the Bengals host the Ravens",
-        "url": "http://www.espn.com/nfl/preview?gameId=401873156",
-        "publishedAt": "2026-12-30T20:14:33Z",
-        "summary": "Everything is set up for the Bengals to make it one of the best New Year's Eve celebrations in the city of Cincinnati's history on Thursday night.",
-        "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873156.png?templateId=espn.applewatch.awayhome.1",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
-      },
-      {
-        "title": "Bengals RB Chase Brown set to return for potential AFC North clincher vs. Ravens",
-        "url": "https://www.espn.com/nfl/story/_/id/50922126/bengals-rb-chase-brown-set-return-vs-ravens",
-        "publishedAt": "2026-12-30T20:48:02Z",
-        "summary": "Bengals running back Chase Brown doesn't have an injury status for Thursday night's game against the Ravens and is set to return.",
-        "image": "https://a.espncdn.com/photo/2026/1222/r1763386_1296x729_16-9.jpg",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
       }
     ],
     "acme": [
+      {
+        "title": "Xavier McKinney is the Packers’ lone Pro Bowler for 2026",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-news/91736/xavier-mckinney-is-the-packers-lone-pro-bowler-for-2026",
+        "publishedAt": "2026-12-30T22:30:47-05:00",
+        "summary": "Green Bay Packers safety Xavier McKinney is the team’s only player who was named a Pro Bowl player for the 2026 season. No, there won’t be a Pro Bowl, but for whatever reason, the NFL still named teams — by conference — this season. For what it’s worth, McKinney was the only free safety to [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2310216661.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
       {
         "title": "Aaron Banks rivals Joe Johnson as worst free agent signing in Packers history",
         "url": "https://www.acmepackingcompany.com/general/91728/aaron-banks-rivals-joe-johnson-as-worst-free-agent-signing-in-packers-history",
@@ -300,15 +309,6 @@
         "publishedAt": "2026-12-29T17:44:06-05:00",
         "summary": "On Tuesday, the Green Bay Packers announced the release of linebacker Mohamoud Diabate, whom the team signed to the practice squad earlier this month. Without Diabate, the Packers are left without an off-ball linebacker on the practice squad. As a corresponding roster move, Green Bay filled the vacancy that Diabate left by signing cornerback Zelmar [&#8230;]",
         "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2287642045.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "Week 17 Power Rankings: Welp, Now What?",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-power-rankings/91692/week-17-power-rankings-welp-now-what",
-        "publishedAt": "2026-12-29T17:33:04-05:00",
-        "summary": "The Green Bay Packers lost on Christmas Day to the Chicago Bears, a game that feels like an eternity ago. In case you don’t recall, Green Bay lost that game despite looking like the better team, but once again got in their own way. Bad penalties that extended drives, an offensive line that couldn’t get [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2310745203.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
         "source": "Acme Packing Company",
         "icon": "ACME"
       }
