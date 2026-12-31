@@ -1,7 +1,43 @@
 {
-  "updatedAt": "2026-12-31T17:17:57.697Z",
+  "updatedAt": "2026-12-31T23:41:45.905Z",
   "sources": {
     "packers": [
+      {
+        "title": "Packers' other strong Pro Bowl candidates got aced out",
+        "url": "https://www.packers.com/news/packers-other-strong-pro-bowl-candidates-got-aced-out-dec-31-2026",
+        "publishedAt": "Thu, 31 Dec 2026 22:41:10 GMT",
+        "summary": "Three compelling cases unfortunately weren’t recognized",
+        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/lm8bxxt4vy3edio6o6mg.png",
+        "source": "Packers.com",
+        "icon": "GB"
+      },
+      {
+        "title": "Packers-Texans Injury Report | Dec. 31, 2026",
+        "url": "https://www.packers.com/news/packers-texans-injury-report-dec-31-2026",
+        "publishedAt": "Thu, 31 Dec 2026 22:02:52 GMT",
+        "summary": "",
+        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/yolywragg0gcdnszsa5m.png",
+        "source": "Packers.com",
+        "icon": "GB"
+      },
+      {
+        "title": "Lambeau Field ready for Packers-Texans game Monday",
+        "url": "https://www.packers.com/news/lambeau-field-ready-for-packers-texans-game-monday-week-17-2026-season",
+        "publishedAt": "Thu, 31 Dec 2026 21:39:54 GMT",
+        "summary": "Game to highlight the NFL’s Play 60 initiative and Packers football outreach efforts",
+        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/svujrh9dfmuselytwd6e.png",
+        "source": "Packers.com",
+        "icon": "GB"
+      },
+      {
+        "title": "Packers welcoming John Michels, Sean Jones as featured alumni this week",
+        "url": "https://www.packers.com/news/packers-welcoming-john-michels-sean-jones-as-featured-alumni-this-week-17-2026-season",
+        "publishedAt": "Thu, 31 Dec 2026 21:30:00 GMT",
+        "summary": "Former players to greet fans near Lambeau Field on Sunday and Monday",
+        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/nmxnomg5ulimgxtei6uq.png",
+        "source": "Packers.com",
+        "icon": "GB"
+      },
       {
         "title": "Inbox: That's how you grow as a football team",
         "url": "https://www.packers.com/news/inbox-that-s-how-you-grow-as-a-football-team-dec-31-2026",
@@ -73,155 +109,155 @@
         "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/v1798580147/packers/twffssz48kvxyhtctirm.png",
         "source": "Packers.com",
         "icon": "GB"
-      },
-      {
-        "title": "Packers announce roster moves | Dec. 29, 2026",
-        "url": "https://www.packers.com/news/packers-announce-roster-moves-dec-29-2026",
-        "publishedAt": "Tue, 29 Dec 2026 21:21:35 GMT",
-        "summary": "CB Zelmar Vedder signed to the practice squad, LB Mohamoud Diabate released from the practice squad",
-        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/splcpbl1ihe98vzudgqi.png",
-        "source": "Packers.com",
-        "icon": "GB"
-      },
-      {
-        "title": "Packers face Texans in primetime",
-        "url": "https://www.packers.com/news/packers-face-the-texans-in-primetime-2026-season",
-        "publishedAt": "Tue, 29 Dec 2026 21:09:25 GMT",
-        "summary": "First MNF meeting between the Texans and Packers",
-        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/tk2n51fbthiwabzlxurp.png",
-        "source": "Packers.com",
-        "icon": "GB"
-      },
-      {
-        "title": "Inbox: Hopefully, a wick of hope finds oxygen",
-        "url": "https://www.packers.com/news/inbox-hopefully-a-wick-of-hope-finds-oxygen-dec-29-2026",
-        "publishedAt": "Tue, 29 Dec 2026 14:30:00 GMT",
-        "summary": "In Green Bay, you have to win and constantly strive for more",
-        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/shzwcfqqnr0z94yvqngy.jpg",
-        "source": "Packers.com",
-        "icon": "GB"
-      },
-      {
-        "title": "Green Bay Packers and WIAA announce Wisconsin High School Football Officiating Crew of the Year",
-        "url": "https://www.packers.com/news/green-bay-packers-and-wiaa-announce-wisconsin-high-school-football-officiating-crew-of-the-year-2026",
-        "publishedAt": "Tue, 29 Dec 2026 13:00:00 GMT",
-        "summary": "Gould, Neds, Shaw, Thomas and Williams recognized as Wisconsin’s high school football officials of the year",
-        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/zfhqtywlvvarwmcdxth9.png",
-        "source": "Packers.com",
-        "icon": "GB"
       }
     ],
     "espn": [
       {
-        "title": "Pressure on the Chargers as winless home season looms vs the playoff-seeking Chiefs",
-        "url": "http://www.espn.com/nfl/preview?gameId=401873158",
-        "publishedAt": "2026-12-31T16:40:33Z",
-        "summary": "— The pressure is on the Los Angeles Chargers in their final home game of the season. Long out of the playoff picture, they'll be trying to avoid an...",
-        "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873158.png?templateId=espn.applewatch.awayhome.1",
+        "title": "Dressed for the occasion: Joe Burrow leads best NFL arrivals of Week 17",
+        "url": "https://www.espn.com/nfl/story/_/id/50932950/nfl-fashion-arrivals-week-17",
+        "publishedAt": "2026-12-31T23:30:55Z",
+        "summary": "NFL players set the tone in Week 17 by arriving in style.",
+        "image": "https://a.espncdn.com/photo/2026/1231/r1766105_608x342_16-9.png",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Why David Dennis Jr. wants to see Dak on another team besides Cowboys",
-        "url": "https://www.espn.com/video/clip/_/id/50930123/why-david-dennis-jr-wants-see-dak-another-team-besides-cowboys",
-        "publishedAt": "2026-12-31T16:21:26Z",
-        "summary": "Why David Dennis Jr. wants to see Dak on another team besides Cowboys",
-        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1231/ss_20261231_111423320_3812208/ss_20261231_111423320_3812208.jpg",
+        "title": "Steelers' playoff hopes rest on rookie QB Drew Allar starting with trip to Tennessee",
+        "url": "http://www.espn.com/nfl/preview?gameId=401873166",
+        "publishedAt": "2026-12-31T23:01:34Z",
+        "summary": "— Pittsburgh coach Mike McCarthy is putting the Steelers' playoff hopes in the hands of a ",
+        "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873166.png?templateId=espn.applewatch.awayhome.1",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Why Gerald McCoy believes Chiefs are Bills 'biggest threat'",
-        "url": "https://www.espn.com/video/clip/_/id/50929775/why-gerald-mccoy-believes-chiefs-bills-biggest-threat",
-        "publishedAt": "2026-12-31T16:15:28Z",
-        "summary": "Why Gerald McCoy believes Chiefs are Bills 'biggest threat'",
-        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1231/ss_20261231_104625898_3812194659/ss_20261231_104625898_3812194659.jpg",
+        "title": "Packers don't know whether they'll remain in playoff hunt when they host Texans on Monday night",
+        "url": "http://www.espn.com/nfl/preview?gameId=401873171",
+        "publishedAt": "2026-12-31T22:29:33Z",
+        "summary": "— As they prepare for their Monday night matchup with the Houston Texans, the Green Bay Packers still have a remote chance of reaching the playoffs.",
+        "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873171.png?templateId=espn.applewatch.awayhome.1",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Source: Falcons' Pearce held out of practice for violating team policies",
-        "url": "https://www.espn.com/nfl/story/_/id/50929617/source-discipline-falcons-pearce-unrelated-pending-case",
-        "publishedAt": "2026-12-31T15:54:37Z",
-        "summary": "Falcons defensive end James Pearce Jr. was held out of practice Wednesday for disciplinary reasons that are unrelated to his pending criminal case in Florida, a league source told ESPN.",
-        "image": "https://a.espncdn.com/photo/2026/0311/r1626981_600x400_3-2.jpg",
+        "title": "Panthers' Chuba Hubbard unfazed by Pro Bowl snub, happy to use it as motivation",
+        "url": "https://www.espn.com/nfl/story/_/id/50932646/panthers-chuba-hubbard-unfazed-pro-bowl-snub",
+        "publishedAt": "2026-12-31T23:12:11Z",
+        "summary": "Pro Bowl snub Chuba Hubbard said Thursday he wasn't fazed by the voting results.",
+        "image": "https://a.espncdn.com/photo/2026/1221/r1762929_2_600x600_1-1.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Should the Eagles keep Nick Sirianni?",
-        "url": "https://www.espn.com/video/clip/_/id/50929126/should-eagles-keep-nick-sirianni",
-        "publishedAt": "2026-12-31T14:51:18Z",
-        "summary": "Should the Eagles keep Nick Sirianni?",
-        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1231/ss_20261231_093147166_3812157/ss_20261231_093147166_3812157.jpg",
+        "title": "Packers' Franklin hasn't heard from Monangai since reaching out",
+        "url": "https://www.espn.com/nfl/story/_/id/50932518/packers-franklin-monangai-wellness-check",
+        "publishedAt": "2026-12-31T23:22:03Z",
+        "summary": "Zaire Franklin said he reached out to Kyle Monangai shortly after last Friday's game to offer his best wishes and to explain his point of view on the highly scrutinized play where he grabbed the running back's leg.",
+        "image": "https://a.espncdn.com/photo/2026/1231/r1766097_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Bengals RG Dalton Risner hospitalized after emergency surgery for knee infection",
-        "url": "https://www.espn.com/nfl/story/_/id/50929118/bengals-rg-dalton-risner-hospitalized-knee-infection",
-        "publishedAt": "2026-12-31T14:41:44Z",
-        "summary": "Bengals right guard Dalton Risner needed emergency surgery ahead of Thursday's game against the Ravens because of a left knee infection.",
-        "image": "https://a.espncdn.com/photo/2026/0218/r1616976_600x400_3-2.jpg",
+        "title": "Falcons' Za'Darius Smith on scraps with James Pearce Jr.: In his words",
+        "url": "https://www.espn.com/nfl/story/_/id/50932048/falcons-james-pearce-zadarius-smith-fights",
+        "publishedAt": "2026-12-31T23:24:17Z",
+        "summary": "The Falcons released Pearce, a former first-round pick, after incidents with Smith. Here is how Smith described what happened.",
+        "image": "https://a.espncdn.com/photo/2026/1231/r1766087_2_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Get ready for Texans vs. Packers on Monday Night Football",
-        "url": "https://www.espn.com/video/clip/_/id/50929110/get-ready-texans-vs-packers-monday-night-football",
-        "publishedAt": "2026-12-31T15:48:21Z",
-        "summary": "Get ready for Texans vs. Packers on Monday Night Football",
-        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1231/dm_261231_TexansPackers/dm_261231_TexansPackers.jpg",
+        "title": "Cowboys' George Pickens says punctuality questions to be kept in-house",
+        "url": "https://www.espn.com/nfl/story/_/id/50932344/george-pickens-talks-punctuality-status-cowboys",
+        "publishedAt": "2026-12-31T22:07:08Z",
+        "summary": "George Pickens appreciates the support from Dak Prescott and Jerry Jones. But asked about his relationship with Brian Schottenheimer, he said, \"Next question.\"",
+        "image": "https://a.espncdn.com/photo/2026/1108/r1742981_600x600_1-1.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Mike Tomlin's Minecraft city, LeBron's hole-in-one and the top moments of 2026",
-        "url": "https://www.espn.com/espn/story/_/id/50921183/2026-sports-biggest-topics",
-        "publishedAt": "2026-12-31T14:14:25Z",
-        "summary": "We're revisiting the moments, milestones and trends that generated buzz across the sports world in 2026.",
-        "image": "https://a.espncdn.com/photo/2026/0813/r1701114_1296x729_16-9.jpg",
+        "title": "Fernando Mendoza vs. Carson Beck reaches the NFL stage when the Raiders face the Cardinals",
+        "url": "http://www.espn.com/nfl/preview?gameId=401873168",
+        "publishedAt": "2026-12-31T21:43:34Z",
+        "summary": "— Thanks to his performance over the past few months, Fernando Mendoza certainly looks like he'll be the quarterback for the Las Vegas Raiders for a long time.",
+        "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873168.png?templateId=espn.applewatch.awayhome.1",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Fantasy playbook: Week 17's lineup locks and projected scores for each game",
-        "url": "https://www.espn.com/fantasy/football/story/_/id/50902429/fantasy-playbook-projections-lineup-locks-week-17-shadow",
-        "publishedAt": "2026-12-31T15:51:52Z",
-        "summary": "An all-encompassing look at the matchups to exploit or avoid and lineup locks in fantasy, as well as projected scores for all NFL games.",
-        "image": "https://a.espncdn.com/photo/2026/1231/r1765996_576x324_16-9.jpg",
+        "title": "Live tracking 2026 NFL playoff picture in Week 17: Bracket, seeds, draft order",
+        "url": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances",
+        "publishedAt": "2026-12-31T21:37:25Z",
+        "summary": "We're following the NFL playoff picture and tight races, plus the projected draft order. Which teams will make the postseason field?",
+        "image": "https://a.espncdn.com/photo/2026/1217/nfl_playoffprobabilities_tt_1296x729.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Do the Giants need to add a veteran QB to back up Jameis Winston?",
-        "url": "https://www.espn.com/video/clip/_/id/50928984/do-giants-need-add-veteran-qb-back-jameis-winston",
-        "publishedAt": "2026-12-31T14:09:23Z",
-        "summary": "Do the Giants need to add a veteran QB to back up Jameis Winston? ",
-        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1231/ss_20261231_085554081_3812150/ss_20261231_085554081_3812150.jpg",
+        "title": "NFL Week 17 uniforms: Bengals go all-white, Ravens counter with 'Darkness Falls'",
+        "url": "https://www.espn.com/nfl/story/_/id/50914016/nfl-week-17-uniforms",
+        "publishedAt": "2026-12-31T21:31:18Z",
+        "summary": "Here's a look at what each NFL team is wearing in Week 17, led by an alternate look from the Cincinnati Bengals.",
+        "image": "https://a.espncdn.com/photo/2026/1230/16x9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Best bets and top prop plays for Thursday's Ravens-Bengals game",
-        "url": "https://www.espn.com/espn/betting/story/_/id/50445324/nfl-week-16-odds-ravens-bengals-betting-preview-props",
-        "publishedAt": "2026-12-31T15:18:39Z",
-        "summary": "Odds, analysis and recommended plays to help you bet Thursday night's game between the Ravens and Bengals.",
-        "image": "https://a.espncdn.com/photo/2026/1230/r1765883_608x342_16-9.jpg",
+        "title": "Chiefs WR Worthy (shoulder) out vs. Chargers, missing first game of season",
+        "url": "https://www.espn.com/nfl/story/_/id/50931954/chiefs-wr-worthy-shoulder-chargers",
+        "publishedAt": "2026-12-31T21:40:48Z",
+        "summary": "For the first time this season, the Chiefs will be without receiver Xavier Worthy, who was listed Thursday as out for Saturday's game against the Los Angeles Chargers.",
+        "image": "https://a.espncdn.com/photo/2026/1108/r1743175_1296x729_16-9.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
       },
       {
-        "title": "Sources: Giants explored reunion with QB Jones, who opted to stay in Atlanta",
-        "url": "https://www.espn.com/nfl/story/_/id/50928261/sources-giants-explored-reunion-former-qb-daniel-jones",
-        "publishedAt": "2026-12-31T14:04:59Z",
-        "summary": "The Giants explored a reunion with Daniel Jones earlier this week, and while the veteran quarterback nearly made the move, he opted to remain with the Falcons, sources told NFL Network.",
-        "image": "https://a.espncdn.com/photo/2024/1113/r1414390_600x400_3-2.jpg",
+        "title": "Spencer Rattler looks to keep Saints offense moving in rematch vs Falcons, who'll start Daniel Jones",
+        "url": "http://www.espn.com/nfl/preview?gameId=401873164",
+        "publishedAt": "2026-12-31T20:56:42Z",
+        "summary": "— The New Orleans Saints come to Atlanta on Sunday with a two-game winning streak that is a highlight of the team's sixth consecutive season out of the playoffs.",
+        "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873164.png?templateId=espn.applewatch.awayhome.1",
         "source": "ESPN NFL",
         "icon": "ESPN"
       }
     ],
     "acme": [
+      {
+        "title": "Packers Injury Report: Josh Jacobs has a quadricep injury",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-news/91761/packers-injury-report-josh-jacobs-has-a-quadricep-injury",
+        "publishedAt": "2026-12-31T17:13:25-05:00",
+        "summary": "The Green Bay Packers announced their injury report on Thursday with a very slim but impactful list of players who are banged up. The team held a walkthrough, meaning that these statuses are officially estimates, but only four players were listed on Thursday. The estimated non-participants were cornerback Brandon Cisse (ankle), cornerback Kamal Hadden (hamstring) [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2311362231.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
+      {
+        "title": "Report: Jayden Reed’s neck injury could require spinal fusion",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-news/91755/report-jayden-reeds-neck-injury-could-require-spinal-fusion",
+        "publishedAt": "2026-12-31T15:26:21-05:00",
+        "summary": "Green Bay Packers receiver Jayden Reed&#8217;s return could be more complicated than expected. Reed, who was lost for the year to a neck injury, could require a second surgery before he’s cleared by the team, according to Tom Silverstein of the Milwaukee Journal Sentinel. Here is what Silverstein wrote in an article published on Thursday: [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2298143353.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
+      {
+        "title": "Packers Draft: The 2027 comp pick windfall that wasn’t",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-draft/91740/packers-draft-the-2027-comp-pick-windfall-that-wasnt",
+        "publishedAt": "2026-12-31T15:08:18-05:00",
+        "summary": "Going into free agency last year, there was an expectation that the Green Bay Packers would be the biggest winner in the 2027 compensation pick sweepstakes. The team had basically no money to spend in free agency, and had a lot of mid-tier contributors walking out the door. Headlining the group, at least theoretically, were [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2253749149.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
+      {
+        "title": "Green Bay Packers news: Three New Year’s resolutions for the Packers",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-news/91747/green-bay-packers-news-three-new-years-resolutions-for-the-packers",
+        "publishedAt": "2026-12-31T13:21:15-05:00",
+        "summary": "Happy New Year’s Eve, everybody. As is tradition, I’ve been reflecting on 2026 and setting some resolutions for the year ahead. Since this was the space my head was already in, I figured I’d do the same for our Green Bay Packers. Here are my top three New Year’s resolutions for the Green Bay Packers: [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-1067620146.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
       {
         "title": "Packers have a brief but interesting history with Houston Texans",
         "url": "https://www.acmepackingcompany.com/green-bay-packers-analysis/91743/packers-have-a-brief-but-interesting-history-with-houston-texans",
@@ -273,42 +309,6 @@
         "publishedAt": "2026-12-30T15:58:01-05:00",
         "summary": "Obviously, Green Bay Packers head coach Matt LaFleur is an absolute lightning rod right now. Only adding fuel to the fire will be this new poll that The Athletic has run. Mike Jones had 79 players vote on which coaches they’d rather play for than their own head coach, which presented some results that leave [&#8230;]",
         "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2312283391.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "Packers LB Zaire Franklin fined for unsportsmanlike conduct",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-news/91716/packers-lb-zaire-franklin-fined-for-unsportsmanlike-conduct",
-        "publishedAt": "2026-12-30T15:36:01-05:00",
-        "summary": "As expected, Green Bay Packers linebacker Zaire Franklin was not suspended for his incident with Chicago Bears running back Kyle Monangai, which left Monangai with an MCL sprain, but Franklin was fined by the NFL on Wednesday for his actions. In total, Franklin will be fined $17,911 for “unsportsmanlike conduct.” For perspective, Franklin has a [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2311900365.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "Matt LaFleur will “take same approach” to fix Packers’ problems",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-analysis/91713/matt-lafleur-will-take-same-approach-to-fix-packers-problems",
-        "publishedAt": "2026-12-30T14:00:00-05:00",
-        "summary": "Matt LaFleur wanted the 2026 Packers to finish better. After the meltdown that was the end of the 2025 season, it would have been hard to reach any other conclusion. 16 weeks into the 2026 season, it’s hard to argue they’ve met that goal. LaFleur admitted as much during his press conference on Tuesday. Despite [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2310744129.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,79.992500410134",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "Packers need a top to bottom rebuild of their offensive line",
-        "url": "https://www.acmepackingcompany.com/green-bay-packers-analysis/91710/packers-need-a-top-to-bottom-rebuild-of-their-offensive-line",
-        "publishedAt": "2026-12-30T11:00:00-05:00",
-        "summary": "It’s a foregone conclusion the Packers will be upgrading their offensive line this offseason. But while the top-end of the roster certainly needs work, the Packers also need an injection of talent into the lower ends of their developmental pipeline. The cupboard is currently bare of up-and-coming talent, and there’s a good case to be [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2307327756.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "Green Bay Packers News: A Matt LaFleur move might shake up NFL offseason",
-        "url": "https://www.acmepackingcompany.com/general/91708/green-bay-packers-news-a-matt-lafleur-move-might-shake-up-nfl-offseason",
-        "publishedAt": "2026-12-30T09:42:03-05:00",
-        "summary": "Moving on from Matt LaFleur may or may not be a good idea. But I don’t think anybody can argue it wouldn’t be a major shakeup in the NFL. I think the idea that LaFleur could walk into a new job without much trouble is essentially true. To a point, a re-tread head coach is [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2310743142.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
         "source": "Acme Packing Company",
         "icon": "ACME"
       }
