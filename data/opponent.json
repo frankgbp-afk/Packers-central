@@ -81,11 +81,19 @@
   ],
   "articles": [
     {
+      "title": "Texans duo earns Pro Bowl recognition",
+      "url": "https://www.espn.com/video/clip/_/id/50929499/texans-duo-earns-pro-bowl-recognition",
+      "publishedAt": "2026-12-31T15:22:32Z",
+      "summary": "DJ Bien-Aime breaks down Will Anderson and Derek Stingley earning Pro Bowl honors, with Stingley making his third consecutive appearance.",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1231/dm_261231_tex/dm_261231_tex.jpg",
+      "source": "ESPN"
+    },
+    {
       "title": "Ranking the 2026 NFL season's top 40 most important moments entering Week 17",
       "url": "https://www.espn.com/nfl/story/_/id/50915240/ranking-top-2026-season-most-important-moments-barnwell",
       "publishedAt": "2026-12-31T11:20:44Z",
       "summary": "As 2026 comes to a close, let's count down the most influential moments of the NFL season through Week 16 -- starting and ending with Thanksgiving games.",
-      "image": "https://a.espncdn.com/photo/2026/1230/r1765793_608x342_16-9.jpg",
+      "image": "https://a.espncdn.com/photo/2026/1231/r1765793_608x342_16-9.jpg",
       "source": "ESPN"
     },
     {
@@ -119,15 +127,7 @@
       "summary": "ESPN's Football Power Index is projecting the full draft order for Round 1 through Week 16, with the Dolphins taking a big step toward the No. 1 pick.",
       "image": "https://a.espncdn.com/photo/2026/0601/r1666608_608x342_16-9.jpg",
       "source": "ESPN"
-    },
-    {
-      "title": "Cold weather, bold fashion: Jahmyr Gibbs, Detroit Lions lead NFL Week 16 arrivals",
-      "url": "https://www.espn.com/nfl/story/_/id/50875482/nfl-fashion-arrivals-week-16",
-      "publishedAt": "2026-12-29T00:22:52Z",
-      "summary": "NFL players set the tone in Week 16 by arriving in style.",
-      "image": "https://a.espncdn.com/photo/2026/1229/r1765123_608x342_16-9.png",
-      "source": "ESPN"
     }
   ],
-  "updatedAt": "2026-12-31T14:27:26.617Z"
+  "updatedAt": "2026-12-31T17:17:57.645Z"
 }
