@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T23:41:45.905Z",
+  "updatedAt": "2027-01-01T07:08:44.536Z",
   "sources": {
     "packers": [
       {
@@ -113,6 +113,87 @@
     ],
     "espn": [
       {
+        "title": "Bengals pull off OT stunner against Ravens to clinch AFC North",
+        "url": "https://www.espn.com/nfl/story/_/id/50931670/2026-nfl-baltimore-ravens-cincinnati-bengals-week-17",
+        "publishedAt": "2027-01-01T06:26:49Z",
+        "summary": "Cincinnati beats Baltimore and clinches the team's first playoff berth since 2022. Here's what we learned.﻿",
+        "image": "https://a.espncdn.com/photo/2027/0101/r1766165_608x342_16-9.jpg",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
+        "title": "Bengals beat Ravens in OT to clinch AFC North title",
+        "url": "https://www.espn.com/video/clip/_/id/50935551/bengals-beat-ravens-ot-clinch-afc-north-title",
+        "publishedAt": "2027-01-01T04:56:20Z",
+        "summary": "Bengals beat Ravens in OT to clinch AFC North title ",
+        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2027/0101/43aab8e7-994a-4366-bfac-b8842e258cc3/43aab8e7-994a-4366-bfac-b8842e258cc3.jpg",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
+        "title": "Bengals win AFC North title with 37-30 victory over Ravens",
+        "url": "http://www.espn.com/nfl/recap?gameId=401873156",
+        "publishedAt": "2027-01-01T07:01:32Z",
+        "summary": "— Joe Burrow and Dexter Lawrence made sure Cincinnati Bengals fans were able to ring in the new year on a celebratory note.",
+        "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873156.png?templateId=espn.applewatch.awayhome.1",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
+        "title": "Week 17 TNF highlights: Bengals pull out OT win over Ravens",
+        "url": "https://www.espn.com/nfl/story/_/id/50931762/nfl-thursday-night-football-ravens-bengals-week-17",
+        "publishedAt": "2027-01-01T04:51:54Z",
+        "summary": "Take a look back at the biggest plays and touchdowns from Thursday night's Cincinnati win against Baltimore.",
+        "image": "https://a.espncdn.com/photo/2027/0101/r1766147_576x324_16-9.jpg",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
+        "title": "Live tracking 2026 NFL playoff picture in Week 17: Bracket, seeds, draft order",
+        "url": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances",
+        "publishedAt": "2027-01-01T04:53:18Z",
+        "summary": "We're following the NFL playoff picture and tight races, plus the projected draft order. Which teams will make the postseason field?",
+        "image": "https://a.espncdn.com/photo/2026/1217/nfl_playoffprobabilities_tt_1296x729.jpg",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
+        "title": "Bengals fans bring black-and-white tiger stripes to the stands against Ravens",
+        "url": "https://www.espn.com/nfl/story/_/id/50933758/bengals-black-white-paycor-stadium-stripe",
+        "publishedAt": "2027-01-01T02:43:48Z",
+        "summary": "The Bengals brought their signature tiger stripes to the stands, debuting a black-and-white stadium look for their New Year's Eve showdown.",
+        "image": "https://a.espncdn.com/photo/2027/0101/r1766131_608x342_16-9.png",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
+        "title": "Seahawks' Byron Murphy II 'mad as hell' over Pro Bowl snub, vows to make foes pay",
+        "url": "https://www.espn.com/nfl/story/_/id/50934281/seahawks-dt-byron-murphy-mad-hell-pro-bowl-snub",
+        "publishedAt": "2027-01-01T04:00:27Z",
+        "summary": "Seahawks defensive tackle Byron Murphy II said he was \"mad as hell\" after being passed over for the Pro Bowl despite a career-high nine sacks.",
+        "image": "https://a.espncdn.com/photo/2026/1010/r1728494_600x400_3-2.jpg",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
+        "title": "Fantasy football flex and superflex rankings for Week 17",
+        "url": "https://www.espn.com/fantasy/football/story/_/id/50910582/fantasy-football-superflex-rankings-2026-qb-rb-wr-te",
+        "publishedAt": "2027-01-01T01:47:14Z",
+        "summary": "Deciding between a couple of closely-ranked players at different positions this week? Eric Karabell's ranks are here to help.",
+        "image": "https://a.espncdn.com/photo/2026/1229/r1765279_1296x729_16-9.jpg",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
+        "title": "Sources: 49ers expected to be without Christian McCaffrey (kidney) vs. Eagles",
+        "url": "https://www.espn.com/nfl/story/_/id/50933338/sources-49ers-christian-mccaffrey-likely-vs-eagles",
+        "publishedAt": "2027-01-01T03:01:28Z",
+        "summary": "Sources told NFL Network's Ian Rapoport that Christian McCaffrey is expected to sit out Sunday's game against the Eagles.",
+        "image": "https://a.espncdn.com/photo/2026/1116/r1746434_600x600_1-1.jpg",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
         "title": "Dressed for the occasion: Joe Burrow leads best NFL arrivals of Week 17",
         "url": "https://www.espn.com/nfl/story/_/id/50932950/nfl-fashion-arrivals-week-17",
         "publishedAt": "2026-12-31T23:30:55Z",
@@ -136,87 +217,6 @@
         "publishedAt": "2026-12-31T22:29:33Z",
         "summary": "— As they prepare for their Monday night matchup with the Houston Texans, the Green Bay Packers still have a remote chance of reaching the playoffs.",
         "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873171.png?templateId=espn.applewatch.awayhome.1",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
-      },
-      {
-        "title": "Panthers' Chuba Hubbard unfazed by Pro Bowl snub, happy to use it as motivation",
-        "url": "https://www.espn.com/nfl/story/_/id/50932646/panthers-chuba-hubbard-unfazed-pro-bowl-snub",
-        "publishedAt": "2026-12-31T23:12:11Z",
-        "summary": "Pro Bowl snub Chuba Hubbard said Thursday he wasn't fazed by the voting results.",
-        "image": "https://a.espncdn.com/photo/2026/1221/r1762929_2_600x600_1-1.jpg",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
-      },
-      {
-        "title": "Packers' Franklin hasn't heard from Monangai since reaching out",
-        "url": "https://www.espn.com/nfl/story/_/id/50932518/packers-franklin-monangai-wellness-check",
-        "publishedAt": "2026-12-31T23:22:03Z",
-        "summary": "Zaire Franklin said he reached out to Kyle Monangai shortly after last Friday's game to offer his best wishes and to explain his point of view on the highly scrutinized play where he grabbed the running back's leg.",
-        "image": "https://a.espncdn.com/photo/2026/1231/r1766097_1296x729_16-9.jpg",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
-      },
-      {
-        "title": "Falcons' Za'Darius Smith on scraps with James Pearce Jr.: In his words",
-        "url": "https://www.espn.com/nfl/story/_/id/50932048/falcons-james-pearce-zadarius-smith-fights",
-        "publishedAt": "2026-12-31T23:24:17Z",
-        "summary": "The Falcons released Pearce, a former first-round pick, after incidents with Smith. Here is how Smith described what happened.",
-        "image": "https://a.espncdn.com/photo/2026/1231/r1766087_2_1296x729_16-9.jpg",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
-      },
-      {
-        "title": "Cowboys' George Pickens says punctuality questions to be kept in-house",
-        "url": "https://www.espn.com/nfl/story/_/id/50932344/george-pickens-talks-punctuality-status-cowboys",
-        "publishedAt": "2026-12-31T22:07:08Z",
-        "summary": "George Pickens appreciates the support from Dak Prescott and Jerry Jones. But asked about his relationship with Brian Schottenheimer, he said, \"Next question.\"",
-        "image": "https://a.espncdn.com/photo/2026/1108/r1742981_600x600_1-1.jpg",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
-      },
-      {
-        "title": "Fernando Mendoza vs. Carson Beck reaches the NFL stage when the Raiders face the Cardinals",
-        "url": "http://www.espn.com/nfl/preview?gameId=401873168",
-        "publishedAt": "2026-12-31T21:43:34Z",
-        "summary": "— Thanks to his performance over the past few months, Fernando Mendoza certainly looks like he'll be the quarterback for the Las Vegas Raiders for a long time.",
-        "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873168.png?templateId=espn.applewatch.awayhome.1",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
-      },
-      {
-        "title": "Live tracking 2026 NFL playoff picture in Week 17: Bracket, seeds, draft order",
-        "url": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances",
-        "publishedAt": "2026-12-31T21:37:25Z",
-        "summary": "We're following the NFL playoff picture and tight races, plus the projected draft order. Which teams will make the postseason field?",
-        "image": "https://a.espncdn.com/photo/2026/1217/nfl_playoffprobabilities_tt_1296x729.jpg",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
-      },
-      {
-        "title": "NFL Week 17 uniforms: Bengals go all-white, Ravens counter with 'Darkness Falls'",
-        "url": "https://www.espn.com/nfl/story/_/id/50914016/nfl-week-17-uniforms",
-        "publishedAt": "2026-12-31T21:31:18Z",
-        "summary": "Here's a look at what each NFL team is wearing in Week 17, led by an alternate look from the Cincinnati Bengals.",
-        "image": "https://a.espncdn.com/photo/2026/1230/16x9.jpg",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
-      },
-      {
-        "title": "Chiefs WR Worthy (shoulder) out vs. Chargers, missing first game of season",
-        "url": "https://www.espn.com/nfl/story/_/id/50931954/chiefs-wr-worthy-shoulder-chargers",
-        "publishedAt": "2026-12-31T21:40:48Z",
-        "summary": "For the first time this season, the Chiefs will be without receiver Xavier Worthy, who was listed Thursday as out for Saturday's game against the Los Angeles Chargers.",
-        "image": "https://a.espncdn.com/photo/2026/1108/r1743175_1296x729_16-9.jpg",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
-      },
-      {
-        "title": "Spencer Rattler looks to keep Saints offense moving in rematch vs Falcons, who'll start Daniel Jones",
-        "url": "http://www.espn.com/nfl/preview?gameId=401873164",
-        "publishedAt": "2026-12-31T20:56:42Z",
-        "summary": "— The New Orleans Saints come to Atlanta on Sunday with a two-game winning streak that is a highlight of the team's sixth consecutive season out of the playoffs.",
-        "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873164.png?templateId=espn.applewatch.awayhome.1",
         "source": "ESPN NFL",
         "icon": "ESPN"
       }
