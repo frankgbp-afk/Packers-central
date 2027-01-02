@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T23:48:59.128Z",
+  "updatedAt": "2027-01-02T06:39:59.490Z",
   "sources": {
     "packers": [
       {
@@ -113,10 +113,19 @@
     ],
     "espn": [
       {
+        "title": "Fantasy football Week 17 inactives: Who is playing, who is out?",
+        "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50928747/fantasy-football-injuries-nfl-week-17-inactive-active",
+        "publishedAt": "2027-01-02T00:43:27Z",
+        "summary": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
+        "image": "https://a.espncdn.com/photo/2027/0101/r1766362_1296x729_16-9.jpg",
+        "source": "ESPN NFL",
+        "icon": "ESPN"
+      },
+      {
         "title": "49ers to take on Eagles without Christian McCaffrey, Mike Evans, Deebo Samuel",
         "url": "https://www.espn.com/nfl/story/_/id/50941309/49ers-meet-eagles-mccaffrey-evans-samuel",
-        "publishedAt": "2027-01-01T23:37:50Z",
-        "summary": "The San Francisco 49ers will be without four key offensive players -- running back Christian McCaffrey (kidney), receivers Mike Evans (Achilles) and Deebo Samuel (shoulder) and guard Dominick Puni (knee) -- on Sunday against the Philadelphia Eagles.",
+        "publishedAt": "2027-01-02T01:20:42Z",
+        "summary": "The San Francisco 49ers will be without four key offensive players -- running back Christian McCaffrey (kidney), receivers Mike Evans (Achilles) and Deebo Samuel (shoulder), and guard Dominick Puni (knee) -- on Sunday against the Philadelphia Eagles.",
         "image": "https://a.espncdn.com/photo/2027/0101/r1766350_600x600_1-1.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
@@ -133,7 +142,7 @@
       {
         "title": "Lions' Jack Campbell gives positive update on health in wake of neck injury",
         "url": "https://www.espn.com/nfl/story/_/id/50940981/lions-jack-campbell-gives-positive-update-health",
-        "publishedAt": "2027-01-01T23:19:53Z",
+        "publishedAt": "2027-01-02T06:16:44Z",
         "summary": "Jack Campbell, the Lions star who suffered a serious neck injury in a game two months ago, said Friday he has \"full movement and mobility in all extremities.\"",
         "image": "https://a.espncdn.com/photo/2026/0521/r1661561_600x600_1-1.jpg",
         "source": "ESPN NFL",
@@ -210,18 +219,18 @@
         "image": "https://a.espncdn.com/photo/2027/0101/r1766281_600x400_3-2.jpg",
         "source": "ESPN NFL",
         "icon": "ESPN"
-      },
-      {
-        "title": "Titans without Carnell Tate, Cor'Dale Flott vs. Steelers",
-        "url": "https://www.espn.com/nfl/story/_/id/50939233/titans-carnell-tate-cordale-flott-vs-steelers",
-        "publishedAt": "2027-01-01T18:38:06Z",
-        "summary": "The Tennessee Titans will be without rookie wide receiver Carnell Tate and starting cornerback Cor'Dale Flott for Sunday's game against the Pittsburgh Steelers.",
-        "image": "https://a.espncdn.com/photo/2026/1231/titans-postseason-3x2_600x400.jpg",
-        "source": "ESPN NFL",
-        "icon": "ESPN"
       }
     ],
     "acme": [
+      {
+        "title": "Chicago’s quick game beat the Packers’ pass rush",
+        "url": "https://www.acmepackingcompany.com/green-bay-packers-analysis/91498/chicagos-quick-game-beat-the-packers-pass-rush",
+        "publishedAt": "2027-01-01T20:01:34-05:00",
+        "summary": "The Green Bay Packers’ pass rush had one of its better days in Chicago. Micah Parsons forced a fumble, the Packers sacked Caleb Williams three times, and they hit him on more than a fifth of his dropbacks. Chicago’s passing game finished well below average. It didn’t matter, because the Bears built their offense so [&#8230;]",
+        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2027/01/gettyimages-2311696325.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "source": "Acme Packing Company",
+        "icon": "ACME"
+      },
       {
         "title": "Green Bay’s defense did its job in Chicago. The flags undid it.",
         "url": "https://www.acmepackingcompany.com/green-bay-packers-analysis/91774/green-bays-defense-did-its-job-in-chicago-the-flags-undid-it",
@@ -300,15 +309,6 @@
         "publishedAt": "2026-12-30T22:30:47-05:00",
         "summary": "Green Bay Packers safety Xavier McKinney is the team’s only player who was named a Pro Bowl player for the 2026 season. No, there won’t be a Pro Bowl, but for whatever reason, the NFL still named teams — by conference — this season. For what it’s worth, McKinney was the only free safety to [&#8230;]",
         "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2310216661.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "source": "Acme Packing Company",
-        "icon": "ACME"
-      },
-      {
-        "title": "Aaron Banks rivals Joe Johnson as worst free agent signing in Packers history",
-        "url": "https://www.acmepackingcompany.com/general/91728/aaron-banks-rivals-joe-johnson-as-worst-free-agent-signing-in-packers-history",
-        "publishedAt": "2026-12-30T17:11:00-05:00",
-        "summary": "The Aaron Banks era in Green Bay is probably over. Moved to injured reserve earlier today, it’s hard to imagine Banks coming back to the Packers in 2027. The Packers re-worked his contract last offseason, meaning it’ll actually be slightly more expensive to cut him than keep him, but let’s be real: that ship has [&#8230;]",
-        "image": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2308751875.jpg?quality=90&#038;strip=all&#038;crop=0,3.8402943795997,100,88.083016922139",
         "source": "Acme Packing Company",
         "icon": "ACME"
       }
